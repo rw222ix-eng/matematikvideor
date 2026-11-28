@@ -212,7 +212,7 @@
 
   /* ── 2. Välj en film ──────────────────────────────────── */
   /* Bakgrunden är målningens egen färg längst ner, för fönster som är ännu högre än målningen. */
-  .valj { display: block; position: relative; height: 100vh; height: 100dvh; overflow: hidden; background: #242829; }
+  .valj { display: block; position: relative; height: 100vh; height: 100dvh; overflow: hidden; background: #242829; --namn-h: max(var(--namn, 168px), var(--namn-min, 0px)); }
   /* Målningen fyller alltid hela bredden och sitter fäst i överkanten: aldrig förstorad,
      aldrig kapad på sidorna, så stad och galax syns hela (Rickard 2026-09-23). Den är
      förlängd nedåt till 1672x1300 (floden och staden fortsätter, målat i ChatGPT-projektet
@@ -246,7 +246,7 @@
   /* Ingen textmarkering: drar man tidslinjen ska inte årtal och titlar markeras på vägen. */
   .tidslinje { position: absolute; top: 150px; bottom: 0; left: 0; right: 0; overflow: hidden; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
   .tidslinje.drar { cursor: grabbing; }
-  .tidslinje::before { content: ""; position: absolute; left: 0; right: 0; bottom: 168px; height: 1px; background: var(--linje2); }
+  .tidslinje::before { content: ""; position: absolute; left: 0; right: 0; bottom: var(--namn-h, 168px); height: 1px; background: var(--linje2); }
   .spar { display: flex; align-items: stretch; height: 100%; padding: 0 max(12vw, 80px); will-change: transform; width: max-content; }
   .post { --lyft: 6vh; width: 320px; margin-right: 90px; display: flex; flex-direction: column; align-items: center; height: 100%; flex: none; }
   .post:nth-child(4n+2) { --lyft: 24vh; }
@@ -277,7 +277,7 @@
      större grader, ljusare färg och en skugga som lyfter den från målningen. */
   /* flex: none — på låga fönster krympte texten under korten i stället för upphängningen, och
      prickarna hamnade under linan (syntes när flikarna flyttade ner linan 26 px, 2026-09-25). */
-  .post .namn { flex: none; height: 168px; padding-top: 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; transform-origin: top center; transition: transform .5s var(--lugn); text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 0 14px rgba(0, 0, 0, .75); }
+  .post .namn { flex: none; height: var(--namn-h, 168px); padding-top: 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; transform-origin: top center; transition: transform .5s var(--lugn); text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 0 14px rgba(0, 0, 0, .75); }
   .post .kurs { font: 400 22px/1 var(--sans); letter-spacing: .12em; color: var(--ben); text-transform: uppercase; transition: color .5s var(--lugn); }
   .post .moment { font: 500 13px/1.5 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--ben); max-width: 340px; transition: color .5s var(--lugn); }
   .post .titel { font: italic 400 21px/1.3 var(--sans); color: var(--ben); letter-spacing: .02em; margin-top: 2px; transition: color .5s var(--lugn); }
@@ -288,6 +288,7 @@
      ett långt namn bryts under delen. Ingen punkt mellan: den blev kvar ensam i radslutet när namnet bröts. */
   .post .rad1 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; column-gap: 14px; row-gap: 2px; width: max-content; max-width: 390px; }
   .post .rad1 .titel { margin-top: 0; font-size: 23px; }
+  @media (min-width: 701px) { .post .kurs.lang { font-size: 19px; letter-spacing: .1em; } }
   /* Gemenerna i en ekvation förstoras så att x-höjden möter versalernas höjd; annars såg "x² = a" mindre ut än
      "OCH NOLLPRODUKTMETODEN" (Rickard 2026-09-26). line-height 0 så att raden inte blir högre. */
   .post .ej-versal { text-transform: none; letter-spacing: .04em; font-size: 1.36em; line-height: 0; }
@@ -349,7 +350,7 @@
      skärm och syns bara när det finns mer åt det hållet (skriptet sätter .syns). De står mitt i bandet där korten hänger,
      ovanför linjen, och ligger i tidslinjen, så att de följer med när flikraden, växlarna eller ett lågt fönster flyttar
      linan. Osynliga är de borta också för Tab. Telefonen har inget sidled: där står korten under varandra. */
-  .bladdra { position: absolute; z-index: 5; top: max(8px, calc((100% - 168px) / 2 - 24px)); width: 48px; height: 48px; padding: 0; display: grid; place-items: center; border-radius: 50%; color: #FFFBF2; background: rgba(23, 20, 20, .62); border: 1px solid rgba(236, 230, 216, .22); box-shadow: 0 10px 26px -10px rgba(0, 0, 0, .9); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); cursor: pointer; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .3s, visibility 0s .3s, background .3s, transform .45s var(--fjader); }
+  .bladdra { position: absolute; z-index: 5; top: max(8px, calc((100% - var(--namn-h, 168px)) / 2 - 24px)); width: 48px; height: 48px; padding: 0; display: grid; place-items: center; border-radius: 50%; color: #FFFBF2; background: rgba(23, 20, 20, .62); border: 1px solid rgba(236, 230, 216, .22); box-shadow: 0 10px 26px -10px rgba(0, 0, 0, .9); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); cursor: pointer; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .3s, visibility 0s .3s, background .3s, transform .45s var(--fjader); }
   .bladdra.syns { opacity: 1; visibility: visible; pointer-events: auto; transition: opacity .3s, visibility 0s, background .3s, transform .45s var(--fjader); }
   .bladdra.bak { left: 26px; }
   .bladdra.fram { right: 26px; }
@@ -1689,14 +1690,15 @@
        ovanför texten (128 px från botten i stället för 168). Inte --linje: det är trådens färg i :root, och som en
        längd gjorde den trådens gradient ogiltig, så att trådarna under omslagen försvann (2026-11-26). */
     .valj { --linan: 88px; --namn: 128px; }
-    .tidslinje::before { bottom: var(--namn); }
+    .tidslinje::before { bottom: var(--namn-h); }
     .post { width: 220px; margin-right: 76px; }
     .post .lyft { min-height: 8px; }
     .post .lina { min-height: 10px; }
     /* 128 px rymmer också ett moment på fyra rader ("Lösa ekvationssystem algebraiskt med …"). */
-    .post .namn { height: var(--namn); padding-top: 10px; gap: 4px; }
+    .post .namn { height: var(--namn-h); padding-top: 10px; gap: 4px; }
     .post .lina:has(.ar) + .namn { padding-top: 20px; }
     .post .kurs { font-size: 15px; }
+    .post .kurs.lang { font-size: 13px; letter-spacing: .1em; }
     .post .rad1 .titel { font-size: 17px; }
     .post .moment { font-size: 11px; }
     .post .ar { font-size: 11px; padding: 4px 10px 3px; }
@@ -1741,7 +1743,7 @@
        mycket längre åt höger. Med marginalen åt vänster tog pilarna skyltens kant för linans kant, och efter varje steg
        stod korten 34 till 64 px för långt åt vänster, under bakåtpilen och frågetecknet (2026-11-26). */
     .post.bro:first-child, .post.spellista:first-child { margin-left: 0; }
-    .post.spellista .ram, .post.bro .ram { aspect-ratio: auto; height: auto; min-height: calc(var(--kort, 220px) * 9 / 16); max-height: calc(100% - 18px - var(--namn)); }
+    .post.spellista .ram, .post.bro .ram { aspect-ratio: auto; height: auto; min-height: calc(var(--kort, 220px) * 9 / 16); max-height: calc(100% - 18px - var(--namn-h)); }
     .post.spellista .ram { padding: 6px 12px; font-size: 13px; line-height: 1.2; }
     .spellista li { padding: 2px 0; }
     .spellista th { padding-bottom: 4px; font-size: 10px; }
@@ -1752,7 +1754,7 @@
        får det som blir kvar när linans topp, upphängningen (8 px), linan (10 px) och texten under korten dragits av,
        högst 220 px och minst 140 px brett. Avståndet mellan korten står kvar. */
     @supports (height: 100dvh) {
-      .post { --kort: clamp(140px, (100dvh - var(--linan) - var(--namn) - 18px) * 16 / 9, 220px); width: var(--kort); margin-right: calc(296px - var(--kort)); }
+      .post { --kort: clamp(140px, (100dvh - var(--linan) - var(--namn-h) - 18px) * 16 / 9, 220px); width: var(--kort); margin-right: calc(296px - var(--kort)); }
     }
   }
   /* Under 370 px höjd, som en telefon på tvären med webbläsarens fält (844×340), räckte höjden inte för raden under
@@ -3692,6 +3694,9 @@
   const kortMoment = (v, h) => (h === PROV && arDelserie(v) ? `Formelbladet · ${kurserKort(v)}`
     : `${kurserKort(v)}${bokKapitel(v, h) ? ` <span class="kap">· Kapitel ${bokKapitel(v, h)}</span>` : ""}`);
   const visaAr = (v) => v.ar != null && !arDelserie(v);
+  // En mycket lång rubrik («Andragradsfunktionens graf: parabel, symmetrilinje, extrempunkt och nollställen») står i
+  // lite mindre grader, så att den tar tre rader i stället för fyra och inte tynger kortet (Rickard 2026-11-28).
+  const langTitel = (html) => (String(html).replace(/<[^>]*>/g, "").length > 60 ? " lang" : "");
   const kortHtml = (v, i, h = "berattelser") => `
     <div class="post" data-stil="--i:${i}">
       <button type="button" data-film="${v.id}" aria-label="${attr(`${v.titel} — ${kurserLang(v)}${kapitelLang(v, h)}, ${v.moment}`)}">
@@ -3699,7 +3704,7 @@
         <span class="ram">${(v.omslagRen || v.omslag) ? `<img src="${attr(v.omslagRen || v.omslag)}" alt="" loading="lazy" draggable="false">` : ""}<span class="status"></span><span class="sett-linje" hidden><span></span></span></span>
         <span class="lina">${visaAr(v) ? `<span class="ar">År ${arText(v.ar)}</span>` : ""}</span>
         <span class="namn">${visaAr(v) ? `<span class="ar ar-lista" aria-hidden="true">År ${arText(v.ar)}</span>` : ""}
-          <span class="rad1${arDelserie(v) ? "" : " stapel"}"><span class="kurs">${kortOverst(v, h)}</span><span class="titel">${esc(kursserie(v) ? titelDelar(v)[0] : v.serie ? delNamn(v) : v.titel)}</span></span>
+          <span class="rad1${arDelserie(v) ? "" : " stapel"}"><span class="kurs${langTitel(kortOverst(v, h))}">${kortOverst(v, h)}</span><span class="titel">${esc(kursserie(v) ? titelDelar(v)[0] : v.serie ? delNamn(v) : v.titel)}</span></span>
           <span class="moment">${kortMoment(v, h)}</span>
         </span>
       </button>
@@ -3927,6 +3932,24 @@
       <span class="namn"><span class="rad1"><span class="kurs">${esc(s.namn)}</span></span><span class="moment">kommer snart</span></span>
     </div>`)).join("") + spellistorHtml(SPELEN.length, klass);
   }
+  // Texten under korten får alltid plats (Rickard 2026-11-28: «På vissa filmer ser man inte hela texten nedanför»).
+  // Ytan under linan är minst 168 px (128 på låga fönster, 80 under Spel), men blir så hög som den högsta texten på
+  // fliken kräver, så att raden med kurs och kapitel aldrig hamnar under fönstrets nederkant. Upphängningen ovanför
+  // korten ger efter, och på låga fönster blir omslagen mindre. Telefonen har korten under varandra och behöver inget.
+  function mattNamn() {
+    const valj = $("vy-valj");
+    if (innerWidth <= 700) { valj.style.removeProperty("--namn-min"); return; }
+    let hogst = 0;
+    spar.querySelectorAll(".post .namn").forEach((n) => {
+      const r = n.getBoundingClientRect();
+      if (!r.height || !n.offsetHeight) return;
+      const skala = r.height / n.offsetHeight;   // ett hovrat kort är förstorat
+      for (const e of n.children) { const b = e.getBoundingClientRect(); if (b.height) hogst = Math.max(hogst, (b.bottom - r.top) / skala); }
+    });
+    // 12 px luft under sista raden, för skuggan och för att den inte ska nudda kanten.
+    if (hogst) valj.style.setProperty("--namn-min", `${Math.ceil(hogst + 12)}px`);
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { mattNamn(); nyttMatt(); });
   function ritaHylla() {
     const delar = !!(SERIER[hylla] && SERIER[hylla].platser);
     const filmer = hylla === "berattelser" ? berattelser : delar ? null : hylla === SPEL ? [] : hyllaFilmer(hylla);
@@ -3943,6 +3966,7 @@
     if (hylla === SPEL) fyllSpellistor();
     if (harFlikar) { const flik = document.querySelector(`#flikar [data-hylla="${flikAv(hylla)}"]`); flik.id = `flik-${flikAv(hylla)}`; tidslinje.setAttribute("aria-labelledby", flik.id); }
     textrutor = [...spar.querySelectorAll(".post.spellista, .post.bro")];
+    mattNamn();
     nyttMatt();
     // Under Spel står spel och topplistor på raden, inga filmer.
     pilBak.setAttribute("aria-label", hylla === SPEL ? "Bläddra bakåt" : "Föregående filmer");
@@ -4170,7 +4194,7 @@
     malX = 0; vx = 0; if (!rullar) { rullar = true; requestAnimationFrame(loop); }
   });
   // Ändras fönstret medan linan glider mot ett mål, stannar den vid det nya slutet och inte bortom det.
-  window.addEventListener("resize", () => { nyttMatt(); x = Math.min(x, maxX()); if (malX != null) malX = Math.min(malX, maxX()); rita(); });
+  window.addEventListener("resize", () => { mattNamn(); nyttMatt(); x = Math.min(x, maxX()); if (malX != null) malX = Math.min(malX, maxX()); rita(); });
   // Piltangenterna bläddrar en skärm som pilarna vid kanterna, eller flyttar mellan korten när ett kort har fokus.
   // En tangent som hålls nere bläddrar igen först när linan stannat.
   document.addEventListener("keydown", (e) => {
