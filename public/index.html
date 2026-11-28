@@ -1428,6 +1428,11 @@
      kroppen gungar lätt), .newton-kropp (andas). */
   .newton { position: fixed; right: 14px; bottom: 0; z-index: 45; width: 102px; height: 190px; pointer-events: none; }
   .newton[hidden] { display: none; }
+  /* Tipsen i filmvalet (sökningen, formelbladets flik): Newton står på tidslinjens linje i stället för vid skärmens
+     nederkant, så att varken han eller bubblan lägger sig över texten under korten (Rickard 2026-11-28, «På vissa
+     filmer ser man inte hela texten nedanför»; tipset dolde grannkortets titel). --golv sätts av skriptet.
+     Han står till vänster om pilen framåt (right 26 px, 48 px bred), så att den går att trycka på medan han pratar. */
+  @media (min-width: 701px) { .newton.pa-linan:not(.guide) { bottom: var(--golv, 0px); right: 84px; } }
   .newton.guide { right: auto; bottom: auto; left: 0; top: 0; z-index: 45; transition: transform var(--gang, 1s) cubic-bezier(.42, 0, .58, 1); }
   .newton-figur { position: absolute; inset: 0; pointer-events: auto; cursor: pointer; animation: newton-in .75s var(--fjader) both; }
   .newton-spegel, .newton-gunga, .newton-kropp { position: absolute; inset: 0; }
@@ -7086,7 +7091,7 @@
       if (ljusFor || malEls.length) { slack(); ljusFor = null; }
       setTimeout(() => {
         if (visar) return;
-        el.hidden = true; el.classList.remove("gar", "talar", "ror", "kastar", "guide", "hoger", "speglad", "gar-steg");
+        el.hidden = true; el.classList.remove("gar", "talar", "ror", "kastar", "guide", "hoger", "speglad", "gar-steg", "pa-linan");
         helskarm();
         el.style.transform = ""; uttryck.classList.remove("syns"); ljus.classList.remove("latt");
         document.body.classList.remove("newton-syns", "guidar");
@@ -7096,6 +7101,16 @@
     }
 
     // ── Tipsen ─────────────────────────────────────────────
+    // I filmvalet står Newton på tidslinjens linje, ovanför texten under korten (se .newton.pa-linan).
+    function paLinan() {
+      const pa = aktivVy === "valj" && innerWidth > 700 && visar !== "guide";
+      const namn = pa && [...spar.querySelectorAll(".post .namn")].find((n) => n.offsetHeight);
+      if (!namn) { el.classList.remove("pa-linan"); el.style.removeProperty("--golv"); return; }
+      const linje = tidslinje.getBoundingClientRect().bottom - namn.offsetHeight;
+      el.style.setProperty("--golv", `${Math.max(0, Math.round(innerHeight - linje))}px`);
+      el.classList.add("pa-linan");
+    }
+    addEventListener("resize", () => { if (visar && visar !== "guide") paLinan(); });
     // Newton glider upp i grundställning och vinkar (eller kastar äpplet), sedan tonar tipsets
     // uttryck fram och texten skrivs.
     // markera: det tipset handlar om lyser (guldram, svagare dämpning) medan Newton pratar.
@@ -7109,6 +7124,7 @@
       if (visar !== id) return false;
       sett.add(id); ocksa.forEach((o) => sett.add(o)); spara();   // sett först när det faktiskt visas
       el.classList.remove("guide", "hoger"); el.style.transform = ""; el.style.removeProperty("--bubbla-max");
+      paLinan();
       fram();
       if (vad) { ljusFor = vad; ljus.classList.add("latt"); lys(vad()); }
       await vila(stilla ? 150 : 750);
