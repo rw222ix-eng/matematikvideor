@@ -1,5 +1,5 @@
 {
- "byggd": "2026-11-28T16:36:35.186Z",
+ "byggd": "2026-11-28T19:41:13.508Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -66835,7 +66835,7 @@
     "Matematik 2a": 5,
     "Matematik 2c": 4
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-19-avstandsformeln-v3/ma2a-19-avstandsformeln-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-19-avstandsformeln-v4/ma2a-19-avstandsformeln-1080p.mp4",
    "moment": "Avståndsformeln",
    "kortnamn": "Avståndsformeln",
    "bygger": [
@@ -66869,7 +66869,7 @@
    ],
    "beskrivning": "Våren 1962 skriver Ivan Sutherland ritprogrammet Sketchpad för datorn TX-2. När han pekar med ljuspennan ska datorn ta den punkt som ligger närmast. Men datorn vet bara punkternas koordinater. Vi räknar rutor till en punkt med Pythagoras sats, skriver om det som avståndsformeln på formelbladet och använder den för punkter bland minustalen och för punkter på samma höjd.",
    "youtube": null,
-   "langd": 471,
+   "langd": 469,
    "omslag": "omslag/ma2a-19-avstandsformeln.jpg?v=ecfb4439",
    "omslagRen": "omslag/ma2a-19-avstandsformeln-ren.jpg?v=c994672a",
    "omslagStor": null,
@@ -66891,79 +66891,79 @@
      "text": "Sutherland bestämmer att datorn ska ta den punkt som ligger närmast pennan. Och punkten måste ligga närmare än ungefär tre millimeter. Men datorn ser inga avstånd. Den vet bara var varje punkt ligger, med två tal. Hur ska den räkna ut hur långt det är mellan två punkter? Det tar vi reda på nu."
     },
     {
-     "t": 92,
+     "t": 91,
      "text": "Vi lägger ett rutnät över skärmen, ett koordinatsystem. Origo, punkten noll noll, lägger vi mitt på skärmen. x-axeln går åt höger och y-axeln går uppåt. Varje punkt får två tal. Först x, hur långt åt höger. Sen y, hur långt uppåt."
     },
     {
-     "t": 112,
+     "t": 111,
      "text": "Pennan pekar på punkten ett, två. Två punkter ligger nära pennan. Punkten A är sex, fyra. Punkten B är minus tre, minus ett. Vilken av dem ligger närmast pennan?"
     },
     {
-     "t": 128,
+     "t": 126,
      "text": "Vi börjar med A, för där kan vi räkna rutor. Från pennan går vi rakt åt höger tills vi står under A. Det är fem rutor, från ett till sex. Sen går vi rakt uppåt till A. Det är två rutor, från två till fyra. De två hjälplinjerna möts i ett rätt hörn."
     },
     {
-     "t": 148,
+     "t": 147,
      "text": "Så nu har vi en rätvinklig triangel. Kateterna är fem och två. Den raka vägen från pennan till A är hypotenusan. Hypotenusan räknar vi ut med Pythagoras sats, som står på formelbladet. a i kvadrat plus b i kvadrat är lika med c i kvadrat."
     },
     {
-     "t": 168,
+     "t": 166,
      "text": "Fem i kvadrat är tjugofem. Två i kvadrat är fyra. Tjugofem plus fyra är tjugonio. Så c i kvadrat är tjugonio. Vilket tal gånger sig självt blir tjugonio? Det är inget heltal, så vi tar räknaren. Räknaren visar först roten ur tjugonio. Tryck på knappen med pilarna och ungefär-tecknet, så blir det ungefär fem komma fyra. A ligger alltså ungefär fem komma fyra rutor från pennan."
     },
     {
-     "t": 202,
+     "t": 198,
      "text": "Men B ligger åt vänster och nedåt, bland minustalen. Där är det lätt att räkna fel med rutorna. Då är det enklare att räkna med formeln från formelbladet."
     },
     {
-     "t": 214,
+     "t": 209,
      "text": "Den heter avståndsformeln. d är avståndet. d är lika med roten ur, x två minus x ett, i kvadrat, plus y två minus y ett, i kvadrat."
     },
     {
-     "t": 226,
+     "t": 222,
      "text": "Vad betyder delarna? x två minus x ett är hur långt det är åt sidan, alltså den ena kateten. y två minus y ett är hur långt det är uppåt eller nedåt, alltså den andra kateten. Båda tas i kvadrat och läggs ihop, precis som i Pythagoras sats. Roten ur ger hypotenusan, och det är avståndet. Avståndsformeln är alltså Pythagoras sats, skriven med koordinater."
     },
     {
-     "t": 253,
+     "t": 249,
      "text": "Pennan kallar vi punkt ett, så x ett är ett och y ett är två. B är punkt två, så x två är minus tre och y två är minus ett. Vi skriver formeln igen, med talen på samma ställen. Minustalen sätter vi i parenteser, så att minuset följer med."
     },
     {
-     "t": 271,
+     "t": 267,
      "text": "Först x-delen. Minus tre minus ett är minus fyra. Det är fyra rutor åt vänster, ser du? Sen y-delen. Minus ett minus två är minus tre. Det är tre rutor nedåt."
     },
     {
-     "t": 287,
+     "t": 284,
      "text": "Men kan en sida vara minus fyra rutor lång? Nej, men det gör inget, för vi tar talet i kvadrat. Minus fyra gånger minus fyra är plus sexton, för minus gånger minus är plus. Minus tre i kvadrat är plus nio. Sexton plus nio är tjugofem. Roten ur tjugofem är fem, för fem gånger fem är tjugofem. B ligger alltså fem rutor från pennan."
     },
     {
-     "t": 314,
+     "t": 311,
      "text": "Spelar det någon roll vilken punkt vi kallar ett och vilken vi kallar två? Om vi byter, blir x-delen ett minus minus tre. Det är plus fyra. Och fyra i kvadrat är också sexton. Svaret blir detsamma, fem. Skönt, ordningen spelar ingen roll. I boken står x A minus x B i stället för x två minus x ett. Det är samma sak."
     },
     {
-     "t": 340,
+     "t": 338,
      "text": "B ligger fem rutor från pennan, och A ungefär fem komma fyra. B ligger alltså närmast, fast den ligger bland minustalen."
     },
     {
-     "t": 349,
+     "t": 347,
      "text": "Här är det lätt att göra fel. En elev lägger ihop fyra och tre och får sju rutor till B. Men sju rutor är vägen längs hjälplinjerna, runt hörnet. Den raka vägen är kortare, fem rutor."
     },
     {
-     "t": 363,
+     "t": 361,
      "text": "Säg att det finns en tredje punkt, C, i minus tre, två. C har samma y som pennan, två. Då blir y-delen två minus två, alltså noll. Noll i kvadrat är noll. Kvar står roten ur minus fyra i kvadrat, alltså roten ur sexton. Det är fyra. Formeln fungerar alltså också när punkterna ligger på samma höjd. Då är avståndet bara skillnaden i x. Och C ligger närmast av alla tre."
     },
     {
-     "t": 395,
+     "t": 393,
      "text": "Är C tillräckligt nära? Säg att en ruta på skärmen är en halv millimeter. Fyra rutor blir då två millimeter. Det är mindre än tre millimeter. Bra, då vet vi det. Så pennan fastnar vid C, och Sutherland kan flytta punkten. Nu går vi tillbaka till Sutherland."
     },
     {
-     "t": 416,
+     "t": 414,
      "text": "Sketchpad räknar ut sådana avstånd hela tiden, medan pennan rör sig över skärmen. Programmet mäter också avståndet till linjer och cirklar. En ljusprick visar var pennan är, och den hoppar till det som ligger närmast och fastnar där."
     },
     {
-     "t": 433,
+     "t": 431,
      "text": "I januari nittonhundrasextiotre lämnar Sutherland in sin doktorsavhandling om Sketchpad. Programmet blev början på datorgrafiken. När du i dag drar en punkt i ett ritprogram och den hoppar fast vid en linje, räknar datorn ut avstånd på samma sätt."
     },
     {
-     "t": 449,
+     "t": 448,
      "text": "Nu är det din tur. Pennan pekar på punkten minus två, noll. En punkt ligger i ett, fyra. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: vad blir x två minus x ett? Sen: hur långt är det från pennan till punkten?"
     }
    ],
@@ -66974,68 +66974,68 @@
      "typ": "historia"
     },
     {
-     "t": 92,
+     "t": 91,
      "rubrik": "Koordinatsystemet",
      "typ": "matte"
     },
     {
-     "t": 128,
+     "t": 126,
      "rubrik": "Räkna rutor till A",
      "typ": "matte"
     },
     {
-     "t": 148,
+     "t": 147,
      "rubrik": "Pythagoras sats ger avståndet",
      "typ": "matte"
     },
     {
-     "t": 202,
+     "t": 198,
      "rubrik": "Avståndsformeln på formelbladet",
      "typ": "matte"
     },
     {
-     "t": 253,
+     "t": 249,
      "rubrik": "Sätt in talen i formeln",
      "typ": "matte"
     },
     {
-     "t": 271,
+     "t": 267,
      "rubrik": "x-delen och y-delen",
      "typ": "matte"
     },
     {
-     "t": 287,
+     "t": 284,
      "rubrik": "Minus i kvadrat blir plus",
      "typ": "matte"
     },
     {
-     "t": 314,
+     "t": 311,
      "rubrik": "Ordningen spelar ingen roll",
      "typ": "matte"
     },
     {
-     "t": 349,
+     "t": 347,
      "rubrik": "Vanligt fel: vägen runt hörnet",
      "typ": "matte"
     },
     {
-     "t": 363,
+     "t": 361,
      "rubrik": "Punkter på samma höjd",
      "typ": "matte"
     },
     {
-     "t": 416,
+     "t": 414,
      "rubrik": "Sketchpad och datorgrafiken",
      "typ": "historia"
     },
     {
-     "t": 449,
+     "t": 448,
      "rubrik": "Pennan i (−2, 0), punkten i (1, 4)",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 449,
+    "notisFran": 448,
     "fraga": "Pennan pekar på punkten (−2, 0). En punkt ligger i (1, 4). Du ska svara på två frågor. Hur långt är det från pennan till punkten?",
     "passFraga": "Punkten A ligger i (−2, 0), och punkten B ligger i (1, 4). Du ska svara på två frågor. Hur långt är det från A till B?",
     "passDelar": [
@@ -67117,8 +67117,8 @@
     ],
     "ledtrad": {
      "text": "Gör som med pennan och B. Kalla pennan punkt ett: x₁ = −2 och y₁ = 0. Punkten är punkt två: x₂ = 1 och y₂ = 4. Sätt in talen i avståndsformeln.",
-     "t": 263,
-     "till": 349
+     "t": 259,
+     "till": 347
     },
     "losning": [
      "Pennan är punkt ett: (x₁, y₁) = (−2, 0). Punkten är punkt två: (x₂, y₂) = (1, 4).",
@@ -67130,607 +67130,607 @@
    "undertext": [
     {
      "s": 9.5,
-     "e": 14.7,
+     "e": 14.74,
      "text": "Det är våren nittonhundrasextiotvå, i staden Lexington nära Boston i USA."
     },
     {
-     "s": 15.62,
-     "e": 19.92,
+     "s": 15.54,
+     "e": 19.9,
      "text": "Ivan Sutherland är tjugotre år och studerar på universitetet M I T."
     },
     {
-     "s": 20.72,
-     "e": 24.48,
+     "s": 20.7,
+     "e": 24.5,
      "text": "Han får arbeta vid en jättelik dator som heter T X två."
     },
     {
-     "s": 25.28,
-     "e": 29.38,
+     "s": 25.3,
+     "e": 29.32,
      "text": "Den står på ett laboratorium som hör till M I T, Lincoln Laboratory."
     },
     {
-     "s": 30.48,
-     "e": 32.34,
+     "s": 30.42,
+     "e": 32.32,
      "text": "Datorn fyller ett helt rum."
     },
     {
-     "s": 33.14,
-     "e": 38.7,
+     "s": 33.12,
+     "e": 38.64,
      "text": "Till den hör en rund skärm och en ljuspenna, alltså en penna som känner av ljuset från skärmen."
     },
     {
-     "s": 39.5,
-     "e": 42.52,
+     "s": 39.44,
+     "e": 42.44,
      "text": "Sutherland skriver ett program som han kallar Sketchpad."
     },
     {
-     "s": 43.32,
-     "e": 46.12,
+     "s": 43.24,
+     "e": 45.8,
      "text": "Med det kan man rita direkt på skärmen med pennan."
     },
     {
-     "s": 46.92,
-     "e": 49.58,
+     "s": 46.6,
+     "e": 49.12,
      "text": "Det är ett av de första ritprogrammen i världen."
     },
     {
-     "s": 50.68,
-     "e": 52.92,
+     "s": 50.22,
+     "e": 52.28,
      "text": "Sutherland ritar några punkter på skärmen."
     },
     {
-     "s": 53.72,
-     "e": 57.48,
+     "s": 53.08,
+     "e": 56.82,
      "text": "Sen vill han flytta en av dem, så han pekar med pennan nära punkten."
     },
     {
-     "s": 58.28,
-     "e": 62.52,
+     "s": 57.62,
+     "e": 61.78,
      "text": "Men pennan ser en fläck av skärmen som är drygt en centimeter bred."
     },
     {
-     "s": 63.32,
-     "e": 65.72,
+     "s": 62.58,
+     "e": 64.94,
      "text": "Flera punkter kan finnas i fläcken på en gång."
     },
     {
-     "s": 66.52,
-     "e": 67.76,
+     "s": 65.74,
+     "e": 67.12,
      "text": "Vilken punkt menar han?"
     },
     {
-     "s": 68.86,
-     "e": 73.12,
+     "s": 68.22,
+     "e": 72.14,
      "text": "Sutherland bestämmer att datorn ska ta den punkt som ligger närmast pennan."
     },
     {
-     "s": 73.92,
-     "e": 77.2,
+     "s": 72.94,
+     "e": 76.38,
      "text": "Och punkten måste ligga närmare än ungefär tre millimeter."
     },
     {
-     "s": 78,
-     "e": 79.92,
+     "s": 77.18,
+     "e": 79.04,
      "text": "Men datorn ser inga avstånd."
     },
     {
-     "s": 80.72,
-     "e": 84.2,
+     "s": 79.84,
+     "e": 83,
      "text": "Den vet bara var varje punkt ligger, med två tal."
     },
     {
-     "s": 85,
-     "e": 87.86,
+     "s": 83.8,
+     "e": 86.78,
      "text": "Hur ska den räkna ut hur långt det är mellan två punkter?"
     },
     {
-     "s": 88.66,
-     "e": 89.94,
+     "s": 87.58,
+     "e": 88.8,
      "text": "Det tar vi reda på nu."
     },
     {
-     "s": 92.44,
-     "e": 95.74,
+     "s": 91.3,
+     "e": 94.58,
      "text": "Vi lägger ett rutnät över skärmen, ett koordinatsystem."
     },
     {
-     "s": 96.54,
-     "e": 99.94,
+     "s": 95.38,
+     "e": 98.66,
      "text": "Origo, punkten noll noll, lägger vi mitt på skärmen."
     },
     {
-     "s": 100.74,
-     "e": 103.58,
+     "s": 99.46,
+     "e": 102.36,
      "text": "x-axeln går åt höger och y-axeln går uppåt."
     },
     {
-     "s": 104.38,
-     "e": 106.1,
+     "s": 103.16,
+     "e": 104.76,
      "text": "Varje punkt får två tal."
     },
     {
-     "s": 106.9,
-     "e": 108.98,
+     "s": 105.56,
+     "e": 107.46,
      "text": "Först x, hur långt åt höger."
     },
     {
-     "s": 109.78,
-     "e": 111.6,
+     "s": 108.26,
+     "e": 110.06,
      "text": "Sen y, hur långt uppåt."
     },
     {
-     "s": 112.7,
-     "e": 115.16,
+     "s": 111.16,
+     "e": 113.46,
      "text": "Pennan pekar på punkten ett, två."
     },
     {
-     "s": 115.96,
-     "e": 117.68,
+     "s": 114.26,
+     "e": 116.16,
      "text": "Två punkter ligger nära pennan."
     },
     {
-     "s": 118.48,
-     "e": 120.8,
+     "s": 116.96,
+     "e": 119.16,
      "text": "Punkten A är sex, fyra."
     },
     {
-     "s": 121.6,
-     "e": 124.48,
+     "s": 119.96,
+     "e": 122.78,
      "text": "Punkten B är minus tre, minus ett."
     },
     {
-     "s": 125.28,
-     "e": 127.22,
+     "s": 123.58,
+     "e": 125.62,
      "text": "Vilken av dem ligger närmast pennan?"
     },
     {
-     "s": 128.32,
-     "e": 130.68,
+     "s": 126.72,
+     "e": 129.32,
      "text": "Vi börjar med A, för där kan vi räkna rutor."
     },
     {
-     "s": 131.48,
-     "e": 135.12,
+     "s": 130.12,
+     "e": 133.7,
      "text": "Från pennan går vi rakt åt höger tills vi står under A."
     },
     {
-     "s": 135.92,
-     "e": 138.4,
+     "s": 134.5,
+     "e": 137.1,
      "text": "Det är fem rutor, från ett till sex."
     },
     {
-     "s": 139.2,
-     "e": 141.22,
+     "s": 137.9,
+     "e": 139.76,
      "text": "Sen går vi rakt uppåt till A."
     },
     {
-     "s": 142.02,
-     "e": 144.3,
+     "s": 140.56,
+     "e": 142.96,
      "text": "Det är två rutor, från två till fyra."
     },
     {
-     "s": 145.1,
-     "e": 147.72,
+     "s": 143.76,
+     "e": 146.36,
      "text": "De två hjälplinjerna möts i ett rätt hörn."
     },
     {
-     "s": 148.82,
-     "e": 150.84,
+     "s": 147.46,
+     "e": 149.46,
      "text": "Så nu har vi en rätvinklig triangel."
     },
     {
-     "s": 151.64,
-     "e": 153.56,
+     "s": 150.26,
+     "e": 152.1,
      "text": "Kateterna är fem och två."
     },
     {
-     "s": 154.36,
-     "e": 157.64,
+     "s": 152.9,
+     "e": 156.04,
      "text": "Den raka vägen från pennan till A är hypotenusan."
     },
     {
-     "s": 158.44,
-     "e": 162.68,
+     "s": 156.84,
+     "e": 161.02,
      "text": "Hypotenusan räknar vi ut med Pythagoras sats, som står på formelbladet."
     },
     {
-     "s": 163.48,
-     "e": 167.48,
+     "s": 161.82,
+     "e": 165.44,
      "text": "a i kvadrat plus b i kvadrat är lika med c i kvadrat."
     },
     {
-     "s": 168.58,
-     "e": 170.32,
+     "s": 166.54,
+     "e": 168.1,
      "text": "Fem i kvadrat är tjugofem."
     },
     {
-     "s": 171.12,
-     "e": 172.68,
+     "s": 168.9,
+     "e": 170.38,
      "text": "Två i kvadrat är fyra."
     },
     {
-     "s": 173.48,
-     "e": 175.86,
+     "s": 171.18,
+     "e": 173.32,
      "text": "Tjugofem plus fyra är tjugonio."
     },
     {
-     "s": 176.66,
-     "e": 178.92,
+     "s": 174.12,
+     "e": 176,
      "text": "Så c i kvadrat är tjugonio."
     },
     {
-     "s": 179.72,
-     "e": 182.58,
+     "s": 176.8,
+     "e": 179.68,
      "text": "Vilket tal gånger sig självt blir tjugonio?"
     },
     {
-     "s": 184.32,
-     "e": 186.68,
+     "s": 181.2,
+     "e": 183.56,
      "text": "Det är inget heltal, så vi tar räknaren."
     },
     {
-     "s": 187.48,
-     "e": 190.22,
+     "s": 184.36,
+     "e": 186.94,
      "text": "Räknaren visar först roten ur tjugonio."
     },
     {
-     "s": 191.02,
-     "e": 196.44,
+     "s": 187.74,
+     "e": 192.92,
      "text": "Tryck på knappen med pilarna och ungefär-tecknet, så blir det ungefär fem komma fyra."
     },
     {
-     "s": 197.24,
-     "e": 201.3,
+     "s": 193.72,
+     "e": 197.52,
      "text": "A ligger alltså ungefär fem komma fyra rutor från pennan."
     },
     {
-     "s": 202.56,
-     "e": 206.36,
+     "s": 198.62,
+     "e": 202.18,
      "text": "Men B ligger åt vänster och nedåt, bland minustalen."
     },
     {
-     "s": 207.16,
-     "e": 209.3,
+     "s": 202.98,
+     "e": 205.04,
      "text": "Där är det lätt att räkna fel med rutorna."
     },
     {
-     "s": 210.1,
-     "e": 213.08,
+     "s": 205.84,
+     "e": 208.78,
      "text": "Då är det enklare att räkna med formeln från formelbladet."
     },
     {
-     "s": 214.18,
-     "e": 215.94,
+     "s": 209.88,
+     "e": 211.54,
      "text": "Den heter avståndsformeln."
     },
     {
-     "s": 216.74,
-     "e": 217.96,
+     "s": 212.34,
+     "e": 213.62,
      "text": "d är avståndet."
     },
     {
-     "s": 218.76,
-     "e": 225.66,
+     "s": 214.42,
+     "e": 221.58,
      "text": "d är lika med roten ur, x två minus x ett, i kvadrat, plus y två minus y ett, i kvadrat."
     },
     {
-     "s": 226.76,
-     "e": 227.8,
+     "s": 222.68,
+     "e": 223.7,
      "text": "Vad betyder delarna?"
     },
     {
-     "s": 228.6,
-     "e": 233.08,
+     "s": 224.5,
+     "e": 229.06,
      "text": "x två minus x ett är hur långt det är åt sidan, alltså den ena kateten."
     },
     {
-     "s": 233.88,
-     "e": 238.94,
+     "s": 229.86,
+     "e": 235.1,
      "text": "y två minus y ett är hur långt det är uppåt eller nedåt, alltså den andra kateten."
     },
     {
-     "s": 239.74,
-     "e": 243.46,
+     "s": 235.9,
+     "e": 239.46,
      "text": "Båda tas i kvadrat och läggs ihop, precis som i Pythagoras sats."
     },
     {
-     "s": 244.26,
-     "e": 247.48,
+     "s": 240.26,
+     "e": 243.34,
      "text": "Roten ur ger hypotenusan, och det är avståndet."
     },
     {
-     "s": 248.28,
-     "e": 252.14,
+     "s": 244.14,
+     "e": 248,
      "text": "Avståndsformeln är alltså Pythagoras sats, skriven med koordinater."
     },
     {
-     "s": 253.24,
-     "e": 257.52,
+     "s": 249.1,
+     "e": 253.34,
      "text": "Pennan kallar vi punkt ett, så x ett är ett och y ett är två."
     },
     {
-     "s": 258.32,
-     "e": 262.82,
+     "s": 254.14,
+     "e": 258.92,
      "text": "B är punkt två, så x två är minus tre och y två är minus ett."
     },
     {
-     "s": 263.62,
-     "e": 266.48,
+     "s": 259.72,
+     "e": 262.56,
      "text": "Vi skriver formeln igen, med talen på samma ställen."
     },
     {
-     "s": 267.28,
-     "e": 270.58,
+     "s": 263.36,
+     "e": 266.78,
      "text": "Minustalen sätter vi i parenteser, så att minuset följer med."
     },
     {
-     "s": 271.68,
-     "e": 276,
+     "s": 267.88,
+     "e": 272.32,
      "text": "Först x-delen. Minus tre minus ett är minus fyra."
     },
     {
-     "s": 276.8,
-     "e": 280.48,
+     "s": 273.12,
+     "e": 276.74,
      "text": "Det är fyra rutor åt vänster, ser du? Sen y-delen."
     },
     {
-     "s": 281.28,
-     "e": 283.74,
+     "s": 277.54,
+     "e": 280.18,
      "text": "Minus ett minus två är minus tre."
     },
     {
-     "s": 284.54,
-     "e": 285.96,
+     "s": 280.98,
+     "e": 282.3,
      "text": "Det är tre rutor nedåt."
     },
     {
-     "s": 287.24,
-     "e": 290.34,
+     "s": 284.06,
+     "e": 287.22,
      "text": "Men kan en sida vara minus fyra rutor lång?"
     },
     {
-     "s": 291.14,
-     "e": 294.16,
+     "s": 288.02,
+     "e": 291.14,
      "text": "Nej, men det gör inget, för vi tar talet i kvadrat."
     },
     {
-     "s": 294.96,
-     "e": 300.2,
+     "s": 291.94,
+     "e": 297.16,
      "text": "Minus fyra gånger minus fyra är plus sexton, för minus gånger minus är plus."
     },
     {
-     "s": 301,
-     "e": 303.3,
+     "s": 297.96,
+     "e": 300.28,
      "text": "Minus tre i kvadrat är plus nio."
     },
     {
-     "s": 304.1,
-     "e": 306.12,
+     "s": 301.08,
+     "e": 303.02,
      "text": "Sexton plus nio är tjugofem."
     },
     {
-     "s": 306.92,
-     "e": 310.68,
+     "s": 303.82,
+     "e": 307.56,
      "text": "Roten ur tjugofem är fem, för fem gånger fem är tjugofem."
     },
     {
-     "s": 311.48,
-     "e": 313.68,
+     "s": 308.36,
+     "e": 310.64,
      "text": "B ligger alltså fem rutor från pennan."
     },
     {
-     "s": 314.78,
-     "e": 318.1,
+     "s": 311.74,
+     "e": 315.1,
      "text": "Spelar det någon roll vilken punkt vi kallar ett och vilken vi kallar två?"
     },
     {
-     "s": 318.9,
-     "e": 322.42,
+     "s": 315.9,
+     "e": 319.34,
      "text": "Om vi byter, blir x-delen ett minus minus tre."
     },
     {
-     "s": 323.22,
-     "e": 324.22,
+     "s": 320.14,
+     "e": 321.16,
      "text": "Det är plus fyra."
     },
     {
-     "s": 324.98,
-     "e": 326.96,
+     "s": 321.96,
+     "e": 324.04,
      "text": "Och fyra i kvadrat är också sexton."
     },
     {
-     "s": 327.76,
-     "e": 329.48,
+     "s": 324.84,
+     "e": 326.52,
      "text": "Svaret blir detsamma, fem."
     },
     {
-     "s": 330.28,
-     "e": 332.2,
+     "s": 327.32,
+     "e": 329.3,
      "text": "Skönt, ordningen spelar ingen roll."
     },
     {
-     "s": 333,
-     "e": 337.86,
+     "s": 330.1,
+     "e": 335.22,
      "text": "I boken står x A minus x B i stället för x två minus x ett."
     },
     {
-     "s": 338.66,
-     "e": 339.66,
+     "s": 336.02,
+     "e": 337.02,
      "text": "Det är samma sak."
     },
     {
-     "s": 340.64,
-     "e": 344.68,
+     "s": 338.02,
+     "e": 342.3,
      "text": "B ligger fem rutor från pennan, och A ungefär fem komma fyra."
     },
     {
-     "s": 345.48,
-     "e": 348.52,
+     "s": 343.1,
+     "e": 346.28,
      "text": "B ligger alltså närmast, fast den ligger bland minustalen."
     },
     {
-     "s": 349.62,
-     "e": 350.88,
+     "s": 347.38,
+     "e": 348.66,
      "text": "Här är det lätt att göra fel."
     },
     {
-     "s": 351.68,
-     "e": 355.18,
+     "s": 349.46,
+     "e": 352.86,
      "text": "En elev lägger ihop fyra och tre och får sju rutor till B."
     },
     {
-     "s": 355.98,
-     "e": 359.48,
+     "s": 353.66,
+     "e": 357.08,
      "text": "Men sju rutor är vägen längs hjälplinjerna, runt hörnet."
     },
     {
-     "s": 360.28,
-     "e": 362.84,
+     "s": 357.88,
+     "e": 360.38,
      "text": "Den raka vägen är kortare, fem rutor."
     },
     {
-     "s": 363.94,
-     "e": 367.54,
+     "s": 361.48,
+     "e": 365.18,
      "text": "Säg att det finns en tredje punkt, C, i minus tre, två."
     },
     {
-     "s": 368.34,
-     "e": 370.52,
+     "s": 365.98,
+     "e": 368.2,
      "text": "C har samma y som pennan, två."
     },
     {
-     "s": 371.32,
-     "e": 374.42,
+     "s": 369,
+     "e": 372.18,
      "text": "Då blir y-delen två minus två, alltså noll."
     },
     {
-     "s": 375.22,
-     "e": 376.62,
+     "s": 372.98,
+     "e": 374.52,
      "text": "Noll i kvadrat är noll."
     },
     {
-     "s": 377.42,
-     "e": 382.1,
+     "s": 375.32,
+     "e": 379.9,
      "text": "Kvar står roten ur minus fyra i kvadrat, alltså roten ur sexton."
     },
     {
-     "s": 382.9,
-     "e": 383.9,
+     "s": 380.7,
+     "e": 381.7,
      "text": "Det är fyra."
     },
     {
-     "s": 384.4,
-     "e": 387.62,
+     "s": 382.2,
+     "e": 385.36,
      "text": "Formeln fungerar alltså också när punkterna ligger på samma höjd."
     },
     {
-     "s": 388.42,
-     "e": 390.54,
+     "s": 386.16,
+     "e": 388.3,
      "text": "Då är avståndet bara skillnaden i x."
     },
     {
-     "s": 391.34,
-     "e": 393.34,
+     "s": 389.1,
+     "e": 391.14,
      "text": "Och C ligger närmast av alla tre."
     },
     {
-     "s": 395.84,
-     "e": 397.28,
+     "s": 393.64,
+     "e": 394.98,
      "text": "Är C tillräckligt nära?"
     },
     {
-     "s": 398.08,
-     "e": 400.82,
+     "s": 395.78,
+     "e": 398.62,
      "text": "Säg att en ruta på skärmen är en halv millimeter."
     },
     {
-     "s": 401.62,
-     "e": 403.7,
+     "s": 399.42,
+     "e": 401.54,
      "text": "Fyra rutor blir då två millimeter."
     },
     {
-     "s": 404.5,
-     "e": 406.08,
+     "s": 402.34,
+     "e": 404.02,
      "text": "Det är mindre än tre millimeter."
     },
     {
-     "s": 407.26,
-     "e": 408.4,
+     "s": 405.64,
+     "e": 406.82,
      "text": "Bra, då vet vi det."
     },
     {
-     "s": 409.2,
-     "e": 412.92,
+     "s": 407.62,
+     "e": 411.32,
      "text": "Så pennan fastnar vid C, och Sutherland kan flytta punkten."
     },
     {
-     "s": 413.72,
-     "e": 415.08,
+     "s": 412.12,
+     "e": 413.52,
      "text": "Nu går vi tillbaka till Sutherland."
     },
     {
-     "s": 416.18,
-     "e": 420.9,
+     "s": 414.62,
+     "e": 419.5,
      "text": "Sketchpad räknar ut sådana avstånd hela tiden, medan pennan rör sig över skärmen."
     },
     {
-     "s": 421.7,
-     "e": 424.8,
+     "s": 420.3,
+     "e": 423.32,
      "text": "Programmet mäter också avståndet till linjer och cirklar."
     },
     {
-     "s": 425.6,
-     "e": 430.5,
+     "s": 424.12,
+     "e": 429.38,
      "text": "En ljusprick visar var pennan är, och den hoppar till det som ligger närmast och fastnar där."
     },
     {
-     "s": 433,
-     "e": 437.96,
+     "s": 431.88,
+     "e": 436.88,
      "text": "I januari nittonhundrasextiotre lämnar Sutherland in sin doktorsavhandling om Sketchpad."
     },
     {
-     "s": 438.76,
-     "e": 441.3,
+     "s": 437.68,
+     "e": 440.14,
      "text": "Programmet blev början på datorgrafiken."
     },
     {
-     "s": 442.1,
-     "e": 445.88,
+     "s": 440.94,
+     "e": 444.62,
      "text": "När du i dag drar en punkt i ett ritprogram och den hoppar fast vid en linje,"
     },
     {
-     "s": 446.3,
-     "e": 448.64,
+     "s": 444.96,
+     "e": 447.18,
      "text": "räknar datorn ut avstånd på samma sätt."
     },
     {
-     "s": 449.9,
-     "e": 450.92,
+     "s": 448.52,
+     "e": 449.52,
      "text": "Nu är det din tur."
     },
     {
-     "s": 451.72,
-     "e": 454.56,
+     "s": 450.12,
+     "e": 452.96,
      "text": "Pennan pekar på punkten minus två, noll."
     },
     {
-     "s": 455.36,
-     "e": 457.06,
+     "s": 453.76,
+     "e": 455.7,
      "text": "En punkt ligger i ett, fyra."
     },
     {
-     "s": 457.86,
-     "e": 461.52,
+     "s": 456.5,
+     "e": 460.18,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 462.32,
-     "e": 465.6,
+     "s": 460.98,
+     "e": 464.28,
      "text": "Först: vad blir x två minus x ett?"
     },
     {
-     "s": 466.4,
-     "e": 469.44,
+     "s": 465.08,
+     "e": 467.92,
      "text": "Sen: hur långt är det från pennan till punkten?"
     }
    ]
