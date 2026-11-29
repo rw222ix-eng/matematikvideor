@@ -1166,6 +1166,21 @@
     .dintur.med-bild.med-ggb > .dintur-figur-ram { grid-row: 2; }
     .dintur.med-bild.med-ggb > .dintur-ggb { grid-column: 1 / -1; }
   }
+  /* Bilden får aldrig täcka GeoGebra (Rickard 2026-11-29: «Kanske ska döljas automatiskt framför GeoGebra-rutan»).
+     Den står sticky och följde förut med ner över grafräknaren. Skriptet (hallUndanGgb) flyttar bilden till
+     marginalen bredvid Din tur när den får plats där, och fäller annars ihop den till fliken vid högerkanten.
+     Ramen står kvar på sin plats, bara bilden inuti flyttas eller döljs. */
+  .dintur-figur-ram > .dintur-figur { transform-origin: 0 0; }
+  .dintur-figur-ram.undan > .dintur-figur { visibility: hidden; }
+  .dintur-figur-ram.framme { z-index: 3; }
+  .dintur-figur-ram.framme > .dintur-figur { box-shadow: 0 18px 50px rgba(0, 0, 0, .55); }
+  .figur-flik { position: fixed; right: 0; top: 120px; z-index: 31; display: none; flex-direction: column; align-items: center; gap: 10px; width: 40px; padding: 14px 0 12px 2px; color: var(--accent); background: rgba(23, 20, 20, .94); border: 1px solid var(--accent); border-right: 0; border-radius: 12px 0 0 12px; box-shadow: -6px 8px 24px rgba(0, 0, 0, .45); transition: background .25s, color .25s; }
+  .figur-flik.syns { display: flex; }
+  .figur-flik svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .figur-flik .pil { width: 10px; height: 10px; stroke-width: 1.6; transition: transform .25s var(--lugn); }
+  .figur-flik[aria-expanded="true"] .pil { transform: scaleX(-1); }
+  .figur-flik .ord { writing-mode: vertical-rl; font: 500 10px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; }
+  .figur-flik:hover, .figur-flik:focus-visible { background: var(--accent); color: var(--bg); outline: none; }
 
   /* Om videor.json inte går att hämta, eller JavaScript är avstängt: ett besked i stället för en tom sida. */
   .laddfel { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 24px; text-align: center; background: var(--bg); }
@@ -6048,6 +6063,7 @@
     dtEl.classList.toggle("med-bild", !!d.figur && !!d.figur.bild);
     dtEl.classList.toggle("med-ggb", !!d.geogebra);
     if (d.figur) figurIakttagare.observe(fig.firstElementChild);
+    figurFramme = false; figurLage = ""; planeraUndan();
     $("dintur-lost").hidden = !tidigare;
     // Ledtråden kan stå under en del sedan förra filmen. Den flyttas hem innan delarna ritas om, annars försvinner den med dem.
     ledtradHem();
@@ -6122,6 +6138,56 @@
   }), { rootMargin: "100% 0px" });
   $("dintur-ggb-knapp").addEventListener("click", byggGgb);
   for (const typ of ["keydown", "keyup", "keypress"]) $("dintur-ggb-yta").addEventListener(typ, (e) => e.stopPropagation());
+  // Bilden får aldrig täcka GeoGebra-rutan (Rickard 2026-11-29). På bred skärm står bilden sticky och följde förut
+  // med ner över grafräknaren. Närmar den sig GeoGebra ställs den i marginalen till höger om Din tur, om den får
+  // plats där minst 340 px bred, och fälls annars ihop till fliken vid högerkanten. Fliken visar bilden igen där
+  // den stod, och ett klick i GeoGebra fäller ihop den. Ramen står kvar, så dess plats säger var bilden skulle stå.
+  // Bytena sker utan glidning: en bild som gled undan hann täcka grafräknaren under glidningen.
+  const figurFlik = document.createElement("button");
+  figurFlik.type = "button"; figurFlik.id = "dintur-figur-flik"; figurFlik.className = "figur-flik";
+  figurFlik.setAttribute("aria-controls", "dintur-figur");
+  figurFlik.innerHTML = html(`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16 L9 11 L13 14 L16 12 L21 16"/><circle cx="16" cy="9" r="1.6"/></svg><span class="ord">Bild</span><svg class="pil" viewBox="0 0 12 12" aria-hidden="true"><path d="M8 2 L4 6 L8 10"/></svg>`);
+  document.body.appendChild(figurFlik);
+  let figurLage = "", figurFramme = false, figurRaf = 0;
+  function hallUndanGgb() {
+    const ram = $("dintur-figur"), fig = ram.firstElementChild, ggbEl = $("dintur-ggb"), B = document.documentElement.clientWidth;
+    let lage = "", flytt = "";
+    if (fig && !dtEl.hidden && !ram.hidden && !ggbEl.hidden && matchMedia("(min-width: 900px)").matches) {
+      const n = ram.getBoundingClientRect(), g = ggbEl.getBoundingClientRect(), ruta = dtEl.getBoundingClientRect(), M = 12;
+      if (n.width > 0 && g.width > 0 && g.bottom > 0 && g.top < innerHeight
+        && n.left < g.right + M && n.right > g.left - M && n.top < g.bottom + M && n.bottom > g.top - M) {
+        const plats = B - ruta.right - 32;
+        lage = plats >= 340 ? "bredvid" : "undan";
+        if (lage === "bredvid") flytt = `translate(${Math.round(ruta.right + 16 - n.left)}px, 0) scale(${Math.min(1, plats / n.width).toFixed(3)})`;
+      }
+    }
+    if (lage !== "undan") figurFramme = false;
+    if (fig) fig.style.transform = flytt;
+    ram.classList.toggle("undan", lage === "undan" && !figurFramme);
+    ram.classList.toggle("framme", lage === "undan" && figurFramme);
+    figurFlik.classList.toggle("syns", lage === "undan");
+    figurFlik.setAttribute("aria-expanded", String(figurFramme));
+    figurFlik.setAttribute("aria-label", figurFramme ? "Dölj bilden" : "Visa bilden ur filmen");
+    figurFlik.title = figurFramme ? "Dölj bilden" : "Visa bilden ur filmen";
+    const nytt = lage + (figurFramme ? "+" : "");
+    if (nytt !== figurLage) {
+      if (fig && (lage !== "undan" || figurFramme)) fig.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, easing: "ease-out" });
+      if (lage === "undan" && !figurLage.startsWith("undan")) figurFlik.animate([{ transform: "translateX(100%)" }, { transform: "none" }], { duration: 300, easing: "cubic-bezier(.22, .61, .36, 1)" });
+      figurLage = nytt;
+    }
+  }
+  const planeraUndan = () => { if (!figurRaf) figurRaf = requestAnimationFrame(() => { figurRaf = 0; hallUndanGgb(); }); };
+  addEventListener("scroll", planeraUndan, { passive: true, capture: true });
+  addEventListener("resize", planeraUndan);
+  new ResizeObserver(planeraUndan).observe(dtEl);
+  const fallIhop = () => { if (figurFramme) { figurFramme = false; hallUndanGgb(); } };
+  figurFlik.addEventListener("click", () => { figurFramme = !figurFramme; hallUndanGgb(); });
+  $("dintur-ggb").addEventListener("pointerdown", fallIhop);
+  // Ett klick i GeoGebra når inte sidan, men fokus går till ramen och sidan tappar fokus.
+  addEventListener("blur", () => setTimeout(() => {
+    const a = document.activeElement;
+    if (a && a.tagName === "IFRAME" && $("dintur-ggb").contains(a)) fallIhop();
+  }, 0));
   function tillDinTur() {
     if (iHelskarm()) vaxlaHelskarm();
     // Tipset «Tryck på Din tur» är gjort när eleven tryckt: annars står det kvar med dämpningen i flera sekunder.
