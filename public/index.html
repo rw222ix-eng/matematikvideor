@@ -7177,6 +7177,19 @@
       el.classList.add("pa-linan");
     }
     addEventListener("resize", () => { if (visar && visar !== "guide") paLinan(); });
+    // Newton och bubblan får aldrig täcka GeoGebra-rutan (samordnarens beslut 2026-11-29, efter Rickards bild där
+    // tipset om Din tur låg över grafräknaren). Ett tips som skulle täcka den visas inte än: visa svarar false och
+    // tipset provas igen, till exempel när eleven skrollat förbi grafräknaren till svarsfälten. Glider rutan in
+    // under ett tips som syns, går tipset undan som när filmen börjar spela. Guiden har egna platser.
+    const ggbRutor = () => [...document.querySelectorAll(".dintur-ggb, .pass-ggb")].filter((e) => !e.hidden).map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < innerHeight);
+    const tackerGgb = (rutor) => { const g = ggbRutor(); return g.length > 0 && rutor.some((a) => g.some((r) => a.left < r.right + 8 && a.right > r.left - 8 && a.top < r.bottom + 8 && a.bottom > r.top - 8)); };
+    let ggbRaf = 0;
+    const vaktaGgb = () => { if (!ggbRaf) ggbRaf = requestAnimationFrame(() => {
+      ggbRaf = 0;
+      if (!visar || visar === "guide" || el.hidden) return;
+      if (tackerGgb([el.querySelector(".newton-figur"), el.querySelector(".newton-bubbla")].filter(Boolean).map((e) => e.getBoundingClientRect()))) gom();
+    }); };
+    addEventListener("scroll", vaktaGgb, { passive: true, capture: true }); addEventListener("resize", vaktaGgb);
     // Newton glider upp i grundställning och vinkar (eller kastar äpplet), sedan tonar tipsets
     // uttryck fram och texten skrivs.
     // markera: det tipset handlar om lyser (guldram, svagare dämpning) medan Newton pratar.
@@ -7185,6 +7198,7 @@
       if (av || sett.has(id) || visar) return false;
       if (!direkt && performance.now() - senast < 30000) return false;
       if (sokRuta.classList.contains("oppen") || passOppen() || (aktuell && (iHelskarm() || (!direkt && sp.spelar())))) return false;
+      if (id !== "guide" && tackerGgb(newtonRutor({ x: innerWidth - figur()[0] - 14, y: 0, hoger: false }, text))) return false;
       visar = id;
       if (!(await forbered(lage))) { if (visar === id) visar = null; return false; }
       if (visar !== id) return false;
