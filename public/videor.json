@@ -1,5 +1,5 @@
 {
- "byggd": "2026-11-30T19:48:09.583Z",
+ "byggd": "2026-11-30T19:54:41.305Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -23993,7 +23993,7 @@
    "bokkapitel": {
     "Matematik 1c": 3
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k3-01-forandringsfaktor-v9/ma1c-k3-01-forandringsfaktor-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k3-01-forandringsfaktor-v10/ma1c-k3-01-forandringsfaktor-1080p.mp4",
    "moment": "Förändringsfaktor",
    "kortnamn": "Förändringsfaktor",
    "bygger": [],
@@ -24010,7 +24010,7 @@
    ],
    "beskrivning": "Hösten 1929 är Irving Fisher en av de mest kända ekonomerna i USA, och han tror att aktiepriserna ska stanna där de är. Sedan rasar börsen: indexet faller med 13 % på måndagen och 12 % på svarta tisdagen, och stiger med 12 % på onsdagen. Är priserna då tillbaka? Vi räknar först steg för steg och sedan i ett enda steg med förändringsfaktorn, regeln nya värdet = gamla värdet · förändringsfaktorn åt alla tre håll, den totala förändringsfaktorn för flera dagar och upprepad förändring som 0,88³.",
    "youtube": null,
-   "langd": 612,
+   "langd": 554,
    "omslag": "omslag/ma1c-k3-01-forandringsfaktor.jpg?v=05698710",
    "omslagRen": "omslag/ma1c-k3-01-forandringsfaktor-ren.jpg?v=cc931f68",
    "omslagStor": null,
@@ -24033,90 +24033,90 @@
     },
     {
      "t": 83,
-     "text": "Två dagar senare, på måndagen, vill många människor sälja sina aktier samtidigt. Då rasar priserna, och indexet faller med tretton procent på en enda dag. På tisdagen faller det med tolv procent till, och den dagen kallas i dag för svarta tisdagen. Utanför börsen står tusentals människor och väntar på nyheter, och Fishers egna aktier faller också."
+     "text": "Två dagar senare, på måndagen, vill många människor sälja sina aktier samtidigt. Då rasar priserna, och indexet faller med tretton procent på en enda dag. På tisdagen faller det med tolv procent till. Utanför börsen står tusentals människor och väntar på nyheter, och Fishers egna aktier faller också."
     },
     {
-     "t": 108,
-     "text": "Sen, på onsdagen, stiger indexet med tolv procent. På tisdagen föll priserna med tolv procent, och på onsdagen steg de med tolv procent. Men är priserna då tillbaka där de var på tisdagsmorgonen?"
+     "t": 105,
+     "text": "Sen, på onsdagen, stiger indexet med tolv procent. Först föll det tolv procent, och sen steg det tolv procent. Är priserna då tillbaka där de var på tisdagsmorgonen?"
     },
     {
-     "t": 124,
-     "text": "Vi börjar med måndagen, när indexet var trehundra och föll med tretton procent. Hur mycket är tretton procent av trehundra? Procent betyder ju hundradelar, så en procent av trehundra är en hundradel av trehundra, och det är tre. Då är tretton procent lika med tretton gånger tre, alltså trettionio. Indexet föll med trettionio, och trehundra minus trettionio är tvåhundrasextioett."
+     "t": 119,
+     "text": "Vi börjar med måndagen, när indexet var trehundra och föll med tretton procent. Hur mycket är tretton procent av trehundra? Procent betyder hundradelar, och en hundradel av trehundra är tre. Så tretton procent är tretton gånger tre, alltså trettionio. Trehundra minus trettionio är tvåhundrasextioett."
     },
     {
-     "t": 153,
-     "text": "Det går snabbare i ett enda steg, om du tänker dig indexet som en stapel. Hela stapeln är hundra procent. Vi tar bort tretton procent från toppen, så då är hundra minus tretton kvar, alltså åttiosju procent. Och åttiosju procent är åttiosju hundradelar, som skrivs noll komma åttiosju."
+     "t": 143,
+     "text": "Det går också i ett enda steg. Tänk dig indexet som en stapel, och hela stapeln är hundra procent. Vi tar bort tretton procent från toppen, så då är åttiosju procent kvar. Åttiosju procent är åttiosju hundradelar, och det skrivs noll komma åttiosju."
     },
     {
-     "t": 175,
-     "text": "Det som är kvar får du direkt, om du multiplicerar med noll komma åttiosju. Så du tar trehundra gånger noll komma åttiosju. Hundra gånger noll komma åttiosju är åttiosju, för kommat flyttas ju två steg åt höger. Trehundra är tre gånger så mycket, så du tar tre gånger åttiosju och får tvåhundrasextioett, samma svar som förut."
+     "t": 162,
+     "text": "Det som är kvar får du direkt, om du multiplicerar med noll komma åttiosju. Så du tar trehundra gånger noll komma åttiosju. Hundra gånger noll komma åttiosju är åttiosju, för kommat flyttas två steg åt höger. Trehundra är tre gånger så mycket, och tre gånger åttiosju är tvåhundrasextioett. Samma svar."
     },
     {
-     "t": 198,
-     "text": "Talet noll komma åttiosju kallas förändringsfaktorn, och den säger hur stor del som finns kvar efter förändringen. Så regeln blir att det nya värdet är lika med det gamla värdet gånger förändringsfaktorn."
+     "t": 184,
+     "text": "Talet noll komma åttiosju säger hur stor del som finns kvar efter förändringen, och det kallas förändringsfaktorn. Regeln blir att det nya värdet är lika med det gamla värdet gånger förändringsfaktorn."
     },
     {
-     "t": 212,
-     "text": "När något ökar, gör du likadant. På onsdagen steg indexet med tolv procent. Då har du hela stapeln, hundra procent, och tolv procent till ovanpå. Det blir hundratolv procent, alltså ett komma tolv. Och fördubblas något, så har det ökat med hundra procent, och då är förändringsfaktorn två. Så förändringsfaktorn är större än ett när något ökar, och mindre än ett när något minskar."
+     "t": 199,
+     "text": "När något ökar, gör du likadant. På onsdagen steg indexet med tolv procent. Då har du hela stapeln, hundra procent, och tolv procent till ovanpå. Det blir hundratolv procent, alltså ett komma tolv. Förändringsfaktorn är större än ett när något ökar, och mindre än ett när något minskar."
     },
     {
-     "t": 240,
-     "text": "Regeln har tre delar, det gamla värdet, förändringsfaktorn och det nya värdet. Vet du två av dem, så kan du räkna ut den tredje. På tisdagen vet vi det gamla och det nya värdet, för indexet gick från tvåhundrasextioett till tvåhundratrettio. Hur många procent föll det?"
+     "t": 222,
+     "text": "Regeln har tre delar, det gamla värdet, förändringsfaktorn och det nya värdet. Vet du två av dem, så kan du räkna ut den tredje. På tisdagen gick indexet från tvåhundrasextioett till tvåhundratrettio. Hur många procent föll det?"
     },
     {
-     "t": 259,
-     "text": "Regeln säger att tvåhundrasextioett gånger förändringsfaktorn är tvåhundratrettio. Gånger tvåhundrasextioett tar du bort genom att dela med tvåhundrasextioett, så förändringsfaktorn är tvåhundratrettio delat med tvåhundrasextioett. Det tar du på räknaren, och det blir ungefär noll komma åttioåtta. Det nya värdet delat med det gamla värdet ger alltså förändringsfaktorn."
+     "t": 238,
+     "text": "Regeln säger att tvåhundrasextioett gånger förändringsfaktorn är tvåhundratrettio. Gånger tvåhundrasextioett tar du bort genom att dela med tvåhundrasextioett. Så förändringsfaktorn är tvåhundratrettio delat med tvåhundrasextioett. Det tar du på räknaren, och det blir ungefär noll komma åttioåtta. Det nya värdet delat med det gamla ger alltså förändringsfaktorn."
     },
     {
-     "t": 284,
-     "text": "Men förändringsfaktorn och förändringen i procent är lätta att blanda ihop. Förändringsfaktorn noll komma åttioåtta är det som är kvar, och det är åttioåtta procent. Förändringen är det som försvann, och det är hundra minus åttioåtta, alltså tolv procent. Så indexet föll med tolv procent."
+     "t": 265,
+     "text": "Men förändringsfaktorn och förändringen i procent är lätta att blanda ihop. Noll komma åttioåtta är det som är kvar, åttioåtta procent. Förändringen är det som försvann. Hundra minus åttioåtta är tolv, så indexet föll med tolv procent."
+    },
+    {
+     "t": 282,
+     "text": "Ibland vill du veta det gamla värdet. På onsdagskvällen var indexet tvåhundrafemtioåtta, och det hade stigit med tolv procent under dagen. Vad var det på morgonen? Regeln säger att morgonens värde gånger ett komma tolv är tvåhundrafemtioåtta. Så du delar tvåhundrafemtioåtta med ett komma tolv, och det blir ungefär tvåhundratrettio."
     },
     {
      "t": 305,
-     "text": "Man kan också vara ute efter det gamla värdet. På onsdagskvällen var indexet tvåhundrafemtioåtta, och det hade stigit med tolv procent under dagen, så vad var det på morgonen? Regeln säger att morgonens värde gånger ett komma tolv är tvåhundrafemtioåtta. Gånger ett komma tolv tar du bort genom att dela med ett komma tolv. Så du tar tvåhundrafemtioåtta delat med ett komma tolv, och det blir ungefär tvåhundratrettio, samma som på tisdagskvällen."
+     "text": "Vad händer då på två dagar efter varandra? På måndagen föll indexet med tretton procent och på tisdagen med tolv procent. Då är det lätt att tro att det föll med tretton plus tolv, alltså tjugofem procent. Men stämmer det? Det ser du när du följer förändringsfaktorerna."
     },
     {
-     "t": 334,
-     "text": "Vad händer då på två dagar efter varandra? På måndagen föll indexet med tretton procent och på tisdagen med tolv procent. Då är det lätt att tro att det föll med tretton plus tolv, alltså tjugofem procent. Men stämmer det verkligen? Nej, och det ser du när du följer förändringsfaktorerna."
+     "t": 325,
+     "text": "På måndagen multiplicerar du med noll komma åttiosju, och på tisdagen med noll komma åttioåtta. På två dagar blir det trehundra gånger noll komma åttiosju gånger noll komma åttioåtta. Förändringsfaktorerna kan du multiplicera först. Noll komma åttiosju gånger noll komma åttioåtta är ungefär noll komma sjuttiosju, och det kallas den totala förändringsfaktorn."
     },
     {
-     "t": 355,
-     "text": "På måndagen multiplicerar du med noll komma åttiosju, och på tisdagen med noll komma åttioåtta. På två dagar blir det alltså trehundra gånger noll komma åttiosju gånger noll komma åttioåtta. Förändringsfaktorerna kan du multiplicera med varandra först, och noll komma åttiosju gånger noll komma åttioåtta är ungefär noll komma sjuttiosju. Det kallas den totala förändringsfaktorn."
+     "t": 350,
+     "text": "Noll komma sjuttiosju betyder att sjuttiosju procent är kvar. Så indexet föll med tjugotre procent på två dagar, inte med tjugofem. Varför? Tisdagens tolv procent räknades på tvåhundrasextioett, inte på trehundra, och tolv procent av ett mindre tal är mindre."
     },
     {
-     "t": 381,
-     "text": "Noll komma sjuttiosju betyder att sjuttiosju procent är kvar, så indexet föll med tjugotre procent på två dagar, inte med tjugofem. Varför inte tjugofem? Jo, tisdagens tolv procent räknades på tvåhundrasextioett, inte på trehundra, och tolv procent av ett mindre tal är mindre."
+     "t": 370,
+     "text": "Kom indexet tillbaka på onsdagen? På tisdagsmorgonen var det tvåhundrasextioett. Tolv procent av tvåhundrasextioett är ungefär trettioett. Så indexet föll med trettioett, ner till tvåhundratrettio."
     },
     {
-     "t": 401,
-     "text": "Nu kan vi svara på frågan från början, om indexet är tillbaka efter tisdagens fall och onsdagens ökning. På tisdagsmorgonen var indexet tvåhundrasextioett. Tio procent av tvåhundrasextioett är ungefär tjugosex, och två procent är ungefär fem. Tillsammans blir tolv procent alltså ungefär trettioett, så indexet föll med trettioett, ner till tvåhundratrettio."
+     "t": 386,
+     "text": "På onsdagen steg det med tolv procent, men nu av tvåhundratrettio, ett mindre tal. Tolv procent av tvåhundratrettio är bara ungefär tjugoåtta. Tvåhundratrettio plus tjugoåtta är tvåhundrafemtioåtta. Indexet kom alltså inte tillbaka till tvåhundrasextioett."
+    },
+    {
+     "t": 406,
+     "text": "Med förändringsfaktorerna går det fortare. Noll komma åttioåtta gånger ett komma tolv är ungefär noll komma nittionio. Det är mindre än ett, så det är en minskning. Efter de två dagarna var indexet ungefär en procent lägre än på tisdagsmorgonen. Det stämmer med tvåhundrafemtioåtta i tidningarna."
     },
     {
      "t": 427,
-     "text": "På onsdagen steg det med tolv procent, men nu räknar du tolv procent av tvåhundratrettio. Tio procent av tvåhundratrettio är tjugotre, och två procent är nästan fem. Tillsammans blir det bara ungefär tjugoåtta, och tvåhundratrettio plus tjugoåtta är tvåhundrafemtioåtta. Indexet föll med trettioett men steg bara med tjugoåtta, så det kom inte tillbaka till tvåhundrasextioett."
+     "text": "Ibland ändras något lika mycket flera gånger i rad. Tänk om indexet hade fallit med tolv procent tre dagar i rad. Då multiplicerar du med noll komma åttioåtta tre gånger. Noll komma åttioåtta gånger noll komma åttioåtta gånger noll komma åttioåtta. Det blir långt att skriva."
     },
     {
-     "t": 453,
-     "text": "Med förändringsfaktorerna går det fortare, för noll komma åttioåtta gånger ett komma tolv är ungefär noll komma nittionio. Det är mindre än ett, alltså en minskning, och efter de två dagarna var indexet ungefär en procent lägre än på tisdagsmorgonen. Snyggt, det stämmer ju med tvåhundrafemtioåtta i tidningarna."
+     "t": 447,
+     "text": "I stället för att skriva noll komma åttioåtta tre gånger, skriver du noll komma åttioåtta upphöjt till tre, för du multiplicerar tre gånger. På räknaren skriver du noll komma åttioåtta, trycker på knappen för upphöjt till och skriver tre. Då blir det ungefär noll komma sextioåtta. Indexet hade fallit med trettiotvå procent på tre dagar, inte med trettiosex. Talet tre uppe till höger kallas exponent."
     },
     {
-     "t": 474,
-     "text": "Ibland ändras något lika mycket flera gånger i rad. Tänk om indexet hade fallit med tolv procent tre dagar i rad. Då multiplicerar du med noll komma åttioåtta tre gånger, alltså noll komma åttioåtta gånger noll komma åttioåtta gånger noll komma åttioåtta. Det blir långt att skriva, men det finns ett kortare sätt."
+     "t": 478,
+     "text": "Fisher tror fortfarande att priserna snart ska stiga igen. År nittonhundratrettio ger han ut en bok om kraschen, och där skriver han att det kommer att bli bättre. Men priserna fortsätter att falla i nästan tre år. Sommaren nittonhundratrettiotvå är indexet nere på fyrtioett, nästan nittio procent lägre än när det var som högst."
     },
     {
-     "t": 496,
-     "text": "Vi skriver noll komma åttioåtta bara en gång och sätter ett litet tal uppe till höger, noll komma åttioåtta upphöjt till tre. Det lilla talet kallas exponent, och det säger hur många gånger du multiplicerar med förändringsfaktorn. På räknaren skriver du noll komma åttioåtta, trycker på knappen för upphöjt till och skriver tre, och då blir det ungefär noll komma sextioåtta. Indexet hade alltså fallit med trettiotvå procent på tre dagar, inte med trettiosex."
-    },
-    {
-     "t": 530,
-     "text": "Fisher tror fortfarande att priserna snart ska stiga igen. År nittonhundratrettio ger han ut en bok om kraschen, och där skriver han att det kommer att bli bättre. Men priserna fortsätter att falla i nästan tre år, och sommaren nittonhundratrettiotvå är indexet nere på fyrtioett. I september nittonhundratjugonio var det trehundraåttioett, så det har fallit med nästan nittio procent."
-    },
-    {
-     "t": 556,
+     "t": 500,
      "text": "Fisher förlorar nästan alla sina pengar, för han köpte ju aktierna med lånade pengar, och han har inte ens råd att behålla sitt hus. Därför köper universitetet Yale huset, och sen hyr Fisher det av universitetet, så att han kan bo kvar. I källaren räknar medhjälparna ändå ut förändringen i procent, vecka efter vecka, i flera år till."
     },
     {
-     "t": 581,
+     "t": 524,
      "text": "Nu är det din tur. En aktie kostar tvåhundra dollar. En dag faller priset med tio procent, och nästa dag stiger det med tio procent. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Vad kostar aktien efter de två dagarna? Först: Vad är den totala förändringsfaktorn för de två dagarna? Det behöver du för att ta reda på det. Sen: Räkna ut vad aktien kostar."
     }
    ],
@@ -24147,88 +24147,88 @@
      "typ": "historia"
     },
     {
-     "t": 108,
+     "t": 105,
      "rubrik": "Frågan: tillbaka efter −12 % och +12 %?",
      "typ": "historia"
     },
     {
-     "t": 124,
+     "t": 119,
      "rubrik": "Minus 13 % steg för steg",
      "typ": "matte"
     },
     {
-     "t": 153,
+     "t": 143,
      "rubrik": "100 % − 13 % = 87 %",
      "typ": "matte"
     },
     {
-     "t": 198,
+     "t": 184,
      "rubrik": "Förändringsfaktorn 0,87",
      "typ": "matte"
     },
     {
-     "t": 212,
+     "t": 199,
      "rubrik": "Ökning: förändringsfaktorn 1,12",
      "typ": "matte"
     },
     {
-     "t": 240,
+     "t": 222,
      "rubrik": "Nya värdet = gamla värdet · förändringsfaktorn",
      "typ": "matte"
     },
     {
-     "t": 284,
+     "t": 265,
      "rubrik": "Faktorn mot förändringen i procent",
      "typ": "matte"
     },
     {
-     "t": 305,
+     "t": 282,
      "rubrik": "Det gamla värdet",
      "typ": "matte"
     },
     {
-     "t": 334,
+     "t": 305,
      "rubrik": "Två dagar i rad",
      "typ": "matte"
     },
     {
-     "t": 401,
+     "t": 370,
      "rubrik": "Svaret på frågan",
      "typ": "matte"
     },
     {
-     "t": 453,
+     "t": 406,
      "rubrik": "Den totala förändringsfaktorn",
      "typ": "matte"
     },
     {
-     "t": 474,
+     "t": 427,
      "rubrik": "Samma förändring flera gånger",
      "typ": "matte"
     },
     {
-     "t": 496,
+     "t": 447,
      "rubrik": "Exponenten: 0,88³",
      "typ": "matte"
     },
     {
-     "t": 530,
+     "t": 478,
      "rubrik": "Kraschen fortsätter",
      "typ": "historia"
     },
     {
-     "t": 556,
+     "t": 500,
      "rubrik": "Fisher förlorar huset",
      "typ": "historia"
     },
     {
-     "t": 581,
+     "t": 524,
      "rubrik": "Din tur: −10 % och +10 %",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 581,
+    "notisFran": 524,
     "fraga": "En aktie kostar 200 dollar. En dag faller priset med 10 %, och nästa dag stiger det med 10 %. Du ska svara på två frågor. Vad kostar aktien efter de två dagarna?",
     "slut": [
      "Först: Vad är den totala förändringsfaktorn för de två dagarna? Det behöver du för att ta reda på det.",
@@ -24317,7 +24317,7 @@
     ],
     "ledtrad": {
      "text": "Ett fall med 10 % ger förändringsfaktorn 0,90, och en ökning med 10 % ger 1,10. Multiplicera dem med varandra, så får du den totala förändringsfaktorn. Multiplicera sedan 200 med den.",
-     "t": 453
+     "t": 406
     },
     "losning": [
      "Första dagen faller priset med 10 %. Kvar är 100 % − 10 % = 90 % = 0,90.",
@@ -24329,657 +24329,612 @@
    "undertext": [
     {
      "s": 9.5,
-     "e": 14.08,
+     "e": 14.14,
      "text": "Det är hösten nittonhundratjugonio, och Irving Fisher bor i staden New Haven,"
     },
     {
-     "s": 14.32,
-     "e": 15.32,
+     "s": 14.4,
+     "e": 15.4,
      "text": "nära New York."
     },
     {
-     "s": 15.9,
-     "e": 21.04,
+     "s": 16,
+     "e": 21.26,
      "text": "Han är professor vid universitetet Yale, och han är en av de mest kända ekonomerna i USA."
     },
     {
-     "s": 21.94,
-     "e": 26.94,
+     "s": 22.06,
+     "e": 27.16,
      "text": "I källaren i hans hus räknar medhjälpare varje vecka ut hur mycket priserna på varor"
     },
     {
-     "s": 26.98,
-     "e": 28.54,
+     "s": 27.2,
+     "e": 28.86,
      "text": "har ändrats, i procent."
     },
     {
-     "s": 29.34,
-     "e": 32.02,
+     "s": 29.66,
+     "e": 32.32,
      "text": "Siffrorna trycks sen i tidningar över hela landet."
     },
     {
-     "s": 33.12,
-     "e": 37.32,
+     "s": 33.42,
+     "e": 37.62,
      "text": "Fisher har också köpt aktier, och mycket av pengarna till dem har han lånat."
     },
     {
-     "s": 38.12,
-     "e": 44.18,
+     "s": 38.42,
+     "e": 44.74,
      "text": "En aktie är en liten del av ett företag, så den som äger en aktie äger en bit av företaget."
     },
     {
-     "s": 44.98,
-     "e": 50.4,
+     "s": 45.54,
+     "e": 50.74,
      "text": "Aktierna köps och säljs på börsen i New York, och priset på dem ändras hela tiden."
     },
     {
-     "s": 51.5,
-     "e": 55.34,
+     "s": 51.84,
+     "e": 55.72,
      "text": "Den femtonde oktober håller Fisher ett tal på en middag i New York."
     },
     {
-     "s": 56.14,
-     "e": 59.46,
+     "s": 56.52,
+     "e": 59.94,
      "text": "Han säger att priserna på aktier har stigit till en hög nivå,"
     },
     {
-     "s": 59.84,
-     "e": 61.98,
+     "s": 60.3,
+     "e": 62.58,
      "text": "och att de ser ut att stanna där för alltid."
     },
     {
-     "s": 63.08,
-     "e": 68.58,
+     "s": 63.68,
+     "e": 68.88,
      "text": "Tidningarna mäter priserna på börsen med ett enda tal, som heter Dow Jones-indexet."
     },
     {
-     "s": 69.38,
-     "e": 73.82,
+     "s": 69.68,
+     "e": 74.12,
      "text": "Det visar hur dyra trettio stora företags aktier är, alla tillsammans."
     },
     {
-     "s": 74.62,
-     "e": 76.98,
+     "s": 74.92,
+     "e": 77.24,
      "text": "Stiger priserna, så stiger indexet."
     },
     {
-     "s": 77.98,
-     "e": 82.1,
+     "s": 78.04,
+     "e": 82.06,
      "text": "På lördagen den tjugosjätte oktober är indexet ungefär trehundra."
     },
     {
-     "s": 83.2,
-     "e": 88.18,
+     "s": 83.16,
+     "e": 88.22,
      "text": "Två dagar senare, på måndagen, vill många människor sälja sina aktier samtidigt."
     },
     {
-     "s": 88.98,
-     "e": 93.98,
+     "s": 89.02,
+     "e": 93.88,
      "text": "Då rasar priserna, och indexet faller med tretton procent på en enda dag."
     },
     {
-     "s": 94.78,
-     "e": 100.08,
-     "text": "På tisdagen faller det med tolv procent till, och den dagen kallas i dag för svarta tisdagen."
+     "s": 94.68,
+     "e": 97.3,
+     "text": "På tisdagen faller det med tolv procent till."
     },
     {
-     "s": 101.12,
-     "e": 104.7,
+     "s": 98.1,
+     "e": 101.68,
      "text": "Utanför börsen står tusentals människor och väntar på nyheter,"
     },
     {
-     "s": 105.1,
-     "e": 107.38,
+     "s": 102.04,
+     "e": 104.28,
      "text": "och Fishers egna aktier faller också."
     },
     {
-     "s": 108.48,
-     "e": 112.12,
+     "s": 105.38,
+     "e": 109,
      "text": "Sen, på onsdagen, stiger indexet med tolv procent."
     },
     {
-     "s": 113.1,
-     "e": 118.38,
-     "text": "På tisdagen föll priserna med tolv procent, och på onsdagen steg de med tolv procent."
+     "s": 109.8,
+     "e": 113.32,
+     "text": "Först föll det tolv procent, och sen steg det tolv procent."
     },
     {
-     "s": 119.18,
-     "e": 122.2,
-     "text": "Men är priserna då tillbaka där de var på tisdagsmorgonen?"
+     "s": 114.72,
+     "e": 117.36,
+     "text": "Är priserna då tillbaka där de var på tisdagsmorgonen?"
     },
     {
-     "s": 124.7,
-     "e": 129.04,
+     "s": 119.86,
+     "e": 124.32,
      "text": "Vi börjar med måndagen, när indexet var trehundra och föll med tretton procent."
     },
     {
-     "s": 129.84,
-     "e": 132.44,
+     "s": 125.12,
+     "e": 127.7,
      "text": "Hur mycket är tretton procent av trehundra?"
     },
     {
-     "s": 133.28,
-     "e": 139.6,
-     "text": "Procent betyder ju hundradelar, så en procent av trehundra är en hundradel av trehundra,"
+     "s": 128.5,
+     "e": 133.12,
+     "text": "Procent betyder hundradelar, och en hundradel av trehundra är tre."
     },
     {
-     "s": 139.92,
-     "e": 140.92,
-     "text": "och det är tre."
+     "s": 133.92,
+     "e": 137.98,
+     "text": "Så tretton procent är tretton gånger tre, alltså trettionio."
     },
     {
-     "s": 141.48,
-     "e": 145.96,
-     "text": "Då är tretton procent lika med tretton gånger tre, alltså trettionio."
+     "s": 138.78,
+     "e": 142.42,
+     "text": "Trehundra minus trettionio är tvåhundrasextioett."
     },
     {
-     "s": 146.8,
-     "e": 152.52,
-     "text": "Indexet föll med trettionio, och trehundra minus trettionio är tvåhundrasextioett."
+     "s": 143.52,
+     "e": 145.34,
+     "text": "Det går också i ett enda steg."
     },
     {
-     "s": 153.62,
-     "e": 157.82,
-     "text": "Det går snabbare i ett enda steg, om du tänker dig indexet som en stapel."
+     "s": 146.14,
+     "e": 150.4,
+     "text": "Tänk dig indexet som en stapel, och hela stapeln är hundra procent."
     },
     {
-     "s": 158.62,
-     "e": 160.6,
-     "text": "Hela stapeln är hundra procent."
+     "s": 151.2,
+     "e": 155.36,
+     "text": "Vi tar bort tretton procent från toppen, så då är åttiosju procent kvar."
     },
     {
-     "s": 161.4,
-     "e": 166.08,
-     "text": "Vi tar bort tretton procent från toppen, så då är hundra minus tretton kvar,"
+     "s": 156.16,
+     "e": 161.2,
+     "text": "Åttiosju procent är åttiosju hundradelar, och det skrivs noll komma åttiosju."
     },
     {
-     "s": 166.5,
-     "e": 168,
-     "text": "alltså åttiosju procent."
-    },
-    {
-     "s": 168.8,
-     "e": 174,
-     "text": "Och åttiosju procent är åttiosju hundradelar, som skrivs noll komma åttiosju."
-    },
-    {
-     "s": 175.1,
-     "e": 179.04,
+     "s": 162.3,
+     "e": 166.26,
      "text": "Det som är kvar får du direkt, om du multiplicerar med noll komma åttiosju."
     },
     {
-     "s": 179.84,
-     "e": 182.72,
+     "s": 167.06,
+     "e": 169.88,
      "text": "Så du tar trehundra gånger noll komma åttiosju."
     },
     {
-     "s": 183.56,
-     "e": 188.76,
-     "text": "Hundra gånger noll komma åttiosju är åttiosju, för kommat flyttas ju två steg åt höger."
+     "s": 170.68,
+     "e": 175.9,
+     "text": "Hundra gånger noll komma åttiosju är åttiosju, för kommat flyttas två steg åt höger."
     },
     {
-     "s": 189.56,
-     "e": 195.36,
-     "text": "Trehundra är tre gånger så mycket, så du tar tre gånger åttiosju och får tvåhundrasextioett,"
+     "s": 176.7,
+     "e": 183.48,
+     "text": "Trehundra är tre gånger så mycket, och tre gånger åttiosju är tvåhundrasextioett. Samma svar."
     },
     {
-     "s": 195.76,
-     "e": 196.9,
-     "text": "samma svar som förut."
+     "s": 184.58,
+     "e": 189.6,
+     "text": "Talet noll komma åttiosju säger hur stor del som finns kvar efter förändringen,"
     },
     {
-     "s": 198,
-     "e": 203.68,
-     "text": "Talet noll komma åttiosju kallas förändringsfaktorn, och den säger hur stor del som finns"
+     "s": 189.92,
+     "e": 191.86,
+     "text": "och det kallas förändringsfaktorn."
     },
     {
-     "s": 203.76,
-     "e": 205.26,
-     "text": "kvar efter förändringen."
+     "s": 192.66,
+     "e": 198.1,
+     "text": "Regeln blir att det nya värdet är lika med det gamla värdet gånger förändringsfaktorn."
     },
     {
-     "s": 206.06,
-     "e": 211.38,
-     "text": "Så regeln blir att det nya värdet är lika med det gamla värdet gånger förändringsfaktorn."
-    },
-    {
-     "s": 212.48,
-     "e": 214.48,
+     "s": 199.2,
+     "e": 201.22,
      "text": "När något ökar, gör du likadant."
     },
     {
-     "s": 215.28,
-     "e": 217.96,
+     "s": 202.02,
+     "e": 204.78,
      "text": "På onsdagen steg indexet med tolv procent."
     },
     {
-     "s": 218.76,
-     "e": 223.24,
+     "s": 205.58,
+     "e": 210.18,
      "text": "Då har du hela stapeln, hundra procent, och tolv procent till ovanpå."
     },
     {
-     "s": 224.04,
-     "e": 227.44,
+     "s": 210.98,
+     "e": 214.5,
      "text": "Det blir hundratolv procent, alltså ett komma tolv."
     },
     {
-     "s": 228.24,
-     "e": 233.06,
-     "text": "Och fördubblas något, så har det ökat med hundra procent, och då är förändringsfaktorn två."
+     "s": 215.92,
+     "e": 221.12,
+     "text": "Förändringsfaktorn är större än ett när något ökar, och mindre än ett när något minskar."
     },
     {
-     "s": 233.86,
-     "e": 239.36,
-     "text": "Så förändringsfaktorn är större än ett när något ökar, och mindre än ett när något minskar."
-    },
-    {
-     "s": 240.46,
-     "e": 245.5,
+     "s": 222.22,
+     "e": 227.32,
      "text": "Regeln har tre delar, det gamla värdet, förändringsfaktorn och det nya värdet."
     },
     {
-     "s": 246.3,
-     "e": 248.74,
+     "s": 228.12,
+     "e": 230.64,
      "text": "Vet du två av dem, så kan du räkna ut den tredje."
     },
     {
-     "s": 249.54,
-     "e": 255.82,
-     "text": "På tisdagen vet vi det gamla och det nya värdet, för indexet gick från tvåhundrasextioett till tvåhundratrettio."
+     "s": 231.44,
+     "e": 235.72,
+     "text": "På tisdagen gick indexet från tvåhundrasextioett till tvåhundratrettio."
     },
     {
-     "s": 256.62,
-     "e": 257.9,
+     "s": 236.52,
+     "e": 237.8,
      "text": "Hur många procent föll det?"
     },
     {
-     "s": 259,
-     "e": 263.92,
+     "s": 238.9,
+     "e": 244.18,
      "text": "Regeln säger att tvåhundrasextioett gånger förändringsfaktorn är tvåhundratrettio."
     },
     {
-     "s": 264.72,
-     "e": 268.88,
-     "text": "Gånger tvåhundrasextioett tar du bort genom att dela med tvåhundrasextioett,"
+     "s": 244.98,
+     "e": 249.26,
+     "text": "Gånger tvåhundrasextioett tar du bort genom att dela med tvåhundrasextioett."
     },
     {
-     "s": 269.26,
-     "e": 273.36,
-     "text": "så förändringsfaktorn är tvåhundratrettio delat med tvåhundrasextioett."
+     "s": 250.06,
+     "e": 254.6,
+     "text": "Så förändringsfaktorn är tvåhundratrettio delat med tvåhundrasextioett."
     },
     {
-     "s": 274.16,
-     "e": 277.86,
+     "s": 255.4,
+     "e": 259.14,
      "text": "Det tar du på räknaren, och det blir ungefär noll komma åttioåtta."
     },
     {
-     "s": 278.66,
-     "e": 283.04,
-     "text": "Det nya värdet delat med det gamla värdet ger alltså förändringsfaktorn."
+     "s": 259.94,
+     "e": 263.94,
+     "text": "Det nya värdet delat med det gamla ger alltså förändringsfaktorn."
     },
     {
-     "s": 284.14,
-     "e": 288.38,
+     "s": 265.04,
+     "e": 269.32,
      "text": "Men förändringsfaktorn och förändringen i procent är lätta att blanda ihop."
     },
     {
-     "s": 289.18,
-     "e": 294.34,
-     "text": "Förändringsfaktorn noll komma åttioåtta är det som är kvar, och det är åttioåtta procent."
+     "s": 270.12,
+     "e": 273.58,
+     "text": "Noll komma åttioåtta är det som är kvar, åttioåtta procent."
     },
     {
-     "s": 295.14,
-     "e": 299.24,
-     "text": "Förändringen är det som försvann, och det är hundra minus åttioåtta,"
+     "s": 274.38,
+     "e": 276.1,
+     "text": "Förändringen är det som försvann."
     },
     {
-     "s": 299.62,
-     "e": 300.9,
-     "text": "alltså tolv procent."
+     "s": 276.9,
+     "e": 281.74,
+     "text": "Hundra minus åttioåtta är tolv, så indexet föll med tolv procent."
     },
     {
-     "s": 301.7,
-     "e": 303.9,
-     "text": "Så indexet föll med tolv procent."
+     "s": 282.84,
+     "e": 284.8,
+     "text": "Ibland vill du veta det gamla värdet."
     },
     {
-     "s": 305,
-     "e": 307.14,
-     "text": "Man kan också vara ute efter det gamla värdet."
+     "s": 285.6,
+     "e": 291.34,
+     "text": "På onsdagskvällen var indexet tvåhundrafemtioåtta, och det hade stigit med tolv procent under dagen."
     },
     {
-     "s": 307.94,
-     "e": 312.92,
-     "text": "På onsdagskvällen var indexet tvåhundrafemtioåtta, och det hade stigit med tolv procent"
+     "s": 292.14,
+     "e": 293.14,
+     "text": "Vad var det på morgonen?"
     },
     {
-     "s": 312.96,
-     "e": 314.98,
-     "text": "under dagen, så vad var det på morgonen?"
-    },
-    {
-     "s": 315.78,
-     "e": 320.72,
+     "s": 293.92,
+     "e": 298.9,
      "text": "Regeln säger att morgonens värde gånger ett komma tolv är tvåhundrafemtioåtta."
     },
     {
-     "s": 321.52,
-     "e": 325.18,
-     "text": "Gånger ett komma tolv tar du bort genom att dela med ett komma tolv."
+     "s": 299.7,
+     "e": 304.82,
+     "text": "Så du delar tvåhundrafemtioåtta med ett komma tolv, och det blir ungefär tvåhundratrettio."
     },
     {
-     "s": 325.98,
-     "e": 331.5,
-     "text": "Så du tar tvåhundrafemtioåtta delat med ett komma tolv, och det blir ungefär tvåhundratrettio,"
-    },
-    {
-     "s": 331.88,
-     "e": 333.22,
-     "text": "samma som på tisdagskvällen."
-    },
-    {
-     "s": 334.32,
-     "e": 336.72,
+     "s": 305.92,
+     "e": 308.3,
      "text": "Vad händer då på två dagar efter varandra?"
     },
     {
-     "s": 337.52,
-     "e": 342.3,
+     "s": 309.1,
+     "e": 313.94,
      "text": "På måndagen föll indexet med tretton procent och på tisdagen med tolv procent."
     },
     {
-     "s": 343.38,
-     "e": 347.98,
+     "s": 314.74,
+     "e": 319.24,
      "text": "Då är det lätt att tro att det föll med tretton plus tolv, alltså tjugofem procent."
     },
     {
-     "s": 348.78,
-     "e": 350.08,
-     "text": "Men stämmer det verkligen?"
+     "s": 320.04,
+     "e": 321.04,
+     "text": "Men stämmer det?"
     },
     {
-     "s": 351.26,
-     "e": 354.44,
-     "text": "Nej, och det ser du när du följer förändringsfaktorerna."
+     "s": 322.14,
+     "e": 324.68,
+     "text": "Det ser du när du följer förändringsfaktorerna."
     },
     {
-     "s": 355.54,
-     "e": 361.4,
+     "s": 325.78,
+     "e": 331.12,
      "text": "På måndagen multiplicerar du med noll komma åttiosju, och på tisdagen med noll komma åttioåtta."
     },
     {
-     "s": 362.2,
-     "e": 367.62,
-     "text": "På två dagar blir det alltså trehundra gånger noll komma åttiosju gånger noll komma åttioåtta."
+     "s": 331.92,
+     "e": 337.72,
+     "text": "På två dagar blir det trehundra gånger noll komma åttiosju gånger noll komma åttioåtta."
     },
     {
-     "s": 368.42,
-     "e": 371.5,
-     "text": "Förändringsfaktorerna kan du multiplicera med varandra först,"
+     "s": 338.52,
+     "e": 341.14,
+     "text": "Förändringsfaktorerna kan du multiplicera först."
     },
     {
-     "s": 371.9,
-     "e": 376.96,
-     "text": "och noll komma åttiosju gånger noll komma åttioåtta är ungefär noll komma sjuttiosju."
+     "s": 341.94,
+     "e": 346.8,
+     "text": "Noll komma åttiosju gånger noll komma åttioåtta är ungefär noll komma sjuttiosju,"
     },
     {
-     "s": 377.76,
-     "e": 380.12,
-     "text": "Det kallas den totala förändringsfaktorn."
+     "s": 347.1,
+     "e": 349.62,
+     "text": "och det kallas den totala förändringsfaktorn."
     },
     {
-     "s": 381.22,
-     "e": 384.7,
-     "text": "Noll komma sjuttiosju betyder att sjuttiosju procent är kvar,"
+     "s": 350.72,
+     "e": 354.28,
+     "text": "Noll komma sjuttiosju betyder att sjuttiosju procent är kvar."
     },
     {
-     "s": 385.2,
-     "e": 389.38,
-     "text": "så indexet föll med tjugotre procent på två dagar, inte med tjugofem."
+     "s": 355.08,
+     "e": 360.58,
+     "text": "Så indexet föll med tjugotre procent på två dagar, inte med tjugofem. Varför?"
     },
     {
-     "s": 390.18,
-     "e": 391.22,
-     "text": "Varför inte tjugofem?"
+     "s": 361.38,
+     "e": 366.3,
+     "text": "Tisdagens tolv procent räknades på tvåhundrasextioett, inte på trehundra,"
     },
     {
-     "s": 392.02,
-     "e": 397.3,
-     "text": "Jo, tisdagens tolv procent räknades på tvåhundrasextioett, inte på trehundra,"
-    },
-    {
-     "s": 397.74,
-     "e": 400.32,
+     "s": 366.62,
+     "e": 369.4,
      "text": "och tolv procent av ett mindre tal är mindre."
     },
     {
-     "s": 401.42,
-     "e": 407.52,
-     "text": "Nu kan vi svara på frågan från början, om indexet är tillbaka efter tisdagens fall och onsdagens ökning."
+     "s": 370.5,
+     "e": 372.36,
+     "text": "Kom indexet tillbaka på onsdagen?"
     },
     {
-     "s": 408.32,
-     "e": 411.22,
-     "text": "På tisdagsmorgonen var indexet tvåhundrasextioett."
+     "s": 373.16,
+     "e": 375.88,
+     "text": "På tisdagsmorgonen var det tvåhundrasextioett."
     },
     {
-     "s": 412.02,
-     "e": 417.94,
-     "text": "Tio procent av tvåhundrasextioett är ungefär tjugosex, och två procent är ungefär fem."
+     "s": 376.68,
+     "e": 380.6,
+     "text": "Tolv procent av tvåhundrasextioett är ungefär trettioett."
     },
     {
-     "s": 418.74,
-     "e": 424.2,
-     "text": "Tillsammans blir tolv procent alltså ungefär trettioett, så indexet föll med trettioett,"
+     "s": 381.4,
+     "e": 385.18,
+     "text": "Så indexet föll med trettioett, ner till tvåhundratrettio."
     },
     {
-     "s": 424.54,
-     "e": 425.9,
-     "text": "ner till tvåhundratrettio."
+     "s": 386.28,
+     "e": 390.72,
+     "text": "På onsdagen steg det med tolv procent, men nu av tvåhundratrettio,"
     },
     {
-     "s": 427,
-     "e": 432.48,
-     "text": "På onsdagen steg det med tolv procent, men nu räknar du tolv procent av tvåhundratrettio."
+     "s": 391.04,
+     "e": 392.04,
+     "text": "ett mindre tal."
     },
     {
-     "s": 433.28,
-     "e": 438.18,
-     "text": "Tio procent av tvåhundratrettio är tjugotre, och två procent är nästan fem."
+     "s": 392.8,
+     "e": 396.46,
+     "text": "Tolv procent av tvåhundratrettio är bara ungefär tjugoåtta."
     },
     {
-     "s": 438.98,
-     "e": 445.68,
-     "text": "Tillsammans blir det bara ungefär tjugoåtta, och tvåhundratrettio plus tjugoåtta är tvåhundrafemtioåtta."
+     "s": 397.26,
+     "e": 401.08,
+     "text": "Tvåhundratrettio plus tjugoåtta är tvåhundrafemtioåtta."
     },
     {
-     "s": 446.48,
-     "e": 452.68,
-     "text": "Indexet föll med trettioett men steg bara med tjugoåtta, så det kom inte tillbaka till tvåhundrasextioett."
+     "s": 401.88,
+     "e": 405.12,
+     "text": "Indexet kom alltså inte tillbaka till tvåhundrasextioett."
     },
     {
-     "s": 453.78,
-     "e": 458.36,
-     "text": "Med förändringsfaktorerna går det fortare, för noll komma åttioåtta gånger ett komma"
+     "s": 406.22,
+     "e": 408.34,
+     "text": "Med förändringsfaktorerna går det fortare."
     },
     {
-     "s": 458.44,
-     "e": 460.98,
-     "text": "tolv är ungefär noll komma nittionio."
+     "s": 409.14,
+     "e": 413.86,
+     "text": "Noll komma åttioåtta gånger ett komma tolv är ungefär noll komma nittionio."
     },
     {
-     "s": 461.78,
-     "e": 467.38,
-     "text": "Det är mindre än ett, alltså en minskning, och efter de två dagarna var indexet ungefär"
+     "s": 414.66,
+     "e": 417.04,
+     "text": "Det är mindre än ett, så det är en minskning."
     },
     {
-     "s": 467.48,
-     "e": 469.98,
-     "text": "en procent lägre än på tisdagsmorgonen."
+     "s": 417.84,
+     "e": 423.02,
+     "text": "Efter de två dagarna var indexet ungefär en procent lägre än på tisdagsmorgonen."
     },
     {
-     "s": 471.02,
-     "e": 473.84,
-     "text": "Snyggt, det stämmer ju med tvåhundrafemtioåtta i tidningarna."
+     "s": 423.92,
+     "e": 426.54,
+     "text": "Det stämmer med tvåhundrafemtioåtta i tidningarna."
     },
     {
-     "s": 474.94,
-     "e": 478,
+     "s": 427.64,
+     "e": 430.84,
      "text": "Ibland ändras något lika mycket flera gånger i rad."
     },
     {
-     "s": 478.8,
-     "e": 482.38,
+     "s": 431.64,
+     "e": 435.32,
      "text": "Tänk om indexet hade fallit med tolv procent tre dagar i rad."
     },
     {
-     "s": 483.18,
-     "e": 488.5,
-     "text": "Då multiplicerar du med noll komma åttioåtta tre gånger, alltså noll komma åttioåtta"
+     "s": 436.12,
+     "e": 439.38,
+     "text": "Då multiplicerar du med noll komma åttioåtta tre gånger."
     },
     {
-     "s": 488.78,
-     "e": 491.84,
-     "text": "gånger noll komma åttioåtta gånger noll komma åttioåtta."
+     "s": 440.18,
+     "e": 444.2,
+     "text": "Noll komma åttioåtta gånger noll komma åttioåtta gånger noll komma åttioåtta."
     },
     {
-     "s": 492.72,
-     "e": 495.74,
-     "text": "Det blir långt att skriva, men det finns ett kortare sätt."
+     "s": 445.18,
+     "e": 446.38,
+     "text": "Det blir långt att skriva."
     },
     {
-     "s": 496.84,
-     "e": 501.94,
-     "text": "Vi skriver noll komma åttioåtta bara en gång och sätter ett litet tal uppe till höger,"
+     "s": 447.48,
+     "e": 453,
+     "text": "I stället för att skriva noll komma åttioåtta tre gånger, skriver du noll komma åttioåtta"
     },
     {
-     "s": 502.52,
-     "e": 504.94,
-     "text": "noll komma åttioåtta upphöjt till tre."
+     "s": 453.1,
+     "e": 456.38,
+     "text": "upphöjt till tre, för du multiplicerar tre gånger."
     },
     {
-     "s": 505.74,
-     "e": 511.7,
-     "text": "Det lilla talet kallas exponent, och det säger hur många gånger du multiplicerar med förändringsfaktorn."
+     "s": 457.18,
+     "e": 463.02,
+     "text": "På räknaren skriver du noll komma åttioåtta, trycker på knappen för upphöjt till och skriver tre."
     },
     {
-     "s": 512.5,
-     "e": 517.54,
-     "text": "På räknaren skriver du noll komma åttioåtta, trycker på knappen för upphöjt till och"
+     "s": 463.82,
+     "e": 466.18,
+     "text": "Då blir det ungefär noll komma sextioåtta."
     },
     {
-     "s": 517.6,
-     "e": 521.4,
-     "text": "skriver tre, och då blir det ungefär noll komma sextioåtta."
+     "s": 466.98,
+     "e": 471.7,
+     "text": "Indexet hade fallit med trettiotvå procent på tre dagar, inte med trettiosex."
     },
     {
-     "s": 522.2,
-     "e": 526.08,
-     "text": "Indexet hade alltså fallit med trettiotvå procent på tre dagar,"
+     "s": 472.5,
+     "e": 475.68,
+     "text": "Talet tre uppe till höger kallas exponent."
     },
     {
-     "s": 526.54,
-     "e": 527.9,
-     "text": "inte med trettiosex."
-    },
-    {
-     "s": 530.4,
-     "e": 533.58,
+     "s": 478.18,
+     "e": 481.44,
      "text": "Fisher tror fortfarande att priserna snart ska stiga igen."
     },
     {
-     "s": 534.38,
-     "e": 538.9,
+     "s": 482.24,
+     "e": 486.7,
      "text": "År nittonhundratrettio ger han ut en bok om kraschen, och där skriver han att det kommer"
     },
     {
-     "s": 538.96,
-     "e": 539.96,
+     "s": 486.74,
+     "e": 487.74,
      "text": "att bli bättre."
     },
     {
-     "s": 540.62,
-     "e": 546.22,
-     "text": "Men priserna fortsätter att falla i nästan tre år, och sommaren nittonhundratrettiotvå"
+     "s": 488.32,
+     "e": 491.44,
+     "text": "Men priserna fortsätter att falla i nästan tre år."
     },
     {
-     "s": 546.28,
-     "e": 548.26,
-     "text": "är indexet nere på fyrtioett."
+     "s": 492.24,
+     "e": 495.86,
+     "text": "Sommaren nittonhundratrettiotvå är indexet nere på fyrtioett,"
     },
     {
-     "s": 549.2,
-     "e": 555.5,
-     "text": "I september nittonhundratjugonio var det trehundraåttioett, så det har fallit med nästan nittio procent."
+     "s": 496.2,
+     "e": 499.16,
+     "text": "nästan nittio procent lägre än när det var som högst."
     },
     {
-     "s": 556.74,
-     "e": 561.52,
+     "s": 500.34,
+     "e": 505.08,
      "text": "Fisher förlorar nästan alla sina pengar, för han köpte ju aktierna med lånade pengar,"
     },
     {
-     "s": 562.04,
-     "e": 564.08,
+     "s": 505.46,
+     "e": 507.34,
      "text": "och han har inte ens råd att behålla sitt hus."
     },
     {
-     "s": 564.98,
-     "e": 569.94,
+     "s": 508.14,
+     "e": 513.12,
      "text": "Därför köper universitetet Yale huset, och sen hyr Fisher det av universitetet,"
     },
     {
-     "s": 570.16,
-     "e": 571.16,
+     "s": 513.32,
+     "e": 514.32,
      "text": "så att han kan bo kvar."
     },
     {
-     "s": 572.06,
-     "e": 576.1,
+     "s": 515.12,
+     "e": 518.86,
      "text": "I källaren räknar medhjälparna ändå ut förändringen i procent,"
     },
     {
-     "s": 576.52,
-     "e": 579.24,
+     "s": 519.18,
+     "e": 521.68,
      "text": "vecka efter vecka, i flera år till."
     },
     {
-     "s": 581.74,
-     "e": 582.82,
+     "s": 524.18,
+     "e": 525.18,
      "text": "Nu är det din tur."
     },
     {
-     "s": 583.62,
-     "e": 585.78,
+     "s": 525.82,
+     "e": 528,
      "text": "En aktie kostar tvåhundra dollar."
     },
     {
-     "s": 586.58,
-     "e": 591.52,
+     "s": 528.8,
+     "e": 533.72,
      "text": "En dag faller priset med tio procent, och nästa dag stiger det med tio procent."
     },
     {
-     "s": 592.44,
-     "e": 596.32,
+     "s": 534.52,
+     "e": 538.42,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 597.12,
-     "e": 599.68,
+     "s": 539.22,
+     "e": 541.8,
      "text": "Vad kostar aktien efter de två dagarna?"
     },
     {
-     "s": 600.7,
-     "e": 605.06,
+     "s": 542.6,
+     "e": 546.82,
      "text": "Först: Vad är den totala förändringsfaktorn för de två dagarna?"
     },
     {
-     "s": 605.86,
-     "e": 607.44,
+     "s": 547.62,
+     "e": 549.12,
      "text": "Det behöver du för att ta reda på det."
     },
     {
-     "s": 608.42,
-     "e": 610.96,
+     "s": 549.92,
+     "e": 552.6,
      "text": "Sen: Räkna ut vad aktien kostar."
     }
    ]
