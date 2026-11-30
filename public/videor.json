@@ -1,5 +1,5 @@
 {
- "byggd": "2026-11-30T03:12:09.818Z",
+ "byggd": "2026-11-30T03:25:57.609Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -29452,7 +29452,7 @@
    "bokkapitel": {
     "Matematik 1c": 6
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k6-03-berakna-vinklar-v15/ma1c-k6-03-berakna-vinklar-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k6-03-berakna-vinklar-v16/ma1c-k6-03-berakna-vinklar-1080p.mp4",
    "moment": "Beräkna vinklar i en triangel då sidorna är kända",
    "kortnamn": "Beräkna vinklar",
    "bygger": [
@@ -29471,145 +29471,149 @@
    ],
    "beskrivning": "Lutande tornet i Pisa stängdes 1990, för att det lutade lite mer för varje år. Gruppen som skulle rädda det ville veta lutningen i grader, men ett snöre från tornets kant gav bara två längder. Vi ritar triangeln, väljer kvot och räknar baklänges från kvoten till vinkeln med arcussinus och arcustangens, och tar fram den andra vinkeln i triangeln.",
    "youtube": null,
-   "langd": 836,
-   "omslag": "omslag/ma1c-k6-03-berakna-vinklar.jpg?v=7de30a09",
-   "omslagRen": "omslag/ma1c-k6-03-berakna-vinklar-ren.jpg?v=6b249dbc",
+   "langd": 767,
+   "omslag": "omslag/ma1c-k6-03-berakna-vinklar.jpg?v=c261725c",
+   "omslagRen": "omslag/ma1c-k6-03-berakna-vinklar-ren.jpg?v=523ae0b3",
    "omslagStor": null,
    "repliker": [
     {
      "t": 9,
-     "text": "Det är år nittonhundranittio, och vi är i staden Pisa i Italien. Där står ett torn av vit marmor. Tornet är över åttahundra år gammalt, och det lutar. Marken under den södra sidan är mjukare än under den norra. Så tornet har lutat ända sedan det byggdes, och för varje år lutar det lite mer."
+     "text": "Det är år nittonhundranittio, och vi är i staden Pisa i Italien, där ett torn av vit marmor står. Tornet är över åttahundra år gammalt, och det lutar, för marken under den södra sidan är mjukare än under den norra. Så tornet har lutat ända sedan det byggdes, och för varje år lutar det lite mer."
     },
     {
-     "t": 33,
-     "text": "I januari nittonhundranittio stängs tornet för alla besökare. Italiens regering är rädd att tornet ska rasa. Därför samlar regeringen en grupp experter som ska rädda tornet. En av experterna är John Burland. Han är ingenjör i London, och han forskar om mark som sjunker under tunga byggnader."
+     "t": 31,
+     "text": "I januari nittonhundranittio stängs tornet för alla besökare, eftersom Italiens regering är rädd att det ska rasa. Därför samlar regeringen en grupp experter som ska rädda tornet. En av experterna är John Burland, som är ingenjör i London och forskar om mark som sjunker under tunga byggnader."
     },
     {
-     "t": 55,
-     "text": "Gruppen bestämmer att tornet ska luta en halv grad mindre. Tornet ska inte bli rakt, bara luta lite mindre. Men först måste Burland veta hur många grader tornet lutar nu."
+     "t": 50,
+     "text": "Gruppen bestämmer att tornet ska luta en halv grad mindre. Det ska alltså inte bli rakt, bara luta lite mindre. Men först måste Burland veta hur många grader tornet lutar nu."
     },
     {
-     "t": 69,
-     "text": "Hur mäter man lutningen? Man tar ett snöre med en tyngd i änden. Tyngden drar snöret rakt ner mot marken. Snöret hänger från en kant högt uppe på tornet och når marken fyra komma tre meter vid sidan av tornets fot. Från foten och upp längs tornet till kanten är det fyrtiosex meter."
+     "t": 63,
+     "text": "Hur mäter man lutningen? Man tar ett snöre med en tyngd i änden, och tyngden drar snöret rakt ner mot marken. Snöret hänger från en kant högt uppe på tornet och når marken fyra komma tre meter vid sidan av tornets fot. Från foten och upp längs tornet till kanten är det fyrtiosex meter."
     },
     {
-     "t": 91,
-     "text": "Snöret ger alltså två längder. Men gruppen vill veta lutningen i grader. Hur många grader lutar tornet?"
+     "t": 84,
+     "text": "Snöret ger alltså två längder, men gruppen vill veta lutningen i grader. Hur många grader lutar tornet?"
     },
     {
-     "t": 102,
-     "text": "Lutningen kan vi faktiskt räkna ut, med de två längderna. Vi börjar med tornet, snöret och marken. Tillsammans bildar de en triangel. Snöret hänger rakt ner, så där snöret möter marken blir hörnet helt rakt. Ett sånt hörn kallas en rät vinkel, och en rät vinkel är nittio grader."
+     "t": 94,
+     "text": "Lutningen kan vi faktiskt räkna ut med de två längderna. Tornet, snöret och marken bildar ju tillsammans en triangel. Snöret hänger rakt ner, så där snöret möter marken blir hörnet helt rakt. Ett sånt hörn kallas en rät vinkel, och en rät vinkel är nittio grader."
     },
     {
-     "t": 125,
-     "text": "Var syns lutningen i triangeln? Uppe vid kanten, mellan tornet och snöret. Där är det en smal vinkel. Lutar tornet mer, blir vinkeln större. Det är den vinkeln vi vill veta, och vi kallar den v."
+     "t": 113,
+     "text": "Var syns lutningen i triangeln? Den sitter uppe vid kanten, mellan tornet och snöret, där det är en smal vinkel. Lutar tornet mer, så blir vinkeln större. Det är den vinkeln vi vill veta, och vi kallar den v."
     },
     {
-     "t": 142,
-     "text": "Nu ger vi triangelns sidor namn. Vilken sida är längst? Det är tornet, fyrtiosex meter. Tornet ligger mitt emot den räta vinkeln. Den längsta sidan kallas hypotenusa, och de två andra sidorna kallas kateter."
+     "t": 130,
+     "text": "Nu ger vi triangelns sidor namn. Vilken sida är längst, tror du? Det är tornet, fyrtiosex meter, och det ligger mitt emot den räta vinkeln. Den längsta sidan kallas hypotenusa, och de två andra sidorna kallas kateter."
     },
     {
-     "t": 160,
-     "text": "Kateterna får namn efter vinkeln v. Tänk dig att du står uppe i hörnet där v är. Vilken sida ligger mitt emot dig? Det är sträckan på marken, fyra komma tre meter. Sträckan på marken kallas motstående katet. Snöret går ut från ditt hörn och ligger intill v. Därför kallas snöret närliggande katet."
+     "t": 146,
+     "text": "Kateterna får namn efter vinkeln v. Tänk dig att du står uppe i hörnet där v är. Vilken sida ligger då mitt emot dig? Det är sträckan på marken, fyra komma tre meter, och den kallas motstående katet. Snöret går ut från ditt hörn och ligger intill v, så snöret kallas närliggande katet."
     },
     {
-     "t": 185,
-     "text": "Men hur kan två längder säga något om en vinkel? Man kan se det på det här sättet. Tänk dig att tornet lutar mer. Då hamnar snöret längre bort från foten, så sträckan på marken blir längre. Och lutar tornet mindre, blir sträckan kortare."
+     "t": 168,
+     "text": "Men hur kan två längder säga något om en vinkel? Tänk dig att tornet lutar mer. Då hamnar snöret längre bort från foten, och sträckan på marken blir längre. Och lutar tornet mindre, blir sträckan kortare."
     },
     {
-     "t": 203,
-     "text": "Fast ett högre torn ger också en längre sträcka, även om tornet lutar lika mycket. Är tornet dubbelt så högt, blir sträckan på marken dubbelt så lång. Därför delar vi sträckan på marken med tornet. Då får båda tornen samma tal, för både sträckan och tornet blev dubbelt så långa. Ett tal delat med ett annat kallas en kvot, och varje lutning har sin egen kvot."
+     "t": 184,
+     "text": "Fast ett högre torn ger också en längre sträcka, även om tornet lutar lika mycket. Är tornet dubbelt så högt, blir ju sträckan på marken dubbelt så lång. Därför delar vi sträckan på marken med tornet. Då får båda tornen samma tal, för både sträckan och tornet blev dubbelt så långa. Ett tal delat med ett annat kallas en kvot, och varje lutning har sin egen kvot."
     },
     {
-     "t": 230,
-     "text": "Den här kvoten har ett namn. Kvoten kallas sinus för vinkeln v, och sinus står på formelbladet, under rubriken Trigonometri. Titta på triangeln på bladet. Vinkeln heter v, precis som hos oss. Sidan a står mitt emot v, så a är motstående katet. Sidan b går ut från v, så b är närliggande katet. Sidan c är den längsta sidan, så c är hypotenusan."
+     "t": 210,
+     "text": "Och den här kvoten har faktiskt ett namn. Den kallas sinus för vinkeln v."
     },
     {
-     "t": 261,
-     "text": "Bredvid triangeln står tre formler. Den första är sinus v. Den är a delat med c, alltså motstående katet delat med hypotenusan. Oj, vad jobbigt att säga hela den meningen. Därför räcker det med a och c på bladet. Den andra är cosinus v, b delat med c. Den tredje är tangens v, a delat med b."
+     "t": 216,
+     "text": "Sinus står på formelbladet, under rubriken Trigonometri. Titta på triangeln på bladet, så ser du att vinkeln heter v, precis som hos oss. Sidan a står mitt emot v, så a är motstående katet. Sidan b går ut från v, så b är närliggande katet. Och sidan c är den längsta sidan, så c är hypotenusan."
     },
     {
-     "t": 290,
-     "text": "Nu läser vi av vår triangel på samma sätt. Vi börjar i vinkeln v, uppe vid kanten. Sträckan på marken står mitt emot v, så a är fyra komma tre. Tornet är den längsta sidan, så c är fyrtiosex. Vilken formel har både a och c? Sinus v är a delat med c. Där finns både a och c."
+     "t": 241,
+     "text": "Bredvid triangeln står tre formler, och den första är sinus v. Den är a delat med c, alltså motstående katet delat med hypotenusan. Det är en lång mening att säga varje gång, så på bladet räcker det med a och c. Den andra är cosinus v, b delat med c, och den tredje är tangens v, a delat med b."
     },
     {
-     "t": 315,
-     "text": "Vi skriver formeln först. Sinus v är lika med a delat med c. Sen skriver vi formeln igen med talen. I formeln står a, och här är a fyra komma tre. Under bråkstrecket står c, och här är c fyrtiosex. Vinkeln v vet vi inte än, så v står kvar. Så sinus v är lika med fyra komma tre delat med fyrtiosex."
+     "t": 266,
+     "text": "Nu läser vi av vår triangel på samma sätt, och vi börjar i vinkeln v, uppe vid kanten. Sträckan på marken står mitt emot v, så a är fyra komma tre. Tornet är den längsta sidan, så c är fyrtiosex. Vilken formel har då både a och c? Jo, sinus v är a delat med c, så där finns både a och c."
     },
     {
-     "t": 342,
-     "text": "Nu vet vi kvoten, men vi söker vinkeln. Kan vi gissa först? Fyra komma tre är mycket mindre än fyrtiosex, så kvoten är liten. Då är vinkeln också liten, bara några grader. Varje vinkel har sin egen kvot, och räknaren vet vilken. Så räknaren kan gå baklänges, från kvoten till vinkeln, som när man går hem samma väg som man kom. Den vägen kallas arcussinus."
+     "t": 291,
+     "text": "Vi skriver formeln först, precis som på bladet. Sinus v är lika med a delat med c. Sen skriver vi formeln igen, med talen på samma ställen. Här är a fyra komma tre, och under bråkstrecket står c, som är fyrtiosex. Vinkeln v vet vi inte än, så v står kvar. Så sinus v är lika med fyra komma tre delat med fyrtiosex."
     },
     {
-     "t": 372,
-     "text": "Arcussinus står på räknarens sinusknapp, och arcussinus skrivs sin med en liten minus etta uppe till höger. Minus ettan betyder baklänges, inte minus och inte ett delat med sinus. Man når arcussinus genom att trycka två gånger på sinusknappen. Nu får vi inte glömma att kolla att räknaren räknar i grader. Då står det DEG högst upp på skärmen. Står det något annat, tryck på mode, välj DEGREE och tryck enter."
+     "t": 316,
+     "text": "Nu vet vi kvoten, men vi söker vinkeln. Kan vi gissa först? Fyra komma tre är mycket mindre än fyrtiosex, så kvoten är liten, och då är vinkeln också liten, bara några grader. Varje vinkel har sin egen kvot, och räknaren vet vilken. Därför kan räknaren gå baklänges, från kvoten till vinkeln, som när du går hem samma väg som du kom. Den vägen kallas arcussinus."
     },
     {
-     "t": 406,
-     "text": "Så v är lika med arcussinus av fyra komma tre delat med fyrtiosex. På räknaren trycker vi två gånger på sin. Sen skriver vi hela divisionen, fyra komma tre delat med fyrtiosex. Avrunda inte kvoten först, alltså stryk inga decimaler, för då kan svaret bli fel. Vi stänger parentesen och trycker enter. Räknaren ger ungefär fem komma fyra. Tornet lutar alltså ungefär fem komma fyra grader. Bara några grader, precis som vi gissade. Det låter lite, men vid kanten hänger tornet ut över fyra meter."
+     "t": 344,
+     "text": "Arcussinus står på räknarens sinusknapp, och den skrivs sin med en liten minus etta uppe till höger. Minus ettan betyder baklänges, och inte minus och inte ett delat med sinus. Du når arcussinus genom att trycka två gånger på sinusknappen. Kolla också att räknaren räknar i grader. Då står det DEG högst upp på skärmen. Står det något annat, tryck på mode, välj DEGREE och tryck enter."
     },
     {
-     "t": 445,
-     "text": "Så vad är skillnaden mellan sinus och arcussinus? Sinus går från vinkeln till kvoten. Fem komma fyra grader ger till exempel kvoten noll komma noll nio. Arcussinus går åt andra hållet, från noll komma noll nio till fem komma fyra grader. Här är det lätt att blanda ihop kvoten och vinkeln. En elev säger kanske att tornet lutar noll komma noll nio grader. Men då skulle tornet stå nästan helt rakt. Noll komma noll nio är kvoten, alltså sinus v, och inte vinkeln."
+     "t": 375,
+     "text": "Så v är lika med arcussinus av fyra komma tre delat med fyrtiosex. På räknaren trycker du två gånger på sin och skriver sen hela divisionen, fyra komma tre delat med fyrtiosex. Avrunda inte kvoten först, det vill säga stryk inga decimaler, för då kan svaret bli fel. Stäng parentesen och tryck enter. Räknaren ger ungefär fem komma fyra, och tornet lutar alltså ungefär fem komma fyra grader. Det är bara några grader, precis som vi gissade, men vid kanten hänger tornet ut över fyra meter."
     },
     {
-     "t": 482,
-     "text": "Vi kan också välja en annan kvot. Tänk om vi inte visste hur långt tornet är. Då kan vi mäta snöret i stället, och snöret är fyrtiofem komma åtta meter långt. Snöret är närliggande katet. Nu känner vi de två kateterna. Vilken kvot ska vi välja då?"
+     "t": 412,
+     "text": "Så vad är skillnaden mellan sinus och arcussinus? Sinus går från vinkeln till kvoten, så fem komma fyra grader ger till exempel kvoten noll komma noll nio. Arcussinus går åt andra hållet, från noll komma noll nio till fem komma fyra grader. Här är det lätt att blanda ihop kvoten och vinkeln. En elev säger kanske att tornet lutar noll komma noll nio grader. Men då skulle tornet stå nästan helt rakt. Noll komma noll nio är ju kvoten, alltså sinus v, och inte vinkeln."
     },
     {
-     "t": 501,
-     "text": "Om vi går tillbaka till sinus, så ser vi att där fanns både a och c, de två sidorna vi kände. Så regeln är den här. Vi väljer formeln där båda sidorna vi känner finns med. Nu läser vi av igen, från vinkeln v. Sträckan på marken står fortfarande mitt emot v, så a är fyra komma tre. Snöret går ut från v, så b är fyrtiofem komma åtta. Vilken formel har både a och b?"
+     "t": 446,
+     "text": "Vi kan också välja en annan kvot. Tänk om vi inte visste hur långt tornet är. Då kan vi mäta snöret i stället, och det är fyrtiofem komma åtta meter långt. Snöret är ju närliggande katet, så nu känner vi de två kateterna. Vilken kvot ska vi välja då?"
     },
     {
-     "t": 532,
-     "text": "Titta på formelbladet. Tangens v är a delat med b. Där finns både a och b."
+     "t": 463,
+     "text": "Gå tillbaka till sinus, så ser du att där fanns både a och c, de två sidorna vi kände. Regeln är alltså att vi väljer formeln där båda sidorna vi känner finns med. Nu läser vi av igen, från vinkeln v. Sträckan på marken står fortfarande mitt emot v, så a är fyra komma tre. Snöret går ut från v, så b är fyrtiofem komma åtta. Vilken formel har både a och b?"
     },
     {
-     "t": 540,
-     "text": "Vi skriver formeln först. Tangens v är lika med a delat med b. Sen sätter vi in talen. Här är a fyra komma tre, och b är fyrtiofem komma åtta. Så tangens v är lika med fyra komma tre delat med fyrtiofem komma åtta."
+     "t": 491,
+     "text": "På formelbladet ser du att tangens v är a delat med b, och där finns både a och b."
     },
     {
-     "t": 559,
-     "text": "Vi går baklänges igen, med arcustangens. Arcustangens når man genom att trycka två gånger på tangensknappen. Så v är lika med arcustangens av fyra komma tre delat med fyrtiofem komma åtta. Räknaren ger ungefär fem komma fyra igen. Som vi ser blir det samma vinkel, för det är ju samma triangel. Känner man snöret och tornet, är det b och c. Då blir det cosinus och arcuscosinus."
+     "t": 498,
+     "text": "Vi skriver formeln först. Tangens v är lika med a delat med b, och sen sätter vi in talen på samma ställen. Här är a fyra komma tre, och b är fyrtiofem komma åtta. Så tangens v är lika med fyra komma tre delat med fyrtiofem komma åtta."
     },
     {
-     "t": 590,
-     "text": "Triangeln har en vinkel till, nere vid tornets fot. Hur stor är vinkeln vid foten? Tänk dig att du klipper av triangelns tre hörn och lägger hörnen bredvid varandra. Då bildar hörnen alltid en rak linje. Och en rak linje är hundraåttio grader."
+     "t": 516,
+     "text": "Vi går baklänges igen, nu med arcustangens. Arcustangens når du genom att trycka två gånger på tangensknappen. Så v är lika med arcustangens av fyra komma tre delat med fyrtiofem komma åtta, och räknaren ger ungefär fem komma fyra igen. Det blir samma vinkel, för det är ju samma triangel. Känner du snöret och tornet, är det b och c, och då blir det cosinus och arcuscosinus."
     },
     {
-     "t": 610,
-     "text": "Alla tre vinklarna blir alltså hundraåttio grader tillsammans. Den räta vinkeln tar nittio. Då blir det nittio kvar till de två andra vinklarna. Vinkeln uppe är fem komma fyra, så vinkeln vid foten är nittio minus fem komma fyra. Det kan vi räkna enklare så här. Nittio minus fem är åttiofem, och minus noll komma fyra till. Noll komma fyra är fyra tiondelar. Tar vi fyra tiondelar från en hel, blir sex tiondelar kvar. Så det blir åttiofyra komma sex grader. Tornet står alltså nästan rakt upp. Tillbaka till Burland och tornet."
+     "t": 544,
+     "text": "Triangeln har en vinkel till, nere vid tornets fot. Hur stor är vinkeln vid foten? Tänk dig att du klipper av triangelns tre hörn och lägger hörnen bredvid varandra. Då bildar hörnen alltid en rak linje, och en rak linje är hundraåttio grader."
     },
     {
-     "t": 654,
-     "text": "Nu vet gruppen att tornet lutar fem komma fyra grader. År nittonhundranittiotre lägger de sexhundra ton bly vid tornets norra sida. Blyet trycker ner den norra sidan och håller emot lutningen."
+     "t": 562,
+     "text": "Alla tre vinklarna blir alltså hundraåttio grader tillsammans. Den räta vinkeln tar nittio, så det blir nittio kvar till de två andra vinklarna. Vinkeln uppe är fem komma fyra, så vinkeln vid foten är nittio minus fem komma fyra. Nittio minus fem är åttiofem, och sen är det minus noll komma fyra kvar. Noll komma fyra är fyra tiondelar, och tar du fyra tiondelar från en hel, blir sex tiondelar kvar. Så det blir åttiofyra komma sex grader, och tornet står nästan rakt upp."
     },
     {
-     "t": 670,
-     "text": "Sen borrar de snett in under den norra sidan. Genom borrhålen drar de ut lite jord i taget. Två gånger om dagen mäter de tornet. Långsamt sjunker den norra sidan, och toppen kommer tillbaka."
+     "t": 597,
+     "text": "Nu vet gruppen att tornet lutar fem komma fyra grader. År nittonhundranittiotre lägger de sexhundra ton bly vid tornets norra sida. Blyet trycker ner den sidan, så att det håller emot lutningen."
     },
     {
-     "t": 687,
-     "text": "År tvåtusenett når snöret marken bara tre komma nio meter från foten. Nittonhundranittio var det fyra komma tre meter, så tornet har blivit lite rakare. Hur många grader lutar tornet nu? Vi läser av från vinkeln v. Sträckan på marken står mitt emot v, så a är tre komma nio. Tornet är den längsta sidan, så c är fyrtiosex. Vilken formel har både a och c?"
+     "t": 612,
+     "text": "Sen borrar de snett in under den norra sidan och drar ut lite jord i taget genom borrhålen. Två gånger om dagen mäter de tornet, och långsamt sjunker den norra sidan, så att toppen kommer tillbaka."
+    },
+    {
+     "t": 626,
+     "text": "År tvåtusenett når snöret marken bara tre komma nio meter från foten. Nittonhundranittio var det fyra komma tre meter, så tornet har blivit lite rakare. Men hur många grader lutar tornet nu? Vi läser av från vinkeln v. Sträckan på marken står mitt emot v, så a är tre komma nio. Tornet är den längsta sidan, så c är fyrtiosex. Vilken formel har både a och c?"
+    },
+    {
+     "t": 656,
+     "text": "Titta på formelbladet igen. Sinus v är a delat med c, och där finns både a och c."
+    },
+    {
+     "t": 664,
+     "text": "Formeln säger att sinus v är lika med a delat med c. Sen sätter vi in talen, och här är a tre komma nio och c är fyrtiosex. Så sinus v är lika med tre komma nio delat med fyrtiosex."
+    },
+    {
+     "t": 680,
+     "text": "Vi går baklänges med arcussinus, och det blir två tryck på sinusknappen och sen hela divisionen. Räknaren ger ungefär fyra komma nio grader, och förut var det fem komma fyra. Hur mycket är fem komma fyra minus fyra komma nio? Räkna uppåt från fyra komma nio. Upp till fem är en tiondel, och upp till fem komma fyra är fyra tiondelar till. Det blir fem tiondelar, så skillnaden är noll komma fem. Tornet lutar alltså en halv grad mindre, precis som gruppen ville."
     },
     {
      "t": 717,
-     "text": "Titta på formelbladet. Sinus v är a delat med c. Där finns både a och c."
+     "text": "I december tvåtusenett öppnas tornet igen för besökare, och nu lutar det ungefär lika mycket som för tvåhundra år sedan. Gruppen räknar med att det dröjer ungefär trehundra år innan tornet lutar lika mycket som nittonhundranittio."
     },
     {
-     "t": 725,
-     "text": "Vi skriver formeln. Sinus v är lika med a delat med c. Sen sätter vi in talen. Här är a tre komma nio, och c är fyrtiosex. Så sinus v är lika med tre komma nio delat med fyrtiosex."
-    },
-    {
-     "t": 742,
-     "text": "Vi går baklänges med arcussinus. Två tryck på sinusknappen, och sen hela divisionen. Räknaren ger ungefär fyra komma nio grader. Förut var det fem komma fyra. Hur mycket är fem komma fyra minus fyra komma nio? Vi räknar uppåt från fyra komma nio. Upp till fem är en tiondel, och upp till fem komma fyra är fyra tiondelar till. Det blir fem tiondelar, så skillnaden är noll komma fem. Tornet lutar alltså en halv grad mindre, precis som gruppen ville. Tillbaka till tornet i Pisa."
-    },
-    {
-     "t": 784,
-     "text": "I december tvåtusenett öppnas tornet igen för besökare. Nu lutar tornet ungefär lika mycket som för tvåhundra år sedan. Gruppen räknar med att det dröjer ungefär trehundra år innan tornet lutar lika mycket som nittonhundranittio."
-    },
-    {
-     "t": 802,
+     "t": 734,
      "text": "Nu är det din tur. Tänk dig ett annat torn som också lutar. Det är lägre än tornet i Pisa. Från foten och upp längs tornet till kanten är det tio meter. Ett snöre med en tyngd hänger rakt ner från kanten. Det når marken en meter från tornets fot. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: Hur många grader lutar tornet? Sen: Hur stor är vinkeln nere vid tornets fot?"
     }
    ],
@@ -29620,63 +29624,63 @@
      "typ": "historia"
     },
     {
-     "t": 55,
+     "t": 50,
      "rubrik": "Hur många grader lutar tornet?",
      "typ": "historia"
     },
     {
-     "t": 102,
+     "t": 94,
      "rubrik": "Triangeln och sidornas namn",
      "typ": "matte"
     },
     {
-     "t": 185,
+     "t": 168,
      "rubrik": "Kvoten",
      "typ": "matte"
     },
     {
-     "t": 230,
+     "t": 210,
      "rubrik": "Sinus, cosinus och tangens",
      "typ": "matte"
     },
     {
-     "t": 342,
+     "t": 316,
      "rubrik": "Arcussinus: från kvot till vinkel",
      "typ": "matte"
     },
     {
-     "t": 482,
+     "t": 446,
      "rubrik": "Välj kvot: tangens",
      "typ": "matte"
     },
     {
-     "t": 590,
+     "t": 544,
      "rubrik": "Den andra vinkeln",
      "typ": "matte"
     },
     {
-     "t": 654,
+     "t": 597,
      "rubrik": "Blyet och borrhålen",
      "typ": "historia"
     },
     {
-     "t": 687,
+     "t": 626,
      "rubrik": "Övning: lutningen 2001",
      "typ": "matte"
     },
     {
-     "t": 784,
+     "t": 717,
      "rubrik": "Tornet öppnas igen",
      "typ": "historia"
     },
     {
-     "t": 802,
+     "t": 734,
      "rubrik": "Ett annat torn",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 802,
+    "notisFran": 734,
     "fraga": "Tänk dig ett annat torn som också lutar. Det är lägre än tornet i Pisa. Från foten och upp längs tornet till kanten är det 10 meter. Ett snöre med en tyngd hänger rakt ner från kanten. Det når marken 1 meter från tornets fot. Du ska svara på två frågor.",
     "passFraga": "Ett torn lutar. Från foten och upp längs tornet till kanten är det 10 meter. Ett snöre med en tyngd hänger rakt ner från kanten. Det når marken 1 meter från tornets fot. Du ska svara på två frågor.",
     "slut": [
@@ -29906,7 +29910,7 @@
     ],
     "ledtrad": {
      "text": "Tornet, snöret och marken bildar en rätvinklig triangel. Tornet är hypotenusan, 10 meter. Metern på marken ligger mitt emot vinkeln uppe vid kanten.",
-     "t": 499
+     "t": 461
     },
     "losning": [
      "Läs av sidorna från vinkeln v uppe vid kanten. Metern på marken står mitt emot v, så a = 1. Tornet är den längsta sidan, så c = 10.",
@@ -29919,1017 +29923,862 @@
    "undertext": [
     {
      "s": 9.5,
-     "e": 13.9,
-     "text": "Det är år nittonhundranittio, och vi är i staden Pisa i Italien."
+     "e": 13.94,
+     "text": "Det är år nittonhundranittio, och vi är i staden Pisa i Italien,"
     },
     {
-     "s": 14.7,
-     "e": 16.96,
-     "text": "Där står ett torn av vit marmor."
+     "s": 14.2,
+     "e": 16.2,
+     "text": "där ett torn av vit marmor står."
     },
     {
-     "s": 17.76,
-     "e": 21.5,
-     "text": "Tornet är över åttahundra år gammalt, och det lutar."
+     "s": 17,
+     "e": 22.68,
+     "text": "Tornet är över åttahundra år gammalt, och det lutar, för marken under den södra sidan"
     },
     {
-     "s": 22.3,
-     "e": 25.96,
-     "text": "Marken under den södra sidan är mjukare än under den norra."
+     "s": 22.72,
+     "e": 24.46,
+     "text": "är mjukare än under den norra."
     },
     {
-     "s": 26.76,
-     "e": 32.02,
+     "s": 25.26,
+     "e": 30.22,
      "text": "Så tornet har lutat ända sedan det byggdes, och för varje år lutar det lite mer."
     },
     {
-     "s": 33.12,
-     "e": 37,
-     "text": "I januari nittonhundranittio stängs tornet för alla besökare."
+     "s": 31.32,
+     "e": 35.04,
+     "text": "I januari nittonhundranittio stängs tornet för alla besökare,"
     },
     {
-     "s": 38.22,
-     "e": 41.12,
-     "text": "Italiens regering är rädd att tornet ska rasa."
+     "s": 35.32,
+     "e": 37.9,
+     "text": "eftersom Italiens regering är rädd att det ska rasa."
     },
     {
-     "s": 41.92,
-     "e": 45.7,
+     "s": 38.7,
+     "e": 42.14,
      "text": "Därför samlar regeringen en grupp experter som ska rädda tornet."
     },
     {
-     "s": 46.5,
-     "e": 48.62,
-     "text": "En av experterna är John Burland."
+     "s": 42.94,
+     "e": 48.54,
+     "text": "En av experterna är John Burland, som är ingenjör i London och forskar om mark som sjunker"
     },
     {
-     "s": 49.42,
-     "e": 54.4,
-     "text": "Han är ingenjör i London, och han forskar om mark som sjunker under tunga byggnader."
+     "s": 48.6,
+     "e": 49.6,
+     "text": "under tunga byggnader."
     },
     {
-     "s": 55.5,
-     "e": 59.08,
+     "s": 50.7,
+     "e": 54.12,
      "text": "Gruppen bestämmer att tornet ska luta en halv grad mindre."
     },
     {
-     "s": 59.88,
-     "e": 63.34,
-     "text": "Tornet ska inte bli rakt, bara luta lite mindre."
+     "s": 54.92,
+     "e": 58.06,
+     "text": "Det ska alltså inte bli rakt, bara luta lite mindre."
     },
     {
-     "s": 64.14,
-     "e": 68.08,
+     "s": 58.86,
+     "e": 62.48,
      "text": "Men först måste Burland veta hur många grader tornet lutar nu."
     },
     {
-     "s": 69.18,
-     "e": 70.6,
+     "s": 63.58,
+     "e": 64.74,
      "text": "Hur mäter man lutningen?"
     },
     {
-     "s": 71.4,
-     "e": 73.96,
-     "text": "Man tar ett snöre med en tyngd i änden."
+     "s": 65.54,
+     "e": 70.82,
+     "text": "Man tar ett snöre med en tyngd i änden, och tyngden drar snöret rakt ner mot marken."
     },
     {
-     "s": 74.76,
-     "e": 77.54,
-     "text": "Tyngden drar snöret rakt ner mot marken."
-    },
-    {
-     "s": 78.34,
-     "e": 84.12,
+     "s": 71.62,
+     "e": 77.16,
      "text": "Snöret hänger från en kant högt uppe på tornet och når marken fyra komma tre meter vid"
     },
     {
-     "s": 84.18,
-     "e": 85.54,
+     "s": 77.24,
+     "e": 78.64,
      "text": "sidan av tornets fot."
     },
     {
-     "s": 86.34,
-     "e": 90.48,
+     "s": 79.44,
+     "e": 83.42,
      "text": "Från foten och upp längs tornet till kanten är det fyrtiosex meter."
     },
     {
-     "s": 91.58,
-     "e": 93.7,
-     "text": "Snöret ger alltså två längder."
+     "s": 84.52,
+     "e": 89.06,
+     "text": "Snöret ger alltså två längder, men gruppen vill veta lutningen i grader."
     },
     {
-     "s": 94.5,
-     "e": 96.92,
-     "text": "Men gruppen vill veta lutningen i grader."
-    },
-    {
-     "s": 97.72,
-     "e": 100.02,
+     "s": 89.86,
+     "e": 91.6,
      "text": "Hur många grader lutar tornet?"
     },
     {
-     "s": 102.52,
-     "e": 105.88,
-     "text": "Lutningen kan vi faktiskt räkna ut, med de två längderna."
+     "s": 94.1,
+     "e": 96.8,
+     "text": "Lutningen kan vi faktiskt räkna ut med de två längderna."
     },
     {
-     "s": 106.68,
-     "e": 109.38,
-     "text": "Vi börjar med tornet, snöret och marken."
+     "s": 97.6,
+     "e": 101.36,
+     "text": "Tornet, snöret och marken bildar ju tillsammans en triangel."
     },
     {
-     "s": 110.18,
-     "e": 112.2,
-     "text": "Tillsammans bildar de en triangel."
-    },
-    {
-     "s": 113,
-     "e": 118.1,
+     "s": 102.16,
+     "e": 107.12,
      "text": "Snöret hänger rakt ner, så där snöret möter marken blir hörnet helt rakt."
     },
     {
-     "s": 118.9,
-     "e": 124.1,
+     "s": 107.92,
+     "e": 112.72,
      "text": "Ett sånt hörn kallas en rät vinkel, och en rät vinkel är nittio grader."
     },
     {
-     "s": 125.2,
-     "e": 127.2,
+     "s": 113.82,
+     "e": 115.62,
      "text": "Var syns lutningen i triangeln?"
     },
     {
-     "s": 128.3,
-     "e": 131.14,
-     "text": "Uppe vid kanten, mellan tornet och snöret."
+     "s": 116.96,
+     "e": 121.86,
+     "text": "Den sitter uppe vid kanten, mellan tornet och snöret, där det är en smal vinkel."
     },
     {
-     "s": 131.94,
-     "e": 133.7,
-     "text": "Där är det en smal vinkel."
+     "s": 122.66,
+     "e": 125.04,
+     "text": "Lutar tornet mer, så blir vinkeln större."
     },
     {
-     "s": 134.5,
-     "e": 137.02,
-     "text": "Lutar tornet mer, blir vinkeln större."
-    },
-    {
-     "s": 137.82,
-     "e": 141.16,
+     "s": 125.84,
+     "e": 128.96,
      "text": "Det är den vinkeln vi vill veta, och vi kallar den v."
     },
     {
-     "s": 142.26,
-     "e": 144.3,
+     "s": 130.06,
+     "e": 131.86,
      "text": "Nu ger vi triangelns sidor namn."
     },
     {
-     "s": 145.1,
-     "e": 146.38,
-     "text": "Vilken sida är längst?"
+     "s": 132.66,
+     "e": 134.14,
+     "text": "Vilken sida är längst, tror du?"
     },
     {
-     "s": 147.18,
-     "e": 149.34,
-     "text": "Det är tornet, fyrtiosex meter."
+     "s": 134.94,
+     "e": 139.58,
+     "text": "Det är tornet, fyrtiosex meter, och det ligger mitt emot den räta vinkeln."
     },
     {
-     "s": 150.14,
-     "e": 152.74,
-     "text": "Tornet ligger mitt emot den räta vinkeln."
-    },
-    {
-     "s": 153.54,
-     "e": 159.02,
+     "s": 140.38,
+     "e": 145.3,
      "text": "Den längsta sidan kallas hypotenusa, och de två andra sidorna kallas kateter."
     },
     {
-     "s": 160.12,
-     "e": 162.6,
+     "s": 146.4,
+     "e": 148.66,
      "text": "Kateterna får namn efter vinkeln v."
     },
     {
-     "s": 163.4,
-     "e": 166.16,
+     "s": 149.46,
+     "e": 152.1,
      "text": "Tänk dig att du står uppe i hörnet där v är."
     },
     {
-     "s": 166.96,
-     "e": 169,
-     "text": "Vilken sida ligger mitt emot dig?"
+     "s": 152.9,
+     "e": 154.88,
+     "text": "Vilken sida ligger då mitt emot dig?"
     },
     {
-     "s": 169.8,
-     "e": 173,
-     "text": "Det är sträckan på marken, fyra komma tre meter."
+     "s": 155.68,
+     "e": 161.12,
+     "text": "Det är sträckan på marken, fyra komma tre meter, och den kallas motstående katet."
     },
     {
-     "s": 173.8,
-     "e": 176.72,
-     "text": "Sträckan på marken kallas motstående katet."
+     "s": 161.92,
+     "e": 167.74,
+     "text": "Snöret går ut från ditt hörn och ligger intill v, så snöret kallas närliggande katet."
     },
     {
-     "s": 177.52,
-     "e": 180.64,
-     "text": "Snöret går ut från ditt hörn och ligger intill v."
-    },
-    {
-     "s": 181.44,
-     "e": 184.08,
-     "text": "Därför kallas snöret närliggande katet."
-    },
-    {
-     "s": 185.18,
-     "e": 188.72,
+     "s": 168.84,
+     "e": 172.02,
      "text": "Men hur kan två längder säga något om en vinkel?"
     },
     {
-     "s": 189.52,
-     "e": 191.04,
-     "text": "Man kan se det på det här sättet."
-    },
-    {
-     "s": 191.84,
-     "e": 193.76,
+     "s": 172.82,
+     "e": 174.54,
      "text": "Tänk dig att tornet lutar mer."
     },
     {
-     "s": 194.56,
-     "e": 199.32,
-     "text": "Då hamnar snöret längre bort från foten, så sträckan på marken blir längre."
+     "s": 175.34,
+     "e": 179.64,
+     "text": "Då hamnar snöret längre bort från foten, och sträckan på marken blir längre."
     },
     {
-     "s": 200.12,
-     "e": 202.8,
+     "s": 180.44,
+     "e": 183.08,
      "text": "Och lutar tornet mindre, blir sträckan kortare."
     },
     {
-     "s": 203.9,
-     "e": 209.32,
+     "s": 184.18,
+     "e": 189.28,
      "text": "Fast ett högre torn ger också en längre sträcka, även om tornet lutar lika mycket."
     },
     {
-     "s": 210.12,
-     "e": 214.18,
-     "text": "Är tornet dubbelt så högt, blir sträckan på marken dubbelt så lång."
+     "s": 190.08,
+     "e": 194.3,
+     "text": "Är tornet dubbelt så högt, blir ju sträckan på marken dubbelt så lång."
     },
     {
-     "s": 214.98,
-     "e": 217.58,
+     "s": 195.1,
+     "e": 197.64,
      "text": "Därför delar vi sträckan på marken med tornet."
     },
     {
-     "s": 218.38,
-     "e": 223.54,
+     "s": 198.44,
+     "e": 203.62,
      "text": "Då får båda tornen samma tal, för både sträckan och tornet blev dubbelt så långa."
     },
     {
-     "s": 224.34,
-     "e": 229.8,
+     "s": 204.42,
+     "e": 209.66,
      "text": "Ett tal delat med ett annat kallas en kvot, och varje lutning har sin egen kvot."
     },
     {
-     "s": 230.9,
-     "e": 232.46,
-     "text": "Den här kvoten har ett namn."
+     "s": 210.76,
+     "e": 212.52,
+     "text": "Och den här kvoten har faktiskt ett namn."
     },
     {
-     "s": 233.26,
-     "e": 238.44,
-     "text": "Kvoten kallas sinus för vinkeln v, och sinus står på formelbladet,"
+     "s": 213.32,
+     "e": 215.5,
+     "text": "Den kallas sinus för vinkeln v."
     },
     {
-     "s": 238.68,
-     "e": 240.42,
-     "text": "under rubriken Trigonometri."
+     "s": 216.6,
+     "e": 220.18,
+     "text": "Sinus står på formelbladet, under rubriken Trigonometri."
     },
     {
-     "s": 241.22,
-     "e": 242.62,
-     "text": "Titta på triangeln på bladet."
+     "s": 220.98,
+     "e": 224.38,
+     "text": "Titta på triangeln på bladet, så ser du att vinkeln heter v,"
     },
     {
-     "s": 243.42,
-     "e": 245.76,
-     "text": "Vinkeln heter v, precis som hos oss."
+     "s": 224.6,
+     "e": 225.6,
+     "text": "precis som hos oss."
     },
     {
-     "s": 246.56,
-     "e": 250.86,
+     "s": 226.32,
+     "e": 230.54,
      "text": "Sidan a står mitt emot v, så a är motstående katet."
     },
     {
-     "s": 251.66,
-     "e": 255.76,
+     "s": 231.34,
+     "e": 235.4,
      "text": "Sidan b går ut från v, så b är närliggande katet."
     },
     {
-     "s": 256.62,
-     "e": 260.6,
-     "text": "Sidan c är den längsta sidan, så c är hypotenusan."
+     "s": 236.2,
+     "e": 240.22,
+     "text": "Och sidan c är den längsta sidan, så c är hypotenusan."
     },
     {
-     "s": 261.7,
-     "e": 263.9,
-     "text": "Bredvid triangeln står tre formler."
+     "s": 241.32,
+     "e": 245.68,
+     "text": "Bredvid triangeln står tre formler, och den första är sinus v."
     },
     {
-     "s": 264.7,
-     "e": 266.68,
-     "text": "Den första är sinus v."
-    },
-    {
-     "s": 267.48,
-     "e": 273.18,
+     "s": 246.48,
+     "e": 251.98,
      "text": "Den är a delat med c, alltså motstående katet delat med hypotenusan."
     },
     {
-     "s": 274.58,
-     "e": 277.4,
-     "text": "Oj, vad jobbigt att säga hela den meningen."
+     "s": 252.78,
+     "e": 257.02,
+     "text": "Det är en lång mening att säga varje gång, så på bladet räcker det med a och c."
     },
     {
-     "s": 278.2,
-     "e": 280.64,
-     "text": "Därför räcker det med a och c på bladet."
+     "s": 257.82,
+     "e": 263.78,
+     "text": "Den andra är cosinus v, b delat med c, och den tredje är tangens v,"
     },
     {
-     "s": 281.44,
-     "e": 285.08,
-     "text": "Den andra är cosinus v, b delat med c."
+     "s": 264.46,
+     "e": 265.46,
+     "text": "a delat med b."
     },
     {
-     "s": 285.88,
-     "e": 289.38,
-     "text": "Den tredje är tangens v, a delat med b."
+     "s": 266.46,
+     "e": 270.54,
+     "text": "Nu läser vi av vår triangel på samma sätt, och vi börjar i vinkeln v,"
     },
     {
-     "s": 290.48,
-     "e": 292.8,
-     "text": "Nu läser vi av vår triangel på samma sätt."
+     "s": 270.84,
+     "e": 271.84,
+     "text": "uppe vid kanten."
     },
     {
-     "s": 293.6,
-     "e": 296.24,
-     "text": "Vi börjar i vinkeln v, uppe vid kanten."
-    },
-    {
-     "s": 297.04,
-     "e": 301.34,
+     "s": 272.44,
+     "e": 276.8,
      "text": "Sträckan på marken står mitt emot v, så a är fyra komma tre."
     },
     {
-     "s": 302.14,
-     "e": 305.58,
+     "s": 277.6,
+     "e": 281.06,
      "text": "Tornet är den längsta sidan, så c är fyrtiosex."
     },
     {
-     "s": 306.4,
-     "e": 309,
-     "text": "Vilken formel har både a och c?"
+     "s": 281.86,
+     "e": 284.24,
+     "text": "Vilken formel har då både a och c?"
     },
     {
-     "s": 309.8,
-     "e": 312.28,
-     "text": "Sinus v är a delat med c."
+     "s": 285.04,
+     "e": 289.92,
+     "text": "Jo, sinus v är a delat med c, så där finns både a och c."
     },
     {
-     "s": 313.08,
-     "e": 314.58,
-     "text": "Där finns både a och c."
+     "s": 291.02,
+     "e": 293.66,
+     "text": "Vi skriver formeln först, precis som på bladet."
     },
     {
-     "s": 315.68,
-     "e": 317.08,
-     "text": "Vi skriver formeln först."
-    },
-    {
-     "s": 317.88,
-     "e": 320.62,
+     "s": 294.46,
+     "e": 297.16,
      "text": "Sinus v är lika med a delat med c."
     },
     {
-     "s": 321.42,
-     "e": 323.66,
-     "text": "Sen skriver vi formeln igen med talen."
+     "s": 297.96,
+     "e": 301.2,
+     "text": "Sen skriver vi formeln igen, med talen på samma ställen."
     },
     {
-     "s": 324.46,
-     "e": 328.08,
-     "text": "I formeln står a, och här är a fyra komma tre."
+     "s": 302,
+     "e": 307.14,
+     "text": "Här är a fyra komma tre, och under bråkstrecket står c, som är fyrtiosex."
     },
     {
-     "s": 328.88,
-     "e": 332.68,
-     "text": "Under bråkstrecket står c, och här är c fyrtiosex."
-    },
-    {
-     "s": 333.6,
-     "e": 336.66,
+     "s": 307.94,
+     "e": 310.86,
      "text": "Vinkeln v vet vi inte än, så v står kvar."
     },
     {
-     "s": 337.46,
-     "e": 341.56,
+     "s": 311.66,
+     "e": 315.5,
      "text": "Så sinus v är lika med fyra komma tre delat med fyrtiosex."
     },
     {
-     "s": 342.66,
-     "e": 345.26,
+     "s": 316.6,
+     "e": 319.14,
      "text": "Nu vet vi kvoten, men vi söker vinkeln."
     },
     {
-     "s": 347.04,
-     "e": 348.08,
+     "s": 319.94,
+     "e": 320.94,
      "text": "Kan vi gissa först?"
     },
     {
-     "s": 348.88,
-     "e": 353.46,
-     "text": "Fyra komma tre är mycket mindre än fyrtiosex, så kvoten är liten."
+     "s": 321.66,
+     "e": 325.96,
+     "text": "Fyra komma tre är mycket mindre än fyrtiosex, så kvoten är liten,"
     },
     {
-     "s": 354.26,
-     "e": 356.82,
-     "text": "Då är vinkeln också liten, bara några grader."
+     "s": 326.24,
+     "e": 328.98,
+     "text": "och då är vinkeln också liten, bara några grader."
     },
     {
-     "s": 357.62,
-     "e": 361.36,
+     "s": 329.78,
+     "e": 333.5,
      "text": "Varje vinkel har sin egen kvot, och räknaren vet vilken."
     },
     {
-     "s": 362.16,
-     "e": 368.5,
-     "text": "Så räknaren kan gå baklänges, från kvoten till vinkeln, som när man går hem samma väg som man kom."
+     "s": 334.3,
+     "e": 339.94,
+     "text": "Därför kan räknaren gå baklänges, från kvoten till vinkeln, som när du går hem samma"
     },
     {
-     "s": 369.3,
-     "e": 371.56,
+     "s": 339.98,
+     "e": 340.98,
+     "text": "väg som du kom."
+    },
+    {
+     "s": 341.6,
+     "e": 343.84,
      "text": "Den vägen kallas arcussinus."
     },
     {
-     "s": 372.66,
-     "e": 379.22,
-     "text": "Arcussinus står på räknarens sinusknapp, och arcussinus skrivs sin med en liten minus"
+     "s": 344.94,
+     "e": 351.7,
+     "text": "Arcussinus står på räknarens sinusknapp, och den skrivs sin med en liten minus etta uppe till höger."
     },
     {
-     "s": 379.28,
-     "e": 380.44,
-     "text": "etta uppe till höger."
+     "s": 352.5,
+     "e": 357.98,
+     "text": "Minus ettan betyder baklänges, och inte minus och inte ett delat med sinus."
     },
     {
-     "s": 381.24,
-     "e": 386.86,
-     "text": "Minus ettan betyder baklänges, inte minus och inte ett delat med sinus."
+     "s": 358.78,
+     "e": 362.6,
+     "text": "Du når arcussinus genom att trycka två gånger på sinusknappen."
     },
     {
-     "s": 387.66,
-     "e": 391.48,
-     "text": "Man når arcussinus genom att trycka två gånger på sinusknappen."
+     "s": 363.4,
+     "e": 365.86,
+     "text": "Kolla också att räknaren räknar i grader."
     },
     {
-     "s": 392.28,
-     "e": 395.64,
-     "text": "Nu får vi inte glömma att kolla att räknaren räknar i grader."
-    },
-    {
-     "s": 396.44,
-     "e": 399.48,
+     "s": 366.66,
+     "e": 369.5,
      "text": "Då står det DEG högst upp på skärmen."
     },
     {
-     "s": 400.28,
-     "e": 404.98,
+     "s": 370.3,
+     "e": 374.82,
      "text": "Står det något annat, tryck på mode, välj DEGREE och tryck enter."
     },
     {
-     "s": 406.08,
-     "e": 410.82,
+     "s": 375.92,
+     "e": 380.58,
      "text": "Så v är lika med arcussinus av fyra komma tre delat med fyrtiosex."
     },
     {
-     "s": 411.62,
-     "e": 413.96,
-     "text": "På räknaren trycker vi två gånger på sin."
+     "s": 381.38,
+     "e": 385.94,
+     "text": "På räknaren trycker du två gånger på sin och skriver sen hela divisionen,"
     },
     {
-     "s": 414.76,
-     "e": 419.2,
-     "text": "Sen skriver vi hela divisionen, fyra komma tre delat med fyrtiosex."
+     "s": 386.3,
+     "e": 388.48,
+     "text": "fyra komma tre delat med fyrtiosex."
     },
     {
-     "s": 420,
-     "e": 425.94,
-     "text": "Avrunda inte kvoten först, alltså stryk inga decimaler, för då kan svaret bli fel."
+     "s": 389.28,
+     "e": 393.5,
+     "text": "Avrunda inte kvoten först, det vill säga stryk inga decimaler,"
     },
     {
-     "s": 426.74,
-     "e": 428.92,
-     "text": "Vi stänger parentesen och trycker enter."
+     "s": 393.84,
+     "e": 395.2,
+     "text": "för då kan svaret bli fel."
     },
     {
-     "s": 429.72,
-     "e": 432.22,
-     "text": "Räknaren ger ungefär fem komma fyra."
+     "s": 396,
+     "e": 397.9,
+     "text": "Stäng parentesen och tryck enter."
     },
     {
-     "s": 433.02,
-     "e": 436.28,
-     "text": "Tornet lutar alltså ungefär fem komma fyra grader."
+     "s": 398.7,
+     "e": 404.86,
+     "text": "Räknaren ger ungefär fem komma fyra, och tornet lutar alltså ungefär fem komma fyra grader."
     },
     {
-     "s": 437.18,
-     "e": 439.58,
-     "text": "Bara några grader, precis som vi gissade."
+     "s": 406.06,
+     "e": 411.88,
+     "text": "Det är bara några grader, precis som vi gissade, men vid kanten hänger tornet ut över fyra meter."
     },
     {
-     "s": 440.38,
-     "e": 444.38,
-     "text": "Det låter lite, men vid kanten hänger tornet ut över fyra meter."
-    },
-    {
-     "s": 445.48,
-     "e": 448.9,
+     "s": 412.98,
+     "e": 415.94,
      "text": "Så vad är skillnaden mellan sinus och arcussinus?"
     },
     {
-     "s": 449.7,
-     "e": 452.28,
-     "text": "Sinus går från vinkeln till kvoten."
+     "s": 416.74,
+     "e": 421.98,
+     "text": "Sinus går från vinkeln till kvoten, så fem komma fyra grader ger till exempel kvoten"
     },
     {
-     "s": 453.08,
-     "e": 457.38,
-     "text": "Fem komma fyra grader ger till exempel kvoten noll komma noll nio."
+     "s": 422.06,
+     "e": 423.18,
+     "text": "noll komma noll nio."
     },
     {
-     "s": 458.18,
-     "e": 463.88,
+     "s": 423.98,
+     "e": 429.4,
      "text": "Arcussinus går åt andra hållet, från noll komma noll nio till fem komma fyra grader."
     },
     {
-     "s": 464.68,
-     "e": 467.4,
+     "s": 430.2,
+     "e": 432.74,
      "text": "Här är det lätt att blanda ihop kvoten och vinkeln."
     },
     {
-     "s": 468.3,
-     "e": 472.08,
+     "s": 433.76,
+     "e": 437.32,
      "text": "En elev säger kanske att tornet lutar noll komma noll nio grader."
     },
     {
-     "s": 472.88,
-     "e": 475.5,
+     "s": 438.12,
+     "e": 440.32,
      "text": "Men då skulle tornet stå nästan helt rakt."
     },
     {
-     "s": 476.3,
-     "e": 481.28,
-     "text": "Noll komma noll nio är kvoten, alltså sinus v, och inte vinkeln."
+     "s": 441.12,
+     "e": 445.54,
+     "text": "Noll komma noll nio är ju kvoten, alltså sinus v, och inte vinkeln."
     },
     {
-     "s": 482.38,
-     "e": 484.06,
+     "s": 446.64,
+     "e": 448.24,
      "text": "Vi kan också välja en annan kvot."
     },
     {
-     "s": 484.86,
-     "e": 487,
+     "s": 449.04,
+     "e": 451,
      "text": "Tänk om vi inte visste hur långt tornet är."
     },
     {
-     "s": 487.8,
-     "e": 492.88,
-     "text": "Då kan vi mäta snöret i stället, och snöret är fyrtiofem komma åtta meter långt."
+     "s": 451.8,
+     "e": 456.26,
+     "text": "Då kan vi mäta snöret i stället, och det är fyrtiofem komma åtta meter långt."
     },
     {
-     "s": 493.68,
-     "e": 495.92,
-     "text": "Snöret är närliggande katet."
+     "s": 457.06,
+     "e": 460.66,
+     "text": "Snöret är ju närliggande katet, så nu känner vi de två kateterna."
     },
     {
-     "s": 496.72,
-     "e": 498.36,
-     "text": "Nu känner vi de två kateterna."
-    },
-    {
-     "s": 499.16,
-     "e": 500.66,
+     "s": 461.46,
+     "e": 462.86,
      "text": "Vilken kvot ska vi välja då?"
     },
     {
-     "s": 501.76,
-     "e": 505.78,
-     "text": "Om vi går tillbaka till sinus, så ser vi att där fanns både a och c,"
+     "s": 463.96,
+     "e": 467.48,
+     "text": "Gå tillbaka till sinus, så ser du att där fanns både a och c,"
     },
     {
-     "s": 506.34,
-     "e": 507.72,
+     "s": 468.06,
+     "e": 469.54,
      "text": "de två sidorna vi kände."
     },
     {
-     "s": 508.52,
-     "e": 509.76,
-     "text": "Så regeln är den här."
+     "s": 470.34,
+     "e": 474.38,
+     "text": "Regeln är alltså att vi väljer formeln där båda sidorna vi känner finns med."
     },
     {
-     "s": 510.56,
-     "e": 513.88,
-     "text": "Vi väljer formeln där båda sidorna vi känner finns med."
-    },
-    {
-     "s": 514.68,
-     "e": 517.6,
+     "s": 475.18,
+     "e": 477.68,
      "text": "Nu läser vi av igen, från vinkeln v."
     },
     {
-     "s": 518.4,
-     "e": 523.58,
+     "s": 478.48,
+     "e": 483.08,
      "text": "Sträckan på marken står fortfarande mitt emot v, så a är fyra komma tre."
     },
     {
-     "s": 524.38,
-     "e": 528.18,
+     "s": 483.88,
+     "e": 487.42,
      "text": "Snöret går ut från v, så b är fyrtiofem komma åtta."
     },
     {
-     "s": 528.98,
-     "e": 531.32,
+     "s": 488.22,
+     "e": 490.18,
      "text": "Vilken formel har både a och b?"
     },
     {
-     "s": 532.42,
-     "e": 533.64,
-     "text": "Titta på formelbladet."
+     "s": 491.28,
+     "e": 496.96,
+     "text": "På formelbladet ser du att tangens v är a delat med b, och där finns både a och b."
     },
     {
-     "s": 534.44,
-     "e": 536.9,
-     "text": "Tangens v är a delat med b."
-    },
-    {
-     "s": 537.7,
-     "e": 539.34,
-     "text": "Där finns både a och b."
-    },
-    {
-     "s": 540.44,
-     "e": 541.76,
+     "s": 498.06,
+     "e": 499.34,
      "text": "Vi skriver formeln först."
     },
     {
-     "s": 542.56,
-     "e": 545.56,
-     "text": "Tangens v är lika med a delat med b."
+     "s": 500.14,
+     "e": 505.28,
+     "text": "Tangens v är lika med a delat med b, och sen sätter vi in talen på samma ställen."
     },
     {
-     "s": 546.36,
-     "e": 547.64,
-     "text": "Sen sätter vi in talen."
-    },
-    {
-     "s": 548.44,
-     "e": 552.72,
+     "s": 506.08,
+     "e": 510.02,
      "text": "Här är a fyra komma tre, och b är fyrtiofem komma åtta."
     },
     {
-     "s": 553.52,
-     "e": 558.54,
+     "s": 510.82,
+     "e": 515.36,
      "text": "Så tangens v är lika med fyra komma tre delat med fyrtiofem komma åtta."
     },
     {
-     "s": 559.64,
-     "e": 562.42,
-     "text": "Vi går baklänges igen, med arcustangens."
+     "s": 516.46,
+     "e": 519.22,
+     "text": "Vi går baklänges igen, nu med arcustangens."
     },
     {
-     "s": 563.22,
-     "e": 567.1,
-     "text": "Arcustangens når man genom att trycka två gånger på tangensknappen."
+     "s": 520.02,
+     "e": 523.6,
+     "text": "Arcustangens når du genom att trycka två gånger på tangensknappen."
     },
     {
-     "s": 567.9,
-     "e": 573.9,
-     "text": "Så v är lika med arcustangens av fyra komma tre delat med fyrtiofem komma åtta."
+     "s": 524.4,
+     "e": 529.94,
+     "text": "Så v är lika med arcustangens av fyra komma tre delat med fyrtiofem komma åtta,"
     },
     {
-     "s": 574.7,
-     "e": 577.68,
-     "text": "Räknaren ger ungefär fem komma fyra igen."
+     "s": 530.46,
+     "e": 533.32,
+     "text": "och räknaren ger ungefär fem komma fyra igen."
     },
     {
-     "s": 578.48,
-     "e": 581.86,
-     "text": "Som vi ser blir det samma vinkel, för det är ju samma triangel."
+     "s": 534.12,
+     "e": 537.02,
+     "text": "Det blir samma vinkel, för det är ju samma triangel."
     },
     {
-     "s": 582.66,
-     "e": 585.48,
-     "text": "Känner man snöret och tornet, är det b och c."
+     "s": 537.82,
+     "e": 543.44,
+     "text": "Känner du snöret och tornet, är det b och c, och då blir det cosinus och arcuscosinus."
     },
     {
-     "s": 586.28,
-     "e": 589.04,
-     "text": "Då blir det cosinus och arcuscosinus."
-    },
-    {
-     "s": 590.14,
-     "e": 593.58,
+     "s": 544.54,
+     "e": 547.66,
      "text": "Triangeln har en vinkel till, nere vid tornets fot."
     },
     {
-     "s": 595.14,
-     "e": 597.58,
+     "s": 548.46,
+     "e": 550.22,
      "text": "Hur stor är vinkeln vid foten?"
     },
     {
-     "s": 598.38,
-     "e": 602.86,
+     "s": 551.02,
+     "e": 555.28,
      "text": "Tänk dig att du klipper av triangelns tre hörn och lägger hörnen bredvid varandra."
     },
     {
-     "s": 603.66,
-     "e": 606.18,
-     "text": "Då bildar hörnen alltid en rak linje."
+     "s": 556.08,
+     "e": 561.02,
+     "text": "Då bildar hörnen alltid en rak linje, och en rak linje är hundraåttio grader."
     },
     {
-     "s": 606.98,
-     "e": 609.38,
-     "text": "Och en rak linje är hundraåttio grader."
-    },
-    {
-     "s": 610.48,
-     "e": 614.16,
+     "s": 562.12,
+     "e": 565.32,
      "text": "Alla tre vinklarna blir alltså hundraåttio grader tillsammans."
     },
     {
-     "s": 614.96,
-     "e": 616.82,
-     "text": "Den räta vinkeln tar nittio."
+     "s": 566.12,
+     "e": 570.72,
+     "text": "Den räta vinkeln tar nittio, så det blir nittio kvar till de två andra vinklarna."
     },
     {
-     "s": 617.62,
-     "e": 620.28,
-     "text": "Då blir det nittio kvar till de två andra vinklarna."
-    },
-    {
-     "s": 621.08,
-     "e": 627.5,
+     "s": 571.52,
+     "e": 577.18,
      "text": "Vinkeln uppe är fem komma fyra, så vinkeln vid foten är nittio minus fem komma fyra."
     },
     {
-     "s": 628.34,
-     "e": 629.92,
-     "text": "Det kan vi räkna enklare så här."
+     "s": 577.98,
+     "e": 582.66,
+     "text": "Nittio minus fem är åttiofem, och sen är det minus noll komma fyra kvar."
     },
     {
-     "s": 630.72,
-     "e": 635.44,
-     "text": "Nittio minus fem är åttiofem, och minus noll komma fyra till."
+     "s": 583.46,
+     "e": 588.04,
+     "text": "Noll komma fyra är fyra tiondelar, och tar du fyra tiondelar från en hel,"
     },
     {
-     "s": 636.24,
-     "e": 638.52,
-     "text": "Noll komma fyra är fyra tiondelar."
+     "s": 588.26,
+     "e": 589.72,
+     "text": "blir sex tiondelar kvar."
     },
     {
-     "s": 639.32,
-     "e": 643.52,
-     "text": "Tar vi fyra tiondelar från en hel, blir sex tiondelar kvar."
+     "s": 590.52,
+     "e": 595.22,
+     "text": "Så det blir åttiofyra komma sex grader, och tornet står nästan rakt upp."
     },
     {
-     "s": 644.32,
-     "e": 646.72,
-     "text": "Så det blir åttiofyra komma sex grader."
-    },
-    {
-     "s": 647.52,
-     "e": 649.62,
-     "text": "Tornet står alltså nästan rakt upp."
-    },
-    {
-     "s": 650.6,
-     "e": 652.48,
-     "text": "Tillbaka till Burland och tornet."
-    },
-    {
-     "s": 654.98,
-     "e": 658.5,
+     "s": 597.72,
+     "e": 601.06,
      "text": "Nu vet gruppen att tornet lutar fem komma fyra grader."
     },
     {
-     "s": 659.3,
-     "e": 664.66,
+     "s": 601.86,
+     "e": 606.62,
      "text": "År nittonhundranittiotre lägger de sexhundra ton bly vid tornets norra sida."
     },
     {
-     "s": 665.46,
-     "e": 668.98,
-     "text": "Blyet trycker ner den norra sidan och håller emot lutningen."
+     "s": 607.42,
+     "e": 610.9,
+     "text": "Blyet trycker ner den sidan, så att det håller emot lutningen."
     },
     {
-     "s": 670.08,
-     "e": 673.16,
-     "text": "Sen borrar de snett in under den norra sidan."
+     "s": 612,
+     "e": 617.38,
+     "text": "Sen borrar de snett in under den norra sidan och drar ut lite jord i taget genom borrhålen."
     },
     {
-     "s": 673.96,
-     "e": 676.94,
-     "text": "Genom borrhålen drar de ut lite jord i taget."
+     "s": 618.18,
+     "e": 622.64,
+     "text": "Två gånger om dagen mäter de tornet, och långsamt sjunker den norra sidan,"
     },
     {
-     "s": 677.74,
-     "e": 679.9,
-     "text": "Två gånger om dagen mäter de tornet."
+     "s": 622.88,
+     "e": 624.22,
+     "text": "så att toppen kommer tillbaka."
     },
     {
-     "s": 680.7,
-     "e": 684.6,
-     "text": "Långsamt sjunker den norra sidan, och toppen kommer tillbaka."
-    },
-    {
-     "s": 687.1,
-     "e": 692.26,
+     "s": 626.72,
+     "e": 631.48,
      "text": "År tvåtusenett når snöret marken bara tre komma nio meter från foten."
     },
     {
-     "s": 693.06,
-     "e": 698.28,
+     "s": 632.28,
+     "e": 637.14,
      "text": "Nittonhundranittio var det fyra komma tre meter, så tornet har blivit lite rakare."
     },
     {
-     "s": 699.08,
-     "e": 701.06,
-     "text": "Hur många grader lutar tornet nu?"
+     "s": 637.94,
+     "e": 640.36,
+     "text": "Men hur många grader lutar tornet nu?"
     },
     {
-     "s": 701.9,
-     "e": 703.84,
+     "s": 641.16,
+     "e": 642.94,
      "text": "Vi läser av från vinkeln v."
     },
     {
-     "s": 704.64,
-     "e": 709.24,
+     "s": 643.74,
+     "e": 648.16,
      "text": "Sträckan på marken står mitt emot v, så a är tre komma nio."
     },
     {
-     "s": 710.04,
-     "e": 713.52,
+     "s": 648.96,
+     "e": 652.52,
      "text": "Tornet är den längsta sidan, så c är fyrtiosex."
     },
     {
-     "s": 714.32,
-     "e": 716.38,
+     "s": 653.32,
+     "e": 655.3,
      "text": "Vilken formel har både a och c?"
     },
     {
-     "s": 717.48,
-     "e": 718.7,
-     "text": "Titta på formelbladet."
+     "s": 656.4,
+     "e": 657.92,
+     "text": "Titta på formelbladet igen."
     },
     {
-     "s": 719.5,
-     "e": 722,
-     "text": "Sinus v är a delat med c."
+     "s": 658.72,
+     "e": 663.1,
+     "text": "Sinus v är a delat med c, och där finns både a och c."
     },
     {
-     "s": 722.8,
-     "e": 724.34,
-     "text": "Där finns både a och c."
+     "s": 664.2,
+     "e": 668.28,
+     "text": "Formeln säger att sinus v är lika med a delat med c."
     },
     {
-     "s": 725.44,
-     "e": 726.46,
-     "text": "Vi skriver formeln."
+     "s": 669.08,
+     "e": 674.02,
+     "text": "Sen sätter vi in talen, och här är a tre komma nio och c är fyrtiosex."
     },
     {
-     "s": 727.26,
-     "e": 730.08,
-     "text": "Sinus v är lika med a delat med c."
-    },
-    {
-     "s": 730.88,
-     "e": 732.32,
-     "text": "Sen sätter vi in talen."
-    },
-    {
-     "s": 733.12,
-     "e": 736.74,
-     "text": "Här är a tre komma nio, och c är fyrtiosex."
-    },
-    {
-     "s": 737.54,
-     "e": 741.86,
+     "s": 674.82,
+     "e": 679.04,
      "text": "Så sinus v är lika med tre komma nio delat med fyrtiosex."
     },
     {
-     "s": 742.96,
-     "e": 745.3,
-     "text": "Vi går baklänges med arcussinus."
+     "s": 680.14,
+     "e": 686.14,
+     "text": "Vi går baklänges med arcussinus, och det blir två tryck på sinusknappen och sen hela divisionen."
     },
     {
-     "s": 746.1,
-     "e": 749.42,
-     "text": "Två tryck på sinusknappen, och sen hela divisionen."
+     "s": 686.94,
+     "e": 692,
+     "text": "Räknaren ger ungefär fyra komma nio grader, och förut var det fem komma fyra."
     },
     {
-     "s": 750.22,
-     "e": 753.08,
-     "text": "Räknaren ger ungefär fyra komma nio grader."
-    },
-    {
-     "s": 753.88,
-     "e": 755.52,
-     "text": "Förut var det fem komma fyra."
-    },
-    {
-     "s": 756.32,
-     "e": 759.82,
+     "s": 692.8,
+     "e": 696.18,
      "text": "Hur mycket är fem komma fyra minus fyra komma nio?"
     },
     {
-     "s": 761.4,
-     "e": 763.74,
-     "text": "Vi räknar uppåt från fyra komma nio."
+     "s": 697.56,
+     "e": 699.72,
+     "text": "Räkna uppåt från fyra komma nio."
     },
     {
-     "s": 764.54,
-     "e": 769.88,
+     "s": 700.52,
+     "e": 705.58,
      "text": "Upp till fem är en tiondel, och upp till fem komma fyra är fyra tiondelar till."
     },
     {
-     "s": 770.68,
-     "e": 774.56,
+     "s": 706.38,
+     "e": 710.1,
      "text": "Det blir fem tiondelar, så skillnaden är noll komma fem."
     },
     {
-     "s": 775.36,
-     "e": 779.54,
+     "s": 710.9,
+     "e": 714.86,
      "text": "Tornet lutar alltså en halv grad mindre, precis som gruppen ville."
     },
     {
-     "s": 780.46,
-     "e": 782.08,
-     "text": "Tillbaka till tornet i Pisa."
+     "s": 717.36,
+     "e": 722.92,
+     "text": "I december tvåtusenett öppnas tornet igen för besökare, och nu lutar det ungefär lika"
     },
     {
-     "s": 784.58,
-     "e": 788.36,
-     "text": "I december tvåtusenett öppnas tornet igen för besökare."
+     "s": 722.96,
+     "e": 724.64,
+     "text": "mycket som för tvåhundra år sedan."
     },
     {
-     "s": 789.16,
-     "e": 792.94,
-     "text": "Nu lutar tornet ungefär lika mycket som för tvåhundra år sedan."
-    },
-    {
-     "s": 793.74,
-     "e": 800.44,
+     "s": 725.39,
+     "e": 732.43,
      "text": "Gruppen räknar med att det dröjer ungefär trehundra år innan tornet lutar lika mycket som nittonhundranittio."
     },
     {
-     "s": 802.94,
-     "e": 804.04,
+     "s": 734.71,
+     "e": 735.71,
      "text": "Nu är det din tur."
     },
     {
-     "s": 804.84,
-     "e": 807.22,
+     "s": 736.35,
+     "e": 738.49,
      "text": "Tänk dig ett annat torn som också lutar."
     },
     {
-     "s": 808.02,
-     "e": 809.84,
+     "s": 739.29,
+     "e": 741.07,
      "text": "Det är lägre än tornet i Pisa."
     },
     {
-     "s": 810.64,
-     "e": 814.58,
+     "s": 741.87,
+     "e": 745.81,
      "text": "Från foten och upp längs tornet till kanten är det tio meter."
     },
     {
-     "s": 815.38,
-     "e": 818.66,
+     "s": 746.61,
+     "e": 749.67,
      "text": "Ett snöre med en tyngd hänger rakt ner från kanten."
     },
     {
-     "s": 819.46,
-     "e": 822.18,
+     "s": 750.47,
+     "e": 753.15,
      "text": "Det når marken en meter från tornets fot."
     },
     {
-     "s": 822.98,
-     "e": 826.98,
+     "s": 753.95,
+     "e": 757.85,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 827.78,
-     "e": 830.58,
+     "s": 758.65,
+     "e": 761.35,
      "text": "Först: Hur många grader lutar tornet?"
     },
     {
-     "s": 831.38,
-     "e": 835.02,
+     "s": 762.15,
+     "e": 765.69,
      "text": "Sen: Hur stor är vinkeln nere vid tornets fot?"
     }
    ]
