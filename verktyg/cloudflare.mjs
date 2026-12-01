@@ -6,13 +6,14 @@
  * Cross-Origin-Resource-Policy från /* med en !-rad innan den sätter sitt eget värde, och /spel/* tar bort sidans
  * Content-Security-Policy innan spelens egen (SPEL_CSP i csp.mjs) sätts. /inlogg/* gör likadant med sin policy (INLOGG_CSP)
  * och med Cross-Origin-Opener-Policy, som Googles inloggningsfönster kräver som same-origin-allow-popups.
+ * /verktyg/* (lärarverktygen, 2026-12-01) tar bort sidans policy och sätter VERKTYG_CSP.
  */
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const VAG = { "/(.*)": "/*", "/((?!omslag/).*)": "/*", "/videor.json": "/videor.json", "/app.(.*).js": "/app.*", "/omslag/(.*)": "/omslag/*", "/spel/(.*)": "/spel/*", "/inlogg/(.*)": "/inlogg/*" };
+const VAG = { "/(.*)": "/*", "/((?!omslag/).*)": "/*", "/videor.json": "/videor.json", "/app.(.*).js": "/app.*", "/omslag/(.*)": "/omslag/*", "/spel/(.*)": "/spel/*", "/inlogg/(.*)": "/inlogg/*", "/verktyg/(.*)": "/verktyg/*" };
 // Huvuden som en regel tar bort från /* innan den sätter sitt eget värde.
-const BORT = { "/omslag/*": ["Cross-Origin-Resource-Policy"], "/spel/*": ["Content-Security-Policy"], "/inlogg/*": ["Content-Security-Policy", "Cross-Origin-Opener-Policy"] };
+const BORT = { "/omslag/*": ["Cross-Origin-Resource-Policy"], "/spel/*": ["Content-Security-Policy"], "/inlogg/*": ["Content-Security-Policy", "Cross-Origin-Opener-Policy"], "/verktyg/*": ["Content-Security-Policy"] };
 
 export function huvudText(huvuden) {
   const regler = new Map();

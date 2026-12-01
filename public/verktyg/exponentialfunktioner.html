@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exponentialfunktioner: y = C · aˣ</title>
+<style>
+  :root {
+    --fs: min(2.6vh, 1.45vw);
+    --c-col: #1864ab;   /* startvärdet C */
+    --a-col: #d9480f;   /* förändringsfaktorn a */
+    --kurva: #2b8a3e;   /* kurvan: mörkgrön, skild från C, a och y = 0 */
+    --rod: #c92a2a;
+    --gra: #5c636a;
+    font-size: var(--fs);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: #f8f7f2; color: #1d2330;
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  }
+  #app {
+    height: 100vh; padding: .55rem; gap: .55rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 16rem;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  /* Överst: formeln */
+  header {
+    grid-column: 1 / 3;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    background: #fff; border: 2px solid #dee2e6; border-radius: .6rem;
+    padding: .2rem 1rem;
+  }
+  #formel { font-size: 3.1rem; font-weight: 700; white-space: nowrap; letter-spacing: .02em; }
+  #formel sup { font-size: .6em; vertical-align: .75em; line-height: 0; }
+  .cv { color: var(--c-col); }
+  .av { color: var(--a-col); }
+  #forklaring { font-size: 1.05rem; line-height: 1.35; text-align: right; }
+  #forklaring b { font-size: 1.15rem; }
+
+  /* Vänster: grafen och tabellen */
+  #vanster { display: flex; flex-direction: column; gap: .55rem; min-height: 0; }
+  #grafruta {
+    position: relative; flex: 1; min-height: 0;
+    background: #fff; border: 2px solid #dee2e6; border-radius: .6rem; overflow: hidden;
+  }
+  #graf { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+  #graf.drar { cursor: grabbing; }
+  #zoom { display: flex; align-items: center; gap: .3rem; }
+  #zoom span { font-size: .95rem; color: var(--gra); margin-right: .1rem; }
+  #zoom button { font-size: .95rem; padding: .2rem .55rem; }
+  #tabell {
+    display: none; background: #fff; border: 2px solid #dee2e6; border-radius: .6rem;
+    padding: .25rem .6rem;
+  }
+  #tabell.syns { display: block; }
+  #tabell table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 1.25rem; text-align: center; }
+  #tabell th, #tabell td { padding: .1rem .3rem; border-left: 2px solid #e9ecef; }
+  #tabell th:first-child, #tabell td:first-child { border-left: none; text-align: left; width: 4.5rem; color: var(--gra); }
+  #tabell tr:first-child th { border-bottom: 2px solid #dee2e6; }
+  #tabell td { font-weight: 700; color: var(--kurva); white-space: nowrap; }
+  #tabell .start { color: var(--c-col); }
+
+  /* Höger: reglagen */
+  #panel { display: flex; flex-direction: column; justify-content: space-between; gap: .45rem; min-height: 0; }
+  .reglage {
+    background: #fff; border: 2px solid #dee2e6; border-radius: .6rem; padding: .25rem .7rem .3rem;
+  }
+  .rad { display: flex; flex-direction: column; align-items: stretch; gap: .15rem; }
+  .namn { white-space: nowrap; }
+  .namn { font-size: 1.2rem; font-weight: 700; }
+  .namn small { font-weight: 400; color: var(--gra); font-size: .9rem; }
+  .varde { display: flex; align-items: center; justify-content: space-between; gap: .3rem; }
+  .varde input[type=text] {
+    width: 0; flex: 1; min-width: 0; font-size: 1.6rem; font-weight: 700; text-align: center;
+    border: 2px solid #ced4da; border-radius: .4rem; padding: .05rem .2rem; font-family: inherit;
+  }
+  .varde input.fel { border-color: var(--rod); background: #fff5f5; }
+  #reglageC .namn, #inC { color: var(--c-col); }
+  #reglageA .namn, #inA { color: var(--a-col); }
+  .steg { font-size: 1.3rem; width: 2.1rem; height: 2.1rem; padding: 0; line-height: 1; }
+  input[type=range] { width: 100%; margin: .2rem 0 0; height: 1.4rem; }
+  #slC { accent-color: var(--c-col); }
+  #slA { accent-color: var(--a-col); }
+  .skala { display: flex; justify-content: space-between; font-size: .8rem; color: var(--gra); margin-top: -.15rem; line-height: 1; }
+
+  button {
+    font-family: inherit; font-size: 1.05rem; cursor: pointer;
+    border: 2px solid #adb5bd; border-radius: .45rem; background: #fff; color: #1d2330;
+    padding: .3rem .4rem;
+  }
+  button:hover { background: #f1f3f5; }
+  button:active { transform: translateY(1px); }
+  button.pa { background: #1d2330; color: #fff; border-color: #1d2330; }
+  #snabb { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 1fr; gap: .35rem; flex: 1 1 0; min-height: 6.6rem; max-height: 11rem; }
+  #snabb button, #verktyg button { font-weight: 600; padding: .2rem .3rem; }
+  #verktyg { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 1fr; gap: .3rem; }
+  #verktyg button { font-size: .95rem; padding: .25rem .15rem; white-space: nowrap; }
+  #sparaKnapp { grid-column: 1 / -1; }
+
+  /* Smalt eller stående fönster: reglagen i en rad under grafen */
+  @media (max-aspect-ratio: 1/1) {
+    #app {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto minmax(0, 1fr) auto;
+    }
+    header { grid-column: 1; }
+    #panel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: stretch; }
+    #snabb { min-height: 0; max-height: none; }
+  }
+
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div id="formel">y = C · a<sup>x</sup></div>
+    <div id="zoom">
+      <span>Grafen:</span>
+      <button id="zIn" title="Zooma in">+</button>
+      <button id="zUt" title="Zooma ut">−</button>
+      <button id="xMer" title="Visa mer av x-axeln">Mer x</button>
+      <button id="xMindre" title="Visa mindre av x-axeln">Mindre x</button>
+      <button id="anpassa" title="Anpassa höjden efter kurvan">Anpassa y</button>
+      <button id="hem" title="Tillbaka till startvyn">Start</button>
+    </div>
+    <div id="forklaring">
+      <b class="cv">C</b> = startvärde<br>
+      <b class="av">a</b> = förändringsfaktor
+    </div>
+  </header>
+
+  <div id="vanster">
+    <div id="grafruta">
+      <canvas id="graf"></canvas>
+    </div>
+    <div id="tabell"></div>
+  </div>
+
+  <div id="panel">
+    <div class="reglage" id="reglageC">
+      <div class="rad">
+        <span class="namn">C <small>startvärde</small></span>
+        <span class="varde">
+          <button class="steg" data-mal="C" data-steg="-1" title="Minska C med 1">−</button>
+          <input type="text" id="inC" inputmode="decimal" autocomplete="off">
+          <button class="steg" data-mal="C" data-steg="1" title="Öka C med 1">+</button>
+        </span>
+      </div>
+      <input type="range" id="slC" min="-10" max="10" step="0.1">
+      <div class="skala"><span>−10</span><span>0</span><span>10</span></div>
+    </div>
+
+    <div class="reglage" id="reglageA">
+      <div class="rad">
+        <span class="namn">a <small>förändringsfaktor</small></span>
+        <span class="varde">
+          <button class="steg" data-mal="a" data-steg="-0.1" title="Minska a med 0,1">−</button>
+          <input type="text" id="inA" inputmode="decimal" autocomplete="off">
+          <button class="steg" data-mal="a" data-steg="0.1" title="Öka a med 0,1">+</button>
+        </span>
+      </div>
+      <input type="range" id="slA" min="-3" max="3" step="0.05">
+      <div class="skala"><span>−3</span><span>0</span><span>1</span><span>3</span></div>
+    </div>
+
+    <div id="snabb">
+      <button data-a="1.5" data-c="2">Växer</button>
+      <button data-a="0.5" data-c="8">Minskar</button>
+      <button data-a="1" data-c="4">a = 1</button>
+      <button data-a="0" data-c="5">a = 0</button>
+      <button data-a="-2" data-c="1">a negativ</button>
+      <button data-a="1.5" data-c="-2">C negativ</button>
+    </div>
+
+    <div id="verktyg">
+      <button id="forraKnapp" title="Den förra kurvan ligger kvar svagt när du ändrar">Förra kurvan</button>
+      <button id="tabellKnapp" title="Visa värdetabellen för x = 0 till 5">Tabell</button>
+      <button id="sparaKnapp" title="Spara kurvan så att den ligger kvar">Spara kurva</button>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+// ---------- Tillstånd ----------
+const S = {
+  a: 1.5, C: 2,
+  view: { xmin: -6, xmax: 8, ymin: -5, ymax: 16 },
+  forraPa: false, forra: null, fast: null,   // förra kurvan: fast = läget innan nuvarande ändring
+  sparade: [],
+  tabell: false,
+};
+const SPARFARGER = ["#4dabf7", "#9c6644", "#f783ac", "#fd7e14", "#fab005"];   // inga gröna: kurvan är grön
+
+// ---------- Tal med komma ----------
+function avrunda(v, d) { const f = Math.pow(10, d); return Math.sign(v) * Math.round(Math.abs(v) * f * (1 + 1e-12)) / f; }
+function fmt(v, d = 2) {
+  if (!isFinite(v)) return v > 0 ? "∞" : "−∞";
+  let r = avrunda(v, d);
+  if (r === 0 && v !== 0) {           // väldigt små tal: visa fler decimaler
+    for (let dd = d + 1; dd <= 6 && r === 0; dd++) { r = avrunda(v, dd); d = dd; }
+    if (r === 0) return "≈ 0";
+  }
+  if (Object.is(r, -0)) r = 0;
+  let s = Math.abs(r).toFixed(d);
+  if (s.includes(".")) s = s.replace(/\.?0+$/, "");
+  let [hel, dec] = s.split(".");
+  if (hel.length > 4) hel = hel.replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+  s = dec ? hel + "," + dec : hel;
+  return (r < 0 ? "−" : "") + s;
+}
+function tolka(txt) {
+  let s = String(txt).trim().replace(/\s/g, "").replace(/[−–]/g, "-").replace(",", ".");
+  if (!/^[-+]?(\d+\.?\d*|\.\d+)$/.test(s)) return NaN;
+  return parseFloat(s);
+}
+const aText = a => a < 0 ? "(" + fmt(a, 3) + ")" : fmt(a, 3);
+
+// ---------- Element ----------
+const $ = id => document.getElementById(id);
+const canvas = $("graf"), ctx = canvas.getContext("2d");
+let W = 0, H = 0, dpr = 1, rem = 16;
+
+// ---------- Ändra värden ----------
+function sattVarden(a, C, kalla) {
+  a = avrunda(a, 4); C = avrunda(C, 4);
+  if (Object.is(a, -0)) a = 0;
+  if (Object.is(C, -0)) C = 0;
+  if (a === S.a && C === S.C) return;
+  if (S.forraPa) S.forra = S.fast ? { ...S.fast } : { a: S.a, C: S.C };
+  S.a = a; S.C = C;
+  if (kalla !== "drag") S.fast = { a, C };   // en avslutad ändring
+  uppdatera(kalla);
+}
+function avslutaDrag() { S.fast = { a: S.a, C: S.C }; }
+
+function uppdatera(kalla) {
+  if (kalla !== "inA") { $("inA").value = fmt(S.a, 3); $("inA").classList.remove("fel"); }
+  if (kalla !== "inC") { $("inC").value = fmt(S.C, 3); $("inC").classList.remove("fel"); }
+  $("slA").value = S.a; $("slC").value = S.C;
+  $("formel").innerHTML = `y = <span class="cv">${fmt(S.C, 3)}</span> · <span class="av">${aText(S.a)}</span><sup>x</sup>`;
+  skrivTabell(); rita();
+}
+
+// ---------- Värdetabell ----------
+function yVarde(a, C, x) {   // x heltal
+  if (a === 0) return x === 0 ? C : (x > 0 ? 0 : NaN);
+  return C * Math.pow(a, x);
+}
+function skrivTabell() {
+  const t = $("tabell");
+  t.classList.toggle("syns", S.tabell);
+  $("tabellKnapp").classList.toggle("pa", S.tabell);
+  if (!S.tabell) return;
+  const xs = [0, 1, 2, 3, 4, 5];
+  t.innerHTML = `<table><tr><th>x</th>${xs.map(x => `<th>${x}</th>`).join("")}</tr>
+    <tr><td>y</td>${xs.map(x => `<td class="${x === 0 ? "start" : ""}">${fmt(yVarde(S.a, S.C, x))}</td>`).join("")}</tr></table>`;
+}
+
+// ---------- Grafen ----------
+function storlek() {
+  const r = canvas.getBoundingClientRect();
+  dpr = window.devicePixelRatio || 1;
+  W = r.width; H = r.height;
+  canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+  rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+  rita();
+}
+const PX = x => (x - S.view.xmin) / (S.view.xmax - S.view.xmin) * W;
+const PY = y => H - (y - S.view.ymin) / (S.view.ymax - S.view.ymin) * H;
+const XV = px => S.view.xmin + px / W * (S.view.xmax - S.view.xmin);
+const YV = py => S.view.ymin + (H - py) / H * (S.view.ymax - S.view.ymin);
+
+function snyggtSteg(sp) {
+  const p = Math.pow(10, Math.floor(Math.log10(sp))), n = sp / p;
+  return (n < 1.5 ? 1 : n < 3.5 ? 2 : n < 7.5 ? 5 : 10) * p;
+}
+
+let ritaBegard = false;
+function rita() {
+  if (ritaBegard) return;
+  ritaBegard = true;
+  requestAnimationFrame(() => { ritaBegard = false; ritaNu(); });
+}
+
+function etikett(text, x, y, farg, storl, justera = "left", bas = "middle") {
+  ctx.font = `600 ${storl}px "Segoe UI", system-ui, -apple-system, Arial, sans-serif`;
+  ctx.textAlign = justera; ctx.textBaseline = bas;
+  const m = ctx.measureText(text), w = m.width, h = storl * 1.25, pad = storl * .25;
+  if (bas === "middle") y = Math.max(h / 2 + 2, Math.min(H - h / 2 - 2, y));
+  let x0 = justera === "left" ? x : justera === "right" ? x - w : x - w / 2;
+  let y0 = bas === "middle" ? y - h / 2 : bas === "bottom" ? y - h : y;
+  ctx.fillStyle = "rgba(255,255,255,.88)";
+  ctx.fillRect(x0 - pad, y0, w + 2 * pad, h);
+  ctx.fillStyle = farg;
+  ctx.fillText(text, x, y);
+}
+
+// formel i grafen: "y = 2 · 1,5" och ett upphöjt x
+function formelEtikett(a, C, x, y, farg, storl) {
+  const bas = `y = ${fmt(C, 3)} · ${aText(a)}`;
+  ctx.font = `600 ${storl}px "Segoe UI", system-ui, -apple-system, Arial, sans-serif`;
+  const w1 = ctx.measureText(bas).width, w2 = storl * .55;
+  const x0 = Math.max(4, Math.min(x - w1 - w2 - 6, W - w1 - w2 - 8));
+  const y0 = Math.max(storl, Math.min(y, H - storl));
+  ctx.fillStyle = "rgba(255,255,255,.85)";
+  ctx.fillRect(x0 - 4, y0 - storl * .8, w1 + w2 + 10, storl * 1.5);
+  ctx.fillStyle = farg; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+  ctx.fillText(bas, x0, y0);
+  ctx.font = `600 ${storl * .65}px "Segoe UI", system-ui, -apple-system, Arial, sans-serif`;
+  ctx.fillText("x", x0 + w1 + 2, y0 - storl * .4);
+}
+
+function prick(x, y, r, fyll, kant, kantbredd = 2) {
+  ctx.beginPath(); ctx.arc(PX(x), PY(y), r, 0, Math.PI * 2);
+  if (fyll) { ctx.fillStyle = fyll; ctx.fill(); }
+  if (kant) { ctx.lineWidth = kantbredd; ctx.strokeStyle = kant; ctx.stroke(); }
+}
+
+function synlig(x, y) {
+  return x >= S.view.xmin && x <= S.view.xmax && y >= S.view.ymin && y <= S.view.ymax;
+}
+
+// en kurva (eller punkter) för givna a och C
+function ritaFunktion(a, C, farg, bredd, streck, alfa) {
+  ctx.save(); ctx.globalAlpha = alfa;
+  ctx.strokeStyle = farg; ctx.fillStyle = farg; ctx.lineWidth = bredd;
+  ctx.setLineDash(streck || []);
+  if (a > 0) {
+    ctx.beginPath(); let penna = false;
+    for (let px = -1; px <= W + 1; px += 1) {
+      const y = C * Math.pow(a, XV(px));
+      if (!isFinite(y)) { penna = false; continue; }
+      const py = Math.max(-3 * H, Math.min(4 * H, PY(y)));
+      if (penna) ctx.lineTo(px, py); else ctx.moveTo(px, py);
+      penna = true;
+    }
+    ctx.stroke();
+  } else if (a === 0) {
+    const x0 = Math.max(0, S.view.xmin);
+    if (S.view.xmax > 0) {
+      ctx.beginPath(); ctx.moveTo(PX(x0), PY(0)); ctx.lineTo(W + 2, PY(0)); ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    prick(0, 0, bredd * 1.3, "#fff", farg, bredd * .7);
+    prick(0, C, bredd * 1.5, farg);
+  } else {
+    ctx.setLineDash([]);
+    const x1 = Math.ceil(S.view.xmin), x2 = Math.floor(S.view.xmax);
+    if (x2 - x1 <= 400) for (let x = x1; x <= x2; x++) {
+      const y = C * Math.pow(a, x);
+      if (isFinite(y) && y > S.view.ymin - 1e9 && y < S.view.ymax + 1e9) prick(x, y, bredd * 1.6, farg);
+    }
+  }
+  ctx.restore();
+}
+
+// var kurvan lämnar bilden åt höger, för etiketten
+function etikettPlats(a, C) {
+  if (a <= 0) return { x: W - 10, y: PY(a === 0 ? 0 : C) - 20 };
+  for (let px = W - 10; px > 0; px -= 4) {
+    const y = C * Math.pow(a, XV(px));
+    if (y > S.view.ymin && y < S.view.ymax) return { x: px, y: PY(y) + (C >= 0 ? -1 : 1) * rem * .9 };
+  }
+  return { x: W - 10, y: PY(C) };
+}
+
+function ritaNu() {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
+  if (W < 10 || H < 10) return;
+  const v = S.view, a = S.a, C = S.C;
+  const fs = rem * .9;
+
+  // rutnät
+  const sx = snyggtSteg((v.xmax - v.xmin) / (W / (rem * 4.2)));
+  const sy = snyggtSteg((v.ymax - v.ymin) / (H / (rem * 3.2)));
+  ctx.lineWidth = 1; ctx.strokeStyle = "#e3e6ea";
+  ctx.beginPath();
+  for (let x = Math.ceil(v.xmin / sx) * sx; x <= v.xmax; x += sx) { const p = Math.round(PX(x)) + .5; ctx.moveTo(p, 0); ctx.lineTo(p, H); }
+  for (let y = Math.ceil(v.ymin / sy) * sy; y <= v.ymax; y += sy) { const p = Math.round(PY(y)) + .5; ctx.moveTo(0, p); ctx.lineTo(W, p); }
+  ctx.stroke();
+
+  // axlar
+  const ax = Math.min(Math.max(PY(0), 0), H), ay = Math.min(Math.max(PX(0), 0), W);
+  ctx.strokeStyle = "#343a40"; ctx.lineWidth = 2.2;
+  ctx.beginPath(); ctx.moveTo(0, ax); ctx.lineTo(W, ax); ctx.moveTo(ay, 0); ctx.lineTo(ay, H); ctx.stroke();
+  // pilar
+  ctx.fillStyle = "#343a40";
+  ctx.beginPath(); ctx.moveTo(W, ax); ctx.lineTo(W - 12, ax - 6); ctx.lineTo(W - 12, ax + 6); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(ay, 0); ctx.lineTo(ay - 6, 12); ctx.lineTo(ay + 6, 12); ctx.fill();
+
+  // siffror på axlarna
+  ctx.font = `${fs}px "Segoe UI", system-ui, -apple-system, Arial, sans-serif`;
+  ctx.fillStyle = "#495057";
+  const dx = Math.max(0, -Math.floor(Math.log10(sx) + 1e-9)), dy = Math.max(0, -Math.floor(Math.log10(sy) + 1e-9));
+  ctx.textAlign = "center"; ctx.textBaseline = "top";
+  const yText = ax + 5 + fs * 1.2 > H ? ax - fs * 1.3 - 4 : ax + 5;
+  for (let x = Math.ceil(v.xmin / sx) * sx; x <= v.xmax; x += sx) {
+    if (Math.abs(x) < sx / 2) continue;
+    const p = PX(x); if (p < 12 || p > W - 20) continue;
+    ctx.fillText(fmt(x, dx), p, yText);
+  }
+  ctx.textAlign = "right"; ctx.textBaseline = "middle";
+  const xText = ay - 7 < fs * 2.5 ? ay + 7 + fs * 2.5 : ay - 7;
+  for (let y = Math.ceil(v.ymin / sy) * sy; y <= v.ymax; y += sy) {
+    if (Math.abs(y) < sy / 2) continue;
+    const p = PY(y); if (p < 14 || p > H - 10) continue;
+    ctx.fillText(fmt(y, dy), xText, p);
+  }
+  if (synlig(0, 0)) { ctx.textAlign = "right"; ctx.textBaseline = "top"; ctx.fillText("0", PX(0) - 6, PY(0) + 5); }
+  ctx.font = `italic 700 ${fs * 1.15}px "Segoe UI", system-ui, -apple-system, Arial, sans-serif`;
+  ctx.fillStyle = "#343a40";
+  ctx.textAlign = "right"; ctx.textBaseline = "bottom"; ctx.fillText("x", W - 8, ax - 8);
+  ctx.textAlign = "left"; ctx.textBaseline = "top"; ctx.fillText("y", ay + 10, 4);
+
+  // x-axeln som kurvan närmar sig
+  const narmar = a > 0 && a !== 1 && C !== 0;
+  if (narmar && PY(0) >= 0 && PY(0) <= H) {
+    ctx.save();
+    ctx.strokeStyle = "#7048e8"; ctx.lineWidth = 4; ctx.setLineDash([14, 9]); ctx.globalAlpha = .75;
+    ctx.beginPath(); ctx.moveTo(0, PY(0)); ctx.lineTo(W, PY(0)); ctx.stroke();
+    ctx.restore();
+    const vanster = a > 1;
+    const ty = PY(0) + (C > 0 ? fs * 1.9 : -fs * 1.9);
+    etikett("y = 0  (kurvan närmar sig x-axeln)", vanster ? 10 : W - 10, Math.max(fs, Math.min(H - fs, ty)),
+      "#5f3dc4", fs * 1.05, vanster ? "left" : "right");
+  }
+
+  // sparade kurvor
+  const lika = (k, m) => k.a === m.a && k.C === m.C;
+  S.sparade.forEach((k, i) => {
+    if (lika(k, S)) return;
+    ritaFunktion(k.a, k.C, k.farg, 3.5, null, .7);
+    const p = etikettPlats(k.a, k.C);
+    formelEtikett(k.a, k.C, p.x, p.y, k.farg, fs);
+  });
+  // förra kurvan
+  if (S.forraPa && S.forra && !lika(S.forra, S) && !S.sparade.some(k => lika(k, S.forra))) {
+    ritaFunktion(S.forra.a, S.forra.C, "#868e96", 4, [10, 7], .65);
+    const p = etikettPlats(S.forra.a, S.forra.C);
+    formelEtikett(S.forra.a, S.forra.C, p.x, p.y, "#6c757d", fs);
+  }
+
+  // huvudkurvan
+  const kurvfarg = getComputedStyle(document.documentElement).getPropertyValue("--kurva").trim() || "#2b8a3e";
+  ritaFunktion(a, C, kurvfarg, 5.5, null, 1);
+
+  // a = 0: text om vänstra sidan
+  if (a === 0 && S.view.xmin < 0) {
+    etikett("x < 0: dela med 0 går inte", Math.max(PX(S.view.xmin) + 10, 10),
+      Math.max(fs * 1.2, Math.min(H - fs * 1.2, PY(0) - fs * 1.6)), "#c92a2a", fs * 1.05, "left");
+    if (S.view.xmax > 1) etikett("y = 0 för alla x > 0", Math.min(PX(1.2), W - 10), PY(0) + (C >= 0 ? -fs * 1.6 : fs * 2.6), kurvfarg, fs * 1.05, "left");
+  }
+  if (a < 0) {
+    etikett("bara punkter, ingen kurva", 10, H - fs * 1.4, "#c92a2a", fs * 1.1, "left");
+    const x1 = Math.ceil(v.xmin), x2 = Math.floor(v.xmax);
+    if (x2 - x1 <= 16) for (let x = x1; x <= x2; x++) {
+      const y = C * Math.pow(a, x);
+      if (x !== 0 && synlig(x, y) && Math.abs(PY(y) - PY(0)) > rem * 1.6) {
+        const avst = Math.max(rem * 1.1, 5.5 * 1.6 + fs * .9);
+        let dy = y >= 0 ? -avst : avst;                       // över punkten om y ≥ 0, annars under
+        if (PY(y) + dy < fs * .8) dy = avst;                 // får inte plats ovanför: lägg den under
+        else if (PY(y) + dy > H - fs * .8) dy = -avst;       // får inte plats nedanför: lägg den ovanför
+        etikett(fmt(y), PX(x), PY(y) + dy, kurvfarg, fs, "center");
+      }
+    }
+  }
+
+  // punkterna i värdetabellen
+  if (S.tabell && a > 0) for (let x = 1; x <= 5; x++) {
+    const y = C * Math.pow(a, x);
+    if (synlig(x, y)) prick(x, y, rem * .35, kurvfarg, "#fff", 2);
+  }
+
+  // startvärdet (0, C)
+  if (synlig(0, C)) {
+    prick(0, C, rem * .55, "#1864ab", "#fff", 3);
+    const text = `startvärde ${fmt(C, 3)}`;
+    const ovan = C >= 0, vanster = a > 1 && PX(0) > rem * 9;
+    etikett(text, PX(0) + (vanster ? -rem * .8 : rem * .8), PY(C) + (ovan ? -rem * 1.1 : rem * 1.1), "#1864ab", fs * 1.1, vanster ? "right" : "left");
+  } else {
+    const kant = C > v.ymax ? fs * 1.2 : H - fs * 1.2;
+    if (PX(0) > 0 && PX(0) < W)
+      etikett(`startvärde ${fmt(C, 3)} ${C > v.ymax ? "↑" : "↓"} (utanför bilden)`, PX(0) + 10, kant, "#1864ab", fs, "left");
+  }
+}
+
+// ---------- Vyer ----------
+function startvy() {
+  const a = S.a, C = S.C;
+  let xmin = -6, xmax = 8, ymin, ymax;
+  if (a < 0) {
+    xmin = -3.5; xmax = 5.6;
+    let m = 0;
+    for (let x = -3; x <= 5; x++) m = Math.max(m, Math.abs(C * Math.pow(a, x)));
+    m = Math.min(Math.max(10, m * 1.1), 1e6);
+    ymin = -m; ymax = m;
+  } else {
+    const m = Math.max(16, 4 * Math.abs(C));
+    if (C >= 0) { ymin = -m * .3; ymax = m; } else { ymin = -m; ymax = m * .3; }
+  }
+  S.view = { xmin, xmax, ymin, ymax };
+  rita();
+}
+function anpassaY() {
+  const ys = [];
+  if (S.a > 0) for (let px = 0; px <= W; px += 2) ys.push(S.C * Math.pow(S.a, XV(px)));
+  else for (let x = Math.ceil(S.view.xmin); x <= Math.floor(S.view.xmax); x++) {
+    const y = yVarde(S.a, S.C, x); if (isFinite(y)) ys.push(y);
+  }
+  const ok = ys.filter(isFinite);
+  let lo = Math.min(0, ...ok), hi = Math.max(0, ...ok);
+  if (hi - lo < 1e-9) { lo = -5; hi = 5; }
+  const pad = (hi - lo) * .08;
+  S.view.ymin = lo - pad; S.view.ymax = hi + pad;
+  rita();
+}
+function zooma(f, cx, cy, baraX) {
+  const v = S.view;
+  cx = cx ?? (v.xmin + v.xmax) / 2; cy = cy ?? (v.ymin + v.ymax) / 2;
+  v.xmin = cx - (cx - v.xmin) * f; v.xmax = cx + (v.xmax - cx) * f;
+  if (!baraX) { v.ymin = cy - (cy - v.ymin) * f; v.ymax = cy + (v.ymax - cy) * f; }
+  rita();
+}
+
+// ---------- Händelser ----------
+$("slA").addEventListener("input", e => sattVarden(+e.target.value, S.C, "drag"));
+$("slC").addEventListener("input", e => sattVarden(S.a, +e.target.value, "drag"));
+$("slA").addEventListener("change", avslutaDrag);
+$("slC").addEventListener("change", avslutaDrag);
+
+for (const [id, nyckel] of [["inA", "a"], ["inC", "C"]]) {
+  const el = $(id);
+  el.addEventListener("input", () => {
+    const v = tolka(el.value);
+    const ok = isFinite(v) && Math.abs(v) <= (nyckel === "a" ? 100 : 100000);
+    el.classList.toggle("fel", !ok && el.value.trim() !== "" && el.value.trim() !== "-" && el.value.trim() !== "−");
+    if (ok) sattVarden(nyckel === "a" ? v : S.a, nyckel === "C" ? v : S.C, id);
+  });
+  el.addEventListener("change", () => { avslutaDrag(); uppdatera(); });
+  el.addEventListener("keydown", e => { if (e.key === "Enter") el.blur(); });
+  el.addEventListener("focus", () => el.select());
+}
+
+document.querySelectorAll(".steg").forEach(b => b.addEventListener("click", () => {
+  const d = +b.dataset.steg;
+  if (b.dataset.mal === "a") sattVarden(S.a + d, S.C); else sattVarden(S.a, S.C + d);
+}));
+document.querySelectorAll("#snabb button").forEach(b => b.addEventListener("click", () => {
+  sattVarden(+b.dataset.a, +b.dataset.c);
+  startvy();
+}));
+
+$("zIn").onclick = () => zooma(1 / 1.4);
+$("zUt").onclick = () => zooma(1.4);
+$("xMer").onclick = () => zooma(1.5, null, null, true);
+$("xMindre").onclick = () => zooma(1 / 1.5, null, null, true);
+$("anpassa").onclick = anpassaY;
+$("hem").onclick = startvy;
+
+$("forraKnapp").onclick = () => {
+  S.forraPa = !S.forraPa; S.forra = null; S.fast = { a: S.a, C: S.C };
+  $("forraKnapp").classList.toggle("pa", S.forraPa); rita();
+};
+$("tabellKnapp").onclick = () => { S.tabell = !S.tabell; skrivTabell(); };
+$("sparaKnapp").onclick = () => {
+  if (S.sparade.some(k => k.a === S.a && k.C === S.C)) return;
+  if (S.sparade.length >= SPARFARGER.length) S.sparade.shift();
+  const anvanda = S.sparade.map(k => k.farg);
+  S.sparade.push({ a: S.a, C: S.C, farg: SPARFARGER.find(f => !anvanda.includes(f)) });
+  rita();
+};
+
+// zooma med hjulet, flytta genom att dra, dubbelklick = startvyn
+canvas.addEventListener("wheel", e => {
+  e.preventDefault();
+  const r = canvas.getBoundingClientRect();
+  zooma(e.deltaY > 0 ? 1.12 : 1 / 1.12, XV(e.clientX - r.left), YV(e.clientY - r.top), e.shiftKey);
+}, { passive: false });
+let drag = null;
+canvas.addEventListener("pointerdown", e => {
+  drag = { x: e.clientX, y: e.clientY, v: { ...S.view } };
+  canvas.setPointerCapture(e.pointerId); canvas.classList.add("drar");
+});
+canvas.addEventListener("pointermove", e => {
+  if (!drag) return;
+  const ddx = (e.clientX - drag.x) / W * (drag.v.xmax - drag.v.xmin);
+  const ddy = (e.clientY - drag.y) / H * (drag.v.ymax - drag.v.ymin);
+  S.view = { xmin: drag.v.xmin - ddx, xmax: drag.v.xmax - ddx, ymin: drag.v.ymin + ddy, ymax: drag.v.ymax + ddy };
+  rita();
+});
+const slappa = () => { drag = null; canvas.classList.remove("drar"); };
+canvas.addEventListener("pointerup", slappa);
+canvas.addEventListener("pointercancel", slappa);
+canvas.addEventListener("dblclick", startvy);
+
+new ResizeObserver(storlek).observe($("grafruta"));
+window.addEventListener("resize", storlek);
+
+// ---------- Start: värden från adressen, t.ex. ?a=1,5&C=2&tabell=1 ----------
+(function start() {
+  const q = new URLSearchParams(location.search);
+  const qa = tolka(q.get("a") ?? ""), qc = tolka(q.get("C") ?? q.get("c") ?? "");
+  if (isFinite(qa)) S.a = avrunda(qa, 4);
+  if (isFinite(qc)) S.C = avrunda(qc, 4);
+  if (q.get("tabell") === "1") S.tabell = true;
+  S.fast = { a: S.a, C: S.C };
+  uppdatera();
+  storlek();
+  startvy();
+})();
+</script>
+</body>
+</html>

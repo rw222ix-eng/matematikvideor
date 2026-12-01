@@ -24,7 +24,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { skrivFilmsidor } from "./filmsidor.mjs";
-import { CSP, CSP_HUVUD, INLOGG_COOP, INLOGG_CSP, LADDARE, SPEL_CSP, VIDARE, VIDARE_CSP, VIDARE_STIL, VIDARE_TILL } from "./csp.mjs";
+import { CSP, CSP_HUVUD, INLOGG_COOP, INLOGG_CSP, LADDARE, SPEL_CSP, VERKTYG_CSP, VERKTYG_SKRIPT, VERKTYG_STIL, VIDARE, VIDARE_CSP, VIDARE_STIL, VIDARE_TILL } from "./csp.mjs";
 import { skrivCloudflareHuvuden } from "./cloudflare.mjs";
 
 const HÄR = dirname(fileURLToPath(import.meta.url));
@@ -40,7 +40,7 @@ const fel = (s) => { console.error(`publicera.mjs: ${s}`); process.exit(1); };
 // till Cloudflare 2026-11-07, och Vercel har nu bara vidarekopplingens huvuden.
 const huvuden = JSON.parse(readFileSync(join(HÄR, "huvuden.json"), "utf8"));
 // Spelen under /spel/ har en egen policy (SPEL_CSP), som också måste stämma.
-const UNDER = ["/spel/(.*)", "/inlogg/(.*)"];
+const UNDER = ["/spel/(.*)", "/inlogg/(.*)", "/verktyg/(.*)"];
 const varde = (kalla, nyckel) => huvuden.headers.filter((r) => (kalla ? r.source === kalla : !UNDER.includes(r.source))).flatMap((r) => r.headers).filter((h) => h.key === nyckel).map((h) => h.value);
 const huvud = varde(null, "Content-Security-Policy"), spelHuvud = varde("/spel/(.*)", "Content-Security-Policy");
 // Inloggningen under /inlogg/ har också en egen policy (INLOGG_CSP), den enda som släpper in Googles skript.
@@ -49,6 +49,21 @@ if (huvud.length !== 1 || huvud[0] !== CSP_HUVUD) fel(`Content-Security-Policy i
 if (spelHuvud.length !== 1 || spelHuvud[0] !== SPEL_CSP) fel(`Content-Security-Policy för /spel/ i verktyg/huvuden.json är inte densamma som SPEL_CSP i verktyg/csp.mjs. Rätt värde:\n${SPEL_CSP}`);
 if (inloggHuvud.length !== 1 || inloggHuvud[0] !== INLOGG_CSP) fel(`Content-Security-Policy för /inlogg/ i verktyg/huvuden.json är inte densamma som INLOGG_CSP i verktyg/csp.mjs. Rätt värde:\n${INLOGG_CSP}`);
 if (inloggCoop.length !== 1 || inloggCoop[0] !== INLOGG_COOP) fel(`Cross-Origin-Opener-Policy för /inlogg/ i verktyg/huvuden.json ska vara ${INLOGG_COOP}.`);
+// Lärarverktygen under /verktyg/ (2026-12-01) har en egen policy (VERKTYG_CSP) med hashen för varje skript och stil i sidorna.
+const verktygHuvud = varde("/verktyg/(.*)", "Content-Security-Policy");
+if (verktygHuvud.length !== 1 || verktygHuvud[0] !== VERKTYG_CSP) fel(`Content-Security-Policy för /verktyg/ i verktyg/huvuden.json är inte densamma som VERKTYG_CSP i verktyg/csp.mjs. Rätt värde:\n${VERKTYG_CSP}`);
+{
+  const dir = join(publicDir, "verktyg");
+  for (const f of existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".html")) : []) {
+    const text = readFileSync(join(dir, f), "utf8").replace(/\r\n?/g, "\n");
+    for (const [, tagg, kropp] of text.matchAll(/<(script|style)\b[^>]*>([\s\S]*?)<\/\1>/gi)) {
+      const hash = `'sha256-${createHash("sha256").update(kropp, "utf8").digest("base64")}'`;
+      const lista = tagg.toLowerCase() === "script" ? VERKTYG_SKRIPT : VERKTYG_STIL;
+      if (!lista.includes(hash)) fel(`public/verktyg/${f}: ett <${tagg}> saknar sin hash i ${tagg.toLowerCase() === "script" ? "VERKTYG_SKRIPT" : "VERKTYG_STIL"} i verktyg/csp.mjs. Lägg in ${hash} där och det nya värdet av VERKTYG_CSP i verktyg/huvuden.json.`);
+    }
+    if (/<script\b[^>]*\bsrc=|\sstyle=|\son[a-z]+=/i.test(text)) fel(`public/verktyg/${f}: skript från fil, stilattribut och händelseattribut stoppas av VERKTYG_CSP.`);
+  }
+}
 
 // 1. Filmsidorna.
 skrivFilmsidor(JSON.parse(readFileSync(join(publicDir, "videor.json"), "utf8")).videor, publicDir);

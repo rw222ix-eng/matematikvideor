@@ -132,6 +132,31 @@ export const INLOGG_CSP = [
 ].join("; ");
 export const INLOGG_COOP = "same-origin-allow-popups";
 
+// Fristående lärarverktyg under /verktyg/ (Rickard 2026-12-01: exponentialgrafen ska kunna visas för TE26A från vilken
+// dator som helst, bara som direktlänk, inte länkad från sidan). Sidorna har sitt skript och sin stil inne i html-filen och
+// ändras inte, så de släpps in med sin hash och inget annat. Inget från andra värdar och inga anrop. cloudflare.mjs tar bort
+// sidans policy för /verktyg/* med en !-rad. publicera.mjs faller om ett <script> eller <style> i public/verktyg/*.html
+// saknar sin hash här, och skriver ut den rätta.
+export const VERKTYG_SKRIPT = [
+  "'sha256-juIDpBPGp6c8XFWJcUbqpVXKi4sWXJ7usMMi5v3KxMQ='", // exponentialfunktioner.html
+];
+export const VERKTYG_STIL = [
+  "'sha256-csiCRpYNBoGFOTdTO7sH1n26u1D2IYYFLQq9SAefuA8='", // exponentialfunktioner.html
+];
+export const VERKTYG_CSP = [
+  "default-src 'none'",
+  `script-src ${VERKTYG_SKRIPT.join(" ")}`,
+  `style-src ${VERKTYG_STIL.join(" ")}`,
+  "style-src-attr 'none'",
+  "font-src 'self'",
+  "img-src 'self' data:",
+  "object-src 'none'",
+  "base-uri 'none'",
+  "form-action 'none'",
+  "upgrade-insecure-requests",
+  "frame-ancestors 'none'",
+].join("; ");
+
 // Huvudet har också frame-ancestors, som inte fungerar i en meta-tagg.
 export const CSP_HUVUD = `${CSP}; frame-ancestors 'none'`;
 
