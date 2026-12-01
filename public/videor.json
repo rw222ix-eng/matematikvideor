@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-01T05:22:32.579Z",
+ "byggd": "2026-12-01T05:44:29.387Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -57086,7 +57086,7 @@
     "Matematik 2a": 3,
     "Matematik 2c": 3
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-13-potensekvationer-v5/ma2a-13-potensekvationer-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-13-potensekvationer-v6/ma2a-13-potensekvationer-1080p.mp4",
    "moment": "Potensekvationer och potensfunktioner",
    "kortnamn": "Potensekvationer med procent",
    "bygger": [
@@ -57121,113 +57121,113 @@
    ],
    "beskrivning": "Våren 1965 skriver Gordon Moore att en krets om tio år kan ha 65 000 komponenter i stället för 50. Hur många procent måste antalet då öka varje år? Vi ställer upp potensekvationen 50 · x¹⁰ = 65 000, löser den med potensreglerna på formelbladet och räknaren, och ser varför en jämn exponent ger två lösningar. Sedan gör vi samma sak med priset, och skiljer potensfunktioner från exponentialfunktioner.",
    "youtube": null,
-   "langd": 586,
+   "langd": 562,
    "omslag": "omslag/ma2a-13-potensekvationer.jpg?v=ea9f7e4b",
    "omslagRen": "omslag/ma2a-13-potensekvationer-ren.jpg?v=58e4185e",
    "omslagStor": null,
    "repliker": [
     {
      "t": 9,
-     "text": "Det är våren nittonhundrasextiofem, i Kalifornien i USA. Gordon Moore är chef för forskningen på företaget Fairchild, som tillverkar elektronik, och där gör de integrerade kretsar. En sådan krets är en liten bit kisel, mindre än en nagel. På biten görs många små delar på en gång, till exempel transistorer och motstånd, och delarna kallas komponenter."
+     "text": "Det är våren nittonhundrasextiofem, i Kalifornien i USA. Gordon Moore är chef för forskningen på företaget Fairchild, och där gör de integrerade kretsar. En sådan krets är en liten bit kisel, mindre än en nagel. På biten görs många små delar på en gång, och delarna kallas komponenter."
     },
     {
-     "t": 35,
+     "t": 31,
      "text": "Tidningen Electronics fyller trettiofem år, och därför ber den Moore att skriva vad som kommer att hända med elektroniken de närmaste tio åren. Vid den här tiden tror många att kretsarna aldrig kommer att bli något stort."
     },
     {
-     "t": 48,
+     "t": 44,
      "text": "Moore tar fram sina siffror från nittonhundrafemtionio och framåt. Den billigaste kretsen har i dag ungefär femtio komponenter, och varje år har antalet ungefär fördubblats. Så Moore ritar in siffrorna i ett diagram och fortsätter mönstret tio år framåt."
     },
     {
-     "t": 65,
-     "text": "Den nittonde april står hans artikel i tidningen, och där skriver han att en krets år nittonhundrasjuttiofem kan ha sextiofemtusen komponenter. Han skriver också att kretsarna en dag kommer att ge oss datorer i hemmet."
+     "t": 62,
+     "text": "Den nittonde april står hans artikel i tidningen. Där skriver han att en krets år nittonhundrasjuttiofem kan ha sextiofemtusen komponenter. Han skriver också att kretsarna en dag kommer att ge oss datorer i hemmet."
     },
     {
-     "t": 81,
+     "t": 77,
      "text": "Antalet ska gå från femtio till sextiofemtusen på tio år. Hur många procent måste det då öka varje år? Och stämmer det med Moores fördubbling?"
     },
     {
-     "t": 93,
-     "text": "Vi börjar med Moores fördubbling, och då blir femtio komponenter hundra efter ett år. Sen blir det tvåhundra, fyrahundra och åttahundra. Fördubblar vi tio gånger, så blir det femtioentusen tvåhundra. Det är ju nära sextiofemtusen, men lite för lite. Antalet måste alltså öka lite mer än en fördubbling varje år."
+     "t": 89,
+     "text": "Vi börjar med fördubblingen. Då blir femtio komponenter hundra efter ett år. Sen blir det tvåhundra, fyrahundra och åttahundra. Fördubblar vi tio gånger, blir det femtioentusen tvåhundra. Det är nära sextiofemtusen, men lite för lite. Antalet måste alltså öka lite mer än en fördubbling varje år."
     },
     {
-     "t": 115,
-     "text": "Men hur mycket mer? Det räknar vi ut med förändringsfaktorn, och förändringsfaktorn är talet som antalet multipliceras med varje år. Vid en fördubbling är förändringsfaktorn två. Men nu vet vi inte förändringsfaktorn, så vi kallar den x."
+     "t": 111,
+     "text": "Men hur mycket mer? Talet som antalet multipliceras med varje år kallas förändringsfaktorn. Vid en fördubbling är förändringsfaktorn två. Men nu vet vi inte förändringsfaktorn, så vi kallar den x."
     },
     {
-     "t": 132,
-     "text": "Efter ett år har kretsen femtio gånger x komponenter. Efter två år multiplicerar du med x en gång till, så du får femtio gånger x gånger x. Det skriver vi kortare som femtio gånger x upphöjt till två. Exponenten säger hur många gånger vi har multiplicerat med x. Efter tio år blir det femtio gånger x upphöjt till tio, och det ska ju vara sextiofemtusen."
+     "t": 126,
+     "text": "Efter ett år har kretsen femtio gånger x komponenter. Efter två år multiplicerar du med x en gång till, femtio gånger x gånger x. I stället för att skriva x två gånger, skriver du x upphöjt till två, för du multiplicerar två gånger. Efter tio år blir det femtio gånger x upphöjt till tio, och det ska vara sextiofemtusen."
     },
     {
-     "t": 158,
-     "text": "Ekvationen blir alltså femtio gånger x upphöjt till tio är lika med sextiofemtusen. Den kallas en potensekvation, för det okända talet x står i en potens. Där är x basen, och det är talet som multipliceras med sig självt. Exponenten tio vet vi redan."
+     "t": 150,
+     "text": "Ekvationen blir femtio gånger x upphöjt till tio är lika med sextiofemtusen. Det okända talet x står i en potens, och därför kallas det en potensekvation. Här är x basen, talet som multipliceras med sig självt. Exponenten tio vet vi redan."
     },
     {
-     "t": 178,
-     "text": "Hur får vi x ensamt? Först ska potensen stå ensam, och gånger femtio tar du bort genom att dela med femtio. Du delar båda leden, så att likheten fortfarande gäller. Sextiofemtusen delat med femtio är svårt i huvudet. Men sextiofemtusen delat med hundra är lätt, för det är sexhundrafemtio. Femtio är ju hälften av hundra, så svaret blir dubbelt så stort, alltså ettusen trehundra. Nu står det x upphöjt till tio är lika med ettusen trehundra."
+     "t": 170,
+     "text": "Hur får vi x ensamt? Först ska potensen stå ensam, så vi delar båda leden med femtio. Sextiofemtusen delat med femtio är svårt i huvudet. Men sextiofemtusen delat med hundra är sexhundrafemtio. Femtio är hälften av hundra, så svaret blir dubbelt så stort, ettusen trehundra. Nu står det x upphöjt till tio är lika med ettusen trehundra."
     },
     {
-     "t": 211,
+     "t": 197,
      "text": "Men hur får vi bort exponenten tio, så att bara x blir kvar?"
     },
     {
-     "t": 216,
-     "text": "På formelbladet står a upphöjt till x, inom parentes, upphöjt till y, är lika med a upphöjt till x y. Där är a basen, och x och y är exponenter. Har du en potens inom parentes upphöjd till något, så multiplicerar du exponenterna."
+     "t": 202,
+     "text": "På formelbladet står a upphöjt till x, inom parentes, upphöjt till y, är lika med a upphöjt till x y. Där är a basen, och x och y är exponenter. Har du en potens inom parentes upphöjd till något, multiplicerar du exponenterna."
     },
     {
-     "t": 235,
-     "text": "Vi vill att exponenten tio blir en etta, för x upphöjt till ett är bara x. Så vad ska du multiplicera tio med för att få ett? En tiondel. Tio tiondelar är ju en hel, och därför höjer vi båda leden till en tiondel."
+     "t": 220,
+     "text": "Vi vill att exponenten tio blir en etta, för x upphöjt till ett är bara x. Vad ska du multiplicera tio med för att få ett? En tiondel, för tio tiondelar är en hel. Därför höjer vi båda leden till en tiondel."
     },
     {
-     "t": 253,
-     "text": "Vi skriver av regeln som en mall och sätter in våra tal på samma ställen. Basen är vårt x, exponenten inne i parentesen är tio, och exponenten utanför är en tiondel. Tio gånger en tiondel är ett, så kvar i vänster led står x upphöjt till ett, och det är bara x."
+     "t": 238,
+     "text": "Vi skriver av regeln som en mall och sätter in våra tal på samma ställen. Basen är vårt x, exponenten inne i parentesen är tio, och exponenten utanför är en tiondel. Tio gånger en tiondel är ett, så kvar i vänster led står x upphöjt till ett. Det är bara x."
     },
     {
-     "t": 273,
-     "text": "I höger led står ettusen trehundra upphöjt till en tiondel. Det finns också på formelbladet, för där står att a upphöjt till ett delat med n är n-te roten ur a. Här är a ettusen trehundra och n tio, så x är tionde roten ur ettusen trehundra. Den kan du inte räkna ut i huvudet, så vi tar fram räknaren. Du skriver ettusen trehundra, trycker på upphöjt till och skriver ett delat med tio inom parentes. Då får du ungefär två komma noll fem."
+     "t": 259,
+     "text": "I höger led står ettusen trehundra upphöjt till en tiondel. På formelbladet står att a upphöjt till ett delat med n är n-te roten ur a. Här är a ettusen trehundra och n tio, så x är tionde roten ur ettusen trehundra. Den tar vi på räknaren. Du skriver ettusen trehundra, trycker på upphöjt till och skriver ett delat med tio inom parentes. Då får du ungefär två komma noll fem."
     },
     {
-     "t": 307,
-     "text": "Men exponenten tio är ett jämnt tal, och då finns det en lösning till, minus två komma noll fem. Tio minustecken blir nämligen fem par, och minus gånger minus är ju plus. Men en förändringsfaktor kan inte vara negativ, för då skulle antalet komponenter bli negativt. Därför stryker vi minus två komma noll fem."
+     "t": 291,
+     "text": "Men exponenten tio är ett jämnt tal, och då finns det en lösning till, minus två komma noll fem. Tio minustecken blir fem par, och minus gånger minus är plus. Men en förändringsfaktor kan inte vara negativ, för då skulle antalet komponenter bli negativt. Därför stryker vi minus två komma noll fem."
     },
     {
-     "t": 330,
-     "text": "Vad betyder då förändringsfaktorn två komma noll fem? Förändringsfaktorn ett betyder att ingenting ändras, så det som är över ett är ökningen. Två komma noll fem minus ett är ett komma noll fem, och det är hundrafem procent. Antalet måste alltså öka med ungefär hundrafem procent varje år, och det är lite mer än en fördubbling, precis som vi såg nyss. Inte så illa, Moores fördubbling stämmer nästan."
+     "t": 313,
+     "text": "Vad betyder förändringsfaktorn två komma noll fem? Förändringsfaktorn ett betyder att ingenting ändras, så det som är över ett är ökningen. Två komma noll fem minus ett är ett komma noll fem, och det är hundrafem procent. Antalet måste öka med ungefär hundrafem procent varje år. Lite mer än en fördubbling, precis som vi såg nyss. Moores fördubbling stämmer nästan."
     },
     {
-     "t": 357,
-     "text": "Moore skrev också om priset. Om fem år, skrev han, kostar varje komponent bara en tiondel av vad den kostar i dag. Hur många procent billigare blir den då varje år? Säg att en komponent kostar tio cent i dag, så kostar den en cent om fem år. Vi kallar förändringsfaktorn x igen, och då blir ekvationen tio gånger x upphöjt till fem är lika med ett."
+     "t": 341,
+     "text": "Moore skrev också om priset. Om fem år, skrev han, kostar varje komponent bara en tiondel av vad den kostar i dag. Hur många procent billigare blir den då varje år? Säg att en komponent kostar tio cent i dag, så kostar den en cent om fem år. Vi kallar förändringsfaktorn x igen. Då blir ekvationen tio gånger x upphöjt till fem är lika med ett."
     },
     {
-     "t": 382,
-     "text": "Nu går det fort, för det är samma väg. Du delar båda leden med tio, och då står det x upphöjt till fem är lika med noll komma ett. Fem gånger en femtedel är ett, så vi höjer båda leden till en femtedel. På räknaren blir noll komma ett upphöjt till en femtedel ungefär noll komma sextiotre. Och exponenten fem är udda, så här finns det bara en lösning."
+     "t": 367,
+     "text": "Det är samma väg. Du delar båda leden med tio, och då står det x upphöjt till fem är lika med noll komma ett. Fem gånger en femtedel är ett, så vi höjer båda leden till en femtedel. På räknaren blir noll komma ett upphöjt till en femtedel ungefär noll komma sextiotre. Exponenten fem är udda, så här finns bara en lösning."
     },
     {
-     "t": 407,
-     "text": "Förändringsfaktorn är mindre än ett, och det betyder att priset minskar. Noll komma sextiotre betyder att sextiotre procent av priset är kvar efter ett år. Hundra minus sextiotre är trettiosju, så priset för en komponent sjunker med ungefär trettiosju procent varje år."
+     "t": 391,
+     "text": "Förändringsfaktorn är mindre än ett, så priset minskar. Noll komma sextiotre betyder att sextiotre procent av priset är kvar efter ett år. Hundra minus sextiotre är trettiosju, så priset sjunker med ungefär trettiosju procent varje år."
     },
     {
-     "t": 427,
-     "text": "På formelbladet står två formler som är lätta att blanda ihop, och båda finns i Moores kretsar. Om antalet fördubblas varje år, så är antalet efter x år femtio gånger två upphöjt till x. Där står variabeln x i exponenten. Det kallas en exponentialfunktion, och på bladet står den som y är lika med C gånger a upphöjt till x. Här är C talet vi börjar med, och a är förändringsfaktorn."
+     "t": 409,
+     "text": "På formelbladet står två formler som är lätta att blanda ihop, och båda finns i Moores kretsar. Om antalet fördubblas varje år, är antalet efter x år femtio gånger två upphöjt till x. Där står x i exponenten. Det kallas en exponentialfunktion, och på bladet står den som y är lika med C gånger a upphöjt till x. C är talet vi börjar med, och a är förändringsfaktorn."
     },
     {
-     "t": 455,
-     "text": "Men i vår ekvation var det förändringsfaktorn vi inte visste, så där är x förändringsfaktorn. Antalet efter tio år är femtio gånger x upphöjt till tio. Nu står variabeln x i basen, och exponenten är ett fast tal. Det kallas en potensfunktion, och på bladet står den som y är lika med C gånger x upphöjt till a. Här är C femtio, och a är exponenten tio."
+     "t": 436,
+     "text": "Men i vår ekvation var det förändringsfaktorn vi inte visste, så där är x förändringsfaktorn. Antalet efter tio år är femtio gånger x upphöjt till tio. Nu står x i basen, och exponenten är ett fast tal. Det kallas en potensfunktion, och på bladet står den som y är lika med C gånger x upphöjt till a. Här är C femtio, och a är exponenten tio."
     },
     {
-     "t": 484,
-     "text": "Med en graf ser du lättare varför det blev två lösningar. Vi ritar potensfunktionen y är lika med x upphöjt till tio. Grafen ser ut som en djup skål, och den är likadan på båda sidor om y-axeln, eftersom exponenten är jämn. Linjen y är lika med ettusen trehundra skär skålen i två punkter, vid två komma noll fem och minus två komma noll fem. Men en linje under x-axeln når aldrig skålen, och då finns det ingen lösning."
+     "t": 463,
+     "text": "Med en graf ser du varför det blev två lösningar. Vi ritar y är lika med x upphöjt till tio. Grafen ser ut som en djup skål, och den är likadan på båda sidor om y-axeln, eftersom exponenten är jämn. Linjen y är lika med ettusen trehundra skär skålen i två punkter, vid två komma noll fem och minus två komma noll fem. Men en linje under x-axeln når aldrig skålen, och då finns det ingen lösning."
     },
     {
-     "t": 514,
+     "t": 492,
      "text": "Tre år efter artikeln lämnar Moore Fairchild, och tillsammans med Robert Noyce startar han ett nytt företag som heter Intel. År nittonhundrasjuttiofem gör Intel minneskretsar med ungefär trettiotvåtusen komponenter, och det är hälften av Moores sextiofemtusen. Samma år ändrar Moore sin regel. Från och med nu, säger han, fördubblas antalet vartannat år."
     },
     {
-     "t": 541,
+     "t": 518,
      "text": "Den regeln kallas i dag Moores lag, och den höll i nästan femtio år. I dag har kretsen i en dyr mobiltelefon runt tjugo miljarder transistorer, och nästan alla har en dator hemma, precis som Moore skrev."
     },
     {
-     "t": 556,
+     "t": 532,
      "text": "Nu är det din tur. En krets har tvåhundra komponenter. Fyra år senare har en ny krets tretusentvåhundra komponenter. Antalet har ökat lika mycket varje år. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Hur mycket ökade antalet varje år? Först: Ställ upp en potensekvation och räkna ut förändringsfaktorn. Sen: Hur många procent ökade antalet varje år?"
     }
    ],
@@ -57238,68 +57238,68 @@
      "typ": "historia"
     },
     {
-     "t": 93,
+     "t": 89,
      "rubrik": "Fördubbling varje år räcker inte",
      "typ": "matte"
     },
     {
-     "t": 115,
+     "t": 111,
      "rubrik": "Förändringsfaktorn x och potensekvationen",
      "typ": "matte"
     },
     {
-     "t": 178,
+     "t": 170,
      "rubrik": "Potensen ensam: dela båda leden",
      "typ": "matte"
     },
     {
-     "t": 211,
+     "t": 197,
      "rubrik": "Formelbladet: höj båda leden till en tiondel",
      "typ": "matte"
     },
     {
-     "t": 273,
+     "t": 259,
      "rubrik": "Tionde roten på räknaren",
      "typ": "matte"
     },
     {
-     "t": 307,
+     "t": 291,
      "rubrik": "Jämn exponent ger två lösningar",
      "typ": "matte"
     },
     {
-     "t": 330,
+     "t": 313,
      "rubrik": "Från förändringsfaktor till procent",
      "typ": "matte"
     },
     {
-     "t": 357,
+     "t": 341,
      "rubrik": "Priset: en ekvation med udda exponent",
      "typ": "matte"
     },
     {
-     "t": 427,
+     "t": 409,
      "rubrik": "Potensfunktion eller exponentialfunktion",
      "typ": "matte"
     },
     {
-     "t": 484,
+     "t": 463,
      "rubrik": "Grafen till y = x¹⁰",
      "typ": "matte"
     },
     {
-     "t": 514,
+     "t": 492,
      "rubrik": "Intel och Moores lag",
      "typ": "historia"
     },
     {
-     "t": 556,
+     "t": 532,
      "rubrik": "Från 200 till 3 200 på fyra år",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 556,
+    "notisFran": 532,
     "fraga": "En krets har 200 komponenter. Fyra år senare har en ny krets 3 200 komponenter. Antalet har ökat lika mycket varje år. Du ska svara på två frågor. Hur mycket ökade antalet varje år?",
     "slut": [
      "Först: Ställ upp en potensekvation och räkna ut förändringsfaktorn.",
@@ -57447,8 +57447,8 @@
     ],
     "ledtrad": {
      "text": "Gör som med Moores kretsar. Kalla förändringsfaktorn x. Efter fyra år har antalet multiplicerats med x fyra gånger, så 200 · x⁴ = 3 200. Dela båda leden med 200 först.",
-     "t": 158,
-     "till": 277
+     "t": 150,
+     "till": 264
     },
     "losning": [
      "Kalla förändringsfaktorn x. Efter fyra år: 200 · x⁴ = 3 200.",
@@ -57460,642 +57460,622 @@
    "undertext": [
     {
      "s": 9.5,
-     "e": 13.44,
+     "e": 13.36,
      "text": "Det är våren nittonhundrasextiofem, i Kalifornien i USA."
     },
     {
-     "s": 14.24,
-     "e": 17.52,
+     "s": 14.16,
+     "e": 17.48,
      "text": "Gordon Moore är chef för forskningen på företaget Fairchild,"
     },
     {
-     "s": 17.92,
-     "e": 21.62,
-     "text": "som tillverkar elektronik, och där gör de integrerade kretsar."
+     "s": 17.9,
+     "e": 19.94,
+     "text": "och där gör de integrerade kretsar."
     },
     {
-     "s": 22.42,
-     "e": 26.04,
+     "s": 20.74,
+     "e": 24.46,
      "text": "En sådan krets är en liten bit kisel, mindre än en nagel."
     },
     {
-     "s": 26.84,
-     "e": 31.92,
-     "text": "På biten görs många små delar på en gång, till exempel transistorer och motstånd,"
+     "s": 25.26,
+     "e": 30.22,
+     "text": "På biten görs många små delar på en gång, och delarna kallas komponenter."
     },
     {
-     "s": 32.34,
-     "e": 34.26,
-     "text": "och delarna kallas komponenter."
-    },
-    {
-     "s": 35.36,
-     "e": 40.14,
+     "s": 31.32,
+     "e": 36.14,
      "text": "Tidningen Electronics fyller trettiofem år, och därför ber den Moore att skriva vad som"
     },
     {
-     "s": 40.18,
-     "e": 43.18,
+     "s": 36.18,
+     "e": 39.22,
      "text": "kommer att hända med elektroniken de närmaste tio åren."
     },
     {
-     "s": 43.98,
-     "e": 47.62,
+     "s": 40.02,
+     "e": 43.64,
      "text": "Vid den här tiden tror många att kretsarna aldrig kommer att bli något stort."
     },
     {
-     "s": 48.72,
-     "e": 52.08,
+     "s": 44.74,
+     "e": 48.2,
      "text": "Moore tar fram sina siffror från nittonhundrafemtionio och framåt."
     },
     {
-     "s": 52.88,
-     "e": 56.16,
+     "s": 49,
+     "e": 52.3,
      "text": "Den billigaste kretsen har i dag ungefär femtio komponenter,"
     },
     {
-     "s": 56.6,
-     "e": 59.42,
+     "s": 52.7,
+     "e": 55.32,
      "text": "och varje år har antalet ungefär fördubblats."
     },
     {
-     "s": 60.22,
-     "e": 64.78,
+     "s": 56.14,
+     "e": 61,
      "text": "Så Moore ritar in siffrorna i ett diagram och fortsätter mönstret tio år framåt."
     },
     {
-     "s": 65.88,
-     "e": 70.6,
-     "text": "Den nittonde april står hans artikel i tidningen, och där skriver han att en krets år"
+     "s": 62.1,
+     "e": 64.58,
+     "text": "Den nittonde april står hans artikel i tidningen."
     },
     {
-     "s": 70.68,
-     "e": 74.76,
-     "text": "nittonhundrasjuttiofem kan ha sextiofemtusen komponenter."
+     "s": 65.38,
+     "e": 71.12,
+     "text": "Där skriver han att en krets år nittonhundrasjuttiofem kan ha sextiofemtusen komponenter."
     },
     {
-     "s": 75.98,
-     "e": 79.94,
+     "s": 72.18,
+     "e": 76.16,
      "text": "Han skriver också att kretsarna en dag kommer att ge oss datorer i hemmet."
     },
     {
-     "s": 81.04,
-     "e": 85.08,
+     "s": 77.3,
+     "e": 81.2,
      "text": "Antalet ska gå från femtio till sextiofemtusen på tio år."
     },
     {
-     "s": 85.88,
-     "e": 88.2,
+     "s": 82,
+     "e": 84.38,
      "text": "Hur många procent måste det då öka varje år?"
     },
     {
-     "s": 89,
-     "e": 90.68,
+     "s": 85.18,
+     "e": 86.92,
      "text": "Och stämmer det med Moores fördubbling?"
     },
     {
-     "s": 93.18,
-     "e": 97.92,
-     "text": "Vi börjar med Moores fördubbling, och då blir femtio komponenter hundra efter ett år."
+     "s": 89.42,
+     "e": 90.62,
+     "text": "Vi börjar med fördubblingen."
     },
     {
-     "s": 98.72,
-     "e": 101.74,
+     "s": 91.42,
+     "e": 94.24,
+     "text": "Då blir femtio komponenter hundra efter ett år."
+    },
+    {
+     "s": 95.04,
+     "e": 98.1,
      "text": "Sen blir det tvåhundra, fyrahundra och åttahundra."
     },
     {
-     "s": 102.54,
-     "e": 106.18,
-     "text": "Fördubblar vi tio gånger, så blir det femtioentusen tvåhundra."
+     "s": 98.9,
+     "e": 102.44,
+     "text": "Fördubblar vi tio gånger, blir det femtioentusen tvåhundra."
     },
     {
-     "s": 106.98,
-     "e": 110.46,
-     "text": "Det är ju nära sextiofemtusen, men lite för lite."
+     "s": 103.24,
+     "e": 106.3,
+     "text": "Det är nära sextiofemtusen, men lite för lite."
     },
     {
-     "s": 111.26,
-     "e": 114.74,
+     "s": 107.1,
+     "e": 110.8,
      "text": "Antalet måste alltså öka lite mer än en fördubbling varje år."
     },
     {
-     "s": 115.84,
-     "e": 116.84,
+     "s": 111.9,
+     "e": 113.1,
      "text": "Men hur mycket mer?"
     },
     {
-     "s": 117.54,
-     "e": 122.42,
-     "text": "Det räknar vi ut med förändringsfaktorn, och förändringsfaktorn är talet som antalet"
+     "s": 113.9,
+     "e": 118.56,
+     "text": "Talet som antalet multipliceras med varje år kallas förändringsfaktorn."
     },
     {
-     "s": 122.46,
-     "e": 124.2,
-     "text": "multipliceras med varje år."
-    },
-    {
-     "s": 125,
-     "e": 127.3,
+     "s": 119.36,
+     "e": 121.68,
      "text": "Vid en fördubbling är förändringsfaktorn två."
     },
     {
-     "s": 128.1,
-     "e": 131.14,
+     "s": 122.48,
+     "e": 125.58,
      "text": "Men nu vet vi inte förändringsfaktorn, så vi kallar den x."
     },
     {
-     "s": 132.24,
-     "e": 135.58,
+     "s": 126.68,
+     "e": 130.22,
      "text": "Efter ett år har kretsen femtio gånger x komponenter."
     },
     {
-     "s": 136.38,
-     "e": 142.14,
-     "text": "Efter två år multiplicerar du med x en gång till, så du får femtio gånger x gånger x."
+     "s": 131.02,
+     "e": 136.12,
+     "text": "Efter två år multiplicerar du med x en gång till, femtio gånger x gånger x."
     },
     {
-     "s": 142.94,
-     "e": 146.54,
-     "text": "Det skriver vi kortare som femtio gånger x upphöjt till två."
+     "s": 136.92,
+     "e": 141.1,
+     "text": "I stället för att skriva x två gånger, skriver du x upphöjt till två,"
     },
     {
-     "s": 147.34,
-     "e": 150.76,
-     "text": "Exponenten säger hur många gånger vi har multiplicerat med x."
+     "s": 141.4,
+     "e": 143.12,
+     "text": "för du multiplicerar två gånger."
     },
     {
-     "s": 151.56,
-     "e": 157.26,
-     "text": "Efter tio år blir det femtio gånger x upphöjt till tio, och det ska ju vara sextiofemtusen."
+     "s": 143.92,
+     "e": 149.5,
+     "text": "Efter tio år blir det femtio gånger x upphöjt till tio, och det ska vara sextiofemtusen."
     },
     {
-     "s": 158.36,
-     "e": 163.94,
-     "text": "Ekvationen blir alltså femtio gånger x upphöjt till tio är lika med sextiofemtusen."
+     "s": 150.6,
+     "e": 155.92,
+     "text": "Ekvationen blir femtio gånger x upphöjt till tio är lika med sextiofemtusen."
     },
     {
-     "s": 164.74,
-     "e": 169.62,
-     "text": "Den kallas en potensekvation, för det okända talet x står i en potens."
+     "s": 156.72,
+     "e": 161.94,
+     "text": "Det okända talet x står i en potens, och därför kallas det en potensekvation."
     },
     {
-     "s": 170.42,
-     "e": 174.3,
-     "text": "Där är x basen, och det är talet som multipliceras med sig självt."
+     "s": 162.74,
+     "e": 166.34,
+     "text": "Här är x basen, talet som multipliceras med sig självt."
     },
     {
-     "s": 175.1,
-     "e": 176.94,
+     "s": 167.14,
+     "e": 169,
      "text": "Exponenten tio vet vi redan."
     },
     {
-     "s": 178.04,
-     "e": 179.68,
+     "s": 170.1,
+     "e": 171.6,
      "text": "Hur får vi x ensamt?"
     },
     {
-     "s": 180.48,
-     "e": 185.46,
-     "text": "Först ska potensen stå ensam, och gånger femtio tar du bort genom att dela med femtio."
+     "s": 172.4,
+     "e": 176.42,
+     "text": "Först ska potensen stå ensam, så vi delar båda leden med femtio."
     },
     {
-     "s": 186.26,
-     "e": 189.62,
-     "text": "Du delar båda leden, så att likheten fortfarande gäller."
-    },
-    {
-     "s": 190.78,
-     "e": 194.04,
+     "s": 177.52,
+     "e": 180.7,
      "text": "Sextiofemtusen delat med femtio är svårt i huvudet."
     },
     {
-     "s": 194.84,
-     "e": 199.12,
-     "text": "Men sextiofemtusen delat med hundra är lätt, för det är sexhundrafemtio."
+     "s": 181.5,
+     "e": 185.18,
+     "text": "Men sextiofemtusen delat med hundra är sexhundrafemtio."
     },
     {
-     "s": 199.92,
-     "e": 203.6,
-     "text": "Femtio är ju hälften av hundra, så svaret blir dubbelt så stort,"
+     "s": 185.98,
+     "e": 191.18,
+     "text": "Femtio är hälften av hundra, så svaret blir dubbelt så stort, ettusen trehundra."
     },
     {
-     "s": 204.02,
-     "e": 205.78,
-     "text": "alltså ettusen trehundra."
-    },
-    {
-     "s": 206.58,
-     "e": 210.66,
+     "s": 191.98,
+     "e": 196.24,
      "text": "Nu står det x upphöjt till tio är lika med ettusen trehundra."
     },
     {
-     "s": 211.76,
-     "e": 215.66,
+     "s": 197.34,
+     "e": 201.54,
      "text": "Men hur får vi bort exponenten tio, så att bara x blir kvar?"
     },
     {
-     "s": 216.76,
-     "e": 221.74,
+     "s": 202.64,
+     "e": 207.38,
      "text": "På formelbladet står a upphöjt till x, inom parentes, upphöjt till y,"
     },
     {
-     "s": 222.16,
-     "e": 224.42,
+     "s": 207.8,
+     "e": 210.28,
      "text": "är lika med a upphöjt till x y."
     },
     {
-     "s": 225.22,
-     "e": 228.44,
+     "s": 211.08,
+     "e": 214.4,
      "text": "Där är a basen, och x och y är exponenter."
     },
     {
-     "s": 229.24,
-     "e": 234.12,
-     "text": "Har du en potens inom parentes upphöjd till något, så multiplicerar du exponenterna."
+     "s": 215.2,
+     "e": 219.78,
+     "text": "Har du en potens inom parentes upphöjd till något, multiplicerar du exponenterna."
     },
     {
-     "s": 235.22,
-     "e": 240.3,
+     "s": 220.88,
+     "e": 226.04,
      "text": "Vi vill att exponenten tio blir en etta, för x upphöjt till ett är bara x."
     },
     {
-     "s": 241.1,
-     "e": 246.42,
-     "text": "Så vad ska du multiplicera tio med för att få ett? En tiondel."
+     "s": 226.84,
+     "e": 229.48,
+     "text": "Vad ska du multiplicera tio med för att få ett?"
     },
     {
-     "s": 247.22,
-     "e": 252.22,
-     "text": "Tio tiondelar är ju en hel, och därför höjer vi båda leden till en tiondel."
+     "s": 230.96,
+     "e": 234.34,
+     "text": "En tiondel, för tio tiondelar är en hel."
     },
     {
-     "s": 253.32,
-     "e": 257.14,
+     "s": 235.14,
+     "e": 237.74,
+     "text": "Därför höjer vi båda leden till en tiondel."
+    },
+    {
+     "s": 238.84,
+     "e": 242.72,
      "text": "Vi skriver av regeln som en mall och sätter in våra tal på samma ställen."
     },
     {
-     "s": 257.94,
-     "e": 264.8,
+     "s": 243.52,
+     "e": 250.42,
      "text": "Basen är vårt x, exponenten inne i parentesen är tio, och exponenten utanför är en tiondel."
     },
     {
-     "s": 265.6,
-     "e": 270.68,
-     "text": "Tio gånger en tiondel är ett, så kvar i vänster led står x upphöjt till ett,"
+     "s": 251.22,
+     "e": 256.56,
+     "text": "Tio gånger en tiondel är ett, så kvar i vänster led står x upphöjt till ett."
     },
     {
-     "s": 271.02,
-     "e": 272.02,
-     "text": "och det är bara x."
+     "s": 257.36,
+     "e": 258.48,
+     "text": "Det är bara x."
     },
     {
-     "s": 273.06,
-     "e": 277.1,
+     "s": 259.58,
+     "e": 263.6,
      "text": "I höger led står ettusen trehundra upphöjt till en tiondel."
     },
     {
-     "s": 277.9,
-     "e": 283.22,
-     "text": "Det finns också på formelbladet, för där står att a upphöjt till ett delat med n är n-te"
+     "s": 264.4,
+     "e": 269.7,
+     "text": "På formelbladet står att a upphöjt till ett delat med n är n-te roten ur a."
     },
     {
-     "s": 283.28,
-     "e": 284.28,
-     "text": "roten ur a."
-    },
-    {
-     "s": 284.88,
-     "e": 291.56,
+     "s": 270.5,
+     "e": 277.2,
      "text": "Här är a ettusen trehundra och n tio, så x är tionde roten ur ettusen trehundra."
     },
     {
-     "s": 292.36,
-     "e": 295.46,
-     "text": "Den kan du inte räkna ut i huvudet, så vi tar fram räknaren."
+     "s": 278,
+     "e": 279.12,
+     "text": "Den tar vi på räknaren."
     },
     {
-     "s": 296.26,
-     "e": 302.96,
+     "s": 279.92,
+     "e": 286.56,
      "text": "Du skriver ettusen trehundra, trycker på upphöjt till och skriver ett delat med tio inom parentes."
     },
     {
-     "s": 303.76,
-     "e": 306.18,
+     "s": 287.36,
+     "e": 289.86,
      "text": "Då får du ungefär två komma noll fem."
     },
     {
-     "s": 307.76,
-     "e": 312.04,
+     "s": 291.36,
+     "e": 295.88,
      "text": "Men exponenten tio är ett jämnt tal, och då finns det en lösning till,"
     },
     {
-     "s": 312.5,
-     "e": 313.94,
+     "s": 296.4,
+     "e": 297.86,
      "text": "minus två komma noll fem."
     },
     {
-     "s": 314.74,
-     "e": 319.5,
-     "text": "Tio minustecken blir nämligen fem par, och minus gånger minus är ju plus."
+     "s": 298.66,
+     "e": 302.78,
+     "text": "Tio minustecken blir fem par, och minus gånger minus är plus."
     },
     {
-     "s": 320.3,
-     "e": 325.74,
+     "s": 303.58,
+     "e": 309.12,
      "text": "Men en förändringsfaktor kan inte vara negativ, för då skulle antalet komponenter bli negativt."
     },
     {
-     "s": 326.54,
-     "e": 329.02,
+     "s": 309.92,
+     "e": 312.24,
      "text": "Därför stryker vi minus två komma noll fem."
     },
     {
-     "s": 330.12,
-     "e": 333,
-     "text": "Vad betyder då förändringsfaktorn två komma noll fem?"
+     "s": 313.34,
+     "e": 316.16,
+     "text": "Vad betyder förändringsfaktorn två komma noll fem?"
     },
     {
-     "s": 333.8,
-     "e": 338.98,
+     "s": 316.96,
+     "e": 322.48,
      "text": "Förändringsfaktorn ett betyder att ingenting ändras, så det som är över ett är ökningen."
     },
     {
-     "s": 339.78,
-     "e": 344.66,
+     "s": 323.28,
+     "e": 328.66,
      "text": "Två komma noll fem minus ett är ett komma noll fem, och det är hundrafem procent."
     },
     {
-     "s": 345.46,
-     "e": 349.34,
-     "text": "Antalet måste alltså öka med ungefär hundrafem procent varje år,"
+     "s": 329.46,
+     "e": 333.4,
+     "text": "Antalet måste öka med ungefär hundrafem procent varje år."
     },
     {
-     "s": 349.64,
-     "e": 352.78,
-     "text": "och det är lite mer än en fördubbling, precis som vi såg nyss."
+     "s": 334.2,
+     "e": 337.04,
+     "text": "Lite mer än en fördubbling, precis som vi såg nyss."
     },
     {
-     "s": 353.88,
-     "e": 356.86,
-     "text": "Inte så illa, Moores fördubbling stämmer nästan."
+     "s": 338.28,
+     "e": 340.32,
+     "text": "Moores fördubbling stämmer nästan."
     },
     {
-     "s": 357.96,
-     "e": 359.46,
+     "s": 341.42,
+     "e": 342.98,
      "text": "Moore skrev också om priset."
     },
     {
-     "s": 360.26,
-     "e": 365.18,
+     "s": 343.78,
+     "e": 349.14,
      "text": "Om fem år, skrev han, kostar varje komponent bara en tiondel av vad den kostar i dag."
     },
     {
-     "s": 365.98,
-     "e": 368.54,
+     "s": 349.94,
+     "e": 352.62,
      "text": "Hur många procent billigare blir den då varje år?"
     },
     {
-     "s": 369.34,
-     "e": 374.26,
+     "s": 353.42,
+     "e": 358.24,
      "text": "Säg att en komponent kostar tio cent i dag, så kostar den en cent om fem år."
     },
     {
-     "s": 375.06,
-     "e": 380.16,
-     "text": "Vi kallar förändringsfaktorn x igen, och då blir ekvationen tio gånger x upphöjt till"
+     "s": 359.04,
+     "e": 361.08,
+     "text": "Vi kallar förändringsfaktorn x igen."
     },
     {
-     "s": 380.26,
-     "e": 381.54,
-     "text": "fem är lika med ett."
+     "s": 361.88,
+     "e": 366.1,
+     "text": "Då blir ekvationen tio gånger x upphöjt till fem är lika med ett."
     },
     {
-     "s": 382.64,
-     "e": 384.66,
-     "text": "Nu går det fort, för det är samma väg."
+     "s": 367.2,
+     "e": 368.2,
+     "text": "Det är samma väg."
     },
     {
-     "s": 385.46,
-     "e": 391,
+     "s": 368.94,
+     "e": 374.84,
      "text": "Du delar båda leden med tio, och då står det x upphöjt till fem är lika med noll komma ett."
     },
     {
-     "s": 391.86,
-     "e": 396.24,
+     "s": 375.64,
+     "e": 380.42,
      "text": "Fem gånger en femtedel är ett, så vi höjer båda leden till en femtedel."
     },
     {
-     "s": 397.04,
-     "e": 402.44,
+     "s": 381.22,
+     "e": 386.64,
      "text": "På räknaren blir noll komma ett upphöjt till en femtedel ungefär noll komma sextiotre."
     },
     {
-     "s": 403.24,
-     "e": 406.82,
-     "text": "Och exponenten fem är udda, så här finns det bara en lösning."
+     "s": 387.44,
+     "e": 390.8,
+     "text": "Exponenten fem är udda, så här finns bara en lösning."
     },
     {
-     "s": 407.92,
-     "e": 412,
-     "text": "Förändringsfaktorn är mindre än ett, och det betyder att priset minskar."
+     "s": 391.9,
+     "e": 395.3,
+     "text": "Förändringsfaktorn är mindre än ett, så priset minskar."
     },
     {
-     "s": 412.8,
-     "e": 417.72,
+     "s": 396.1,
+     "e": 400.96,
      "text": "Noll komma sextiotre betyder att sextiotre procent av priset är kvar efter ett år."
     },
     {
-     "s": 418.52,
-     "e": 423.78,
-     "text": "Hundra minus sextiotre är trettiosju, så priset för en komponent sjunker med ungefär"
+     "s": 401.76,
+     "e": 407.88,
+     "text": "Hundra minus sextiotre är trettiosju, så priset sjunker med ungefär trettiosju procent varje år."
     },
     {
-     "s": 423.84,
-     "e": 425.62,
-     "text": "trettiosju procent varje år."
-    },
-    {
-     "s": 427.1,
-     "e": 430.46,
+     "s": 409,
+     "e": 412.36,
      "text": "På formelbladet står två formler som är lätta att blanda ihop,"
     },
     {
-     "s": 430.7,
-     "e": 432.52,
+     "s": 412.66,
+     "e": 414.42,
      "text": "och båda finns i Moores kretsar."
     },
     {
-     "s": 433.32,
-     "e": 439.28,
-     "text": "Om antalet fördubblas varje år, så är antalet efter x år femtio gånger två upphöjt till x."
+     "s": 415.22,
+     "e": 420.94,
+     "text": "Om antalet fördubblas varje år, är antalet efter x år femtio gånger två upphöjt till x."
     },
     {
-     "s": 440.08,
-     "e": 442.28,
-     "text": "Där står variabeln x i exponenten."
+     "s": 421.74,
+     "e": 423.46,
+     "text": "Där står x i exponenten."
     },
     {
-     "s": 443.08,
-     "e": 448.84,
+     "s": 424.26,
+     "e": 429.76,
      "text": "Det kallas en exponentialfunktion, och på bladet står den som y är lika med C gånger"
     },
     {
-     "s": 448.98,
-     "e": 450.08,
+     "s": 429.88,
+     "e": 430.98,
      "text": "a upphöjt till x."
     },
     {
-     "s": 450.88,
-     "e": 454.54,
-     "text": "Här är C talet vi börjar med, och a är förändringsfaktorn."
+     "s": 431.78,
+     "e": 435.18,
+     "text": "C är talet vi börjar med, och a är förändringsfaktorn."
     },
     {
-     "s": 455.64,
-     "e": 458.7,
+     "s": 436.28,
+     "e": 439.14,
      "text": "Men i vår ekvation var det förändringsfaktorn vi inte visste,"
     },
     {
-     "s": 459.08,
-     "e": 460.98,
+     "s": 439.44,
+     "e": 441.14,
      "text": "så där är x förändringsfaktorn."
     },
     {
-     "s": 461.78,
-     "e": 465.56,
+     "s": 441.94,
+     "e": 445.82,
      "text": "Antalet efter tio år är femtio gånger x upphöjt till tio."
     },
     {
-     "s": 466.36,
-     "e": 470.42,
-     "text": "Nu står variabeln x i basen, och exponenten är ett fast tal."
+     "s": 446.62,
+     "e": 449.94,
+     "text": "Nu står x i basen, och exponenten är ett fast tal."
     },
     {
-     "s": 471.22,
-     "e": 477.76,
+     "s": 450.74,
+     "e": 457.1,
      "text": "Det kallas en potensfunktion, och på bladet står den som y är lika med C gånger x upphöjt till a."
     },
     {
-     "s": 478.56,
-     "e": 481.84,
+     "s": 457.9,
+     "e": 461.18,
      "text": "Här är C femtio, och a är exponenten tio."
     },
     {
-     "s": 484.34,
-     "e": 487.34,
-     "text": "Med en graf ser du lättare varför det blev två lösningar."
+     "s": 463.68,
+     "e": 466.36,
+     "text": "Med en graf ser du varför det blev två lösningar."
     },
     {
-     "s": 488.14,
-     "e": 491.88,
-     "text": "Vi ritar potensfunktionen y är lika med x upphöjt till tio."
+     "s": 467.16,
+     "e": 470.12,
+     "text": "Vi ritar y är lika med x upphöjt till tio."
     },
     {
-     "s": 492.68,
-     "e": 497.36,
+     "s": 470.92,
+     "e": 475.5,
      "text": "Grafen ser ut som en djup skål, och den är likadan på båda sidor om y-axeln,"
     },
     {
-     "s": 497.6,
-     "e": 499.1,
+     "s": 475.7,
+     "e": 477.22,
      "text": "eftersom exponenten är jämn."
     },
     {
-     "s": 499.9,
-     "e": 504.46,
+     "s": 478.02,
+     "e": 482.54,
      "text": "Linjen y är lika med ettusen trehundra skär skålen i två punkter,"
     },
     {
-     "s": 504.98,
-     "e": 508.38,
+     "s": 482.84,
+     "e": 485.7,
      "text": "vid två komma noll fem och minus två komma noll fem."
     },
     {
-     "s": 509.18,
-     "e": 513.74,
+     "s": 486.5,
+     "e": 491.04,
      "text": "Men en linje under x-axeln når aldrig skålen, och då finns det ingen lösning."
     },
     {
-     "s": 514.84,
-     "e": 519.64,
+     "s": 492.14,
+     "e": 497.06,
      "text": "Tre år efter artikeln lämnar Moore Fairchild, och tillsammans med Robert Noyce startar"
     },
     {
-     "s": 519.68,
-     "e": 521.94,
+     "s": 497.1,
+     "e": 499.26,
      "text": "han ett nytt företag som heter Intel."
     },
     {
-     "s": 522.76,
-     "e": 528.08,
+     "s": 500.06,
+     "e": 505.58,
      "text": "År nittonhundrasjuttiofem gör Intel minneskretsar med ungefär trettiotvåtusen komponenter,"
     },
     {
-     "s": 528.48,
-     "e": 531.1,
+     "s": 505.84,
+     "e": 508.32,
      "text": "och det är hälften av Moores sextiofemtusen."
     },
     {
-     "s": 531.9,
-     "e": 533.92,
+     "s": 509.12,
+     "e": 511.04,
      "text": "Samma år ändrar Moore sin regel."
     },
     {
-     "s": 534.72,
-     "e": 538.62,
+     "s": 511.84,
+     "e": 515.6,
      "text": "Från och med nu, säger han, fördubblas antalet vartannat år."
     },
     {
-     "s": 541.12,
-     "e": 545.58,
+     "s": 518.1,
+     "e": 522.32,
      "text": "Den regeln kallas i dag Moores lag, och den höll i nästan femtio år."
     },
     {
-     "s": 546.38,
-     "e": 551.2,
+     "s": 523.12,
+     "e": 527.72,
      "text": "I dag har kretsen i en dyr mobiltelefon runt tjugo miljarder transistorer,"
     },
     {
-     "s": 551.62,
-     "e": 555.08,
+     "s": 528,
+     "e": 531.48,
      "text": "och nästan alla har en dator hemma, precis som Moore skrev."
     },
     {
-     "s": 556.4,
-     "e": 557.44,
+     "s": 532.7,
+     "e": 533.7,
      "text": "Nu är det din tur."
     },
     {
-     "s": 558.24,
-     "e": 560.48,
+     "s": 534.24,
+     "e": 536.44,
      "text": "En krets har tvåhundra komponenter."
     },
     {
-     "s": 561.28,
-     "e": 565.3,
+     "s": 537.24,
+     "e": 541.4,
      "text": "Fyra år senare har en ny krets tretusentvåhundra komponenter."
     },
     {
-     "s": 566.1,
-     "e": 568.56,
+     "s": 542.2,
+     "e": 544.8,
      "text": "Antalet har ökat lika mycket varje år."
     },
     {
-     "s": 569.44,
-     "e": 573.06,
+     "s": 545.6,
+     "e": 549.34,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 573.86,
-     "e": 576.16,
+     "s": 550.14,
+     "e": 552.3,
      "text": "Hur mycket ökade antalet varje år?"
     },
     {
-     "s": 576.96,
-     "e": 581.04,
+     "s": 553.1,
+     "e": 556.96,
      "text": "Först: Ställ upp en potensekvation och räkna ut förändringsfaktorn."
     },
     {
-     "s": 581.84,
-     "e": 585.24,
+     "s": 557.76,
+     "e": 561,
      "text": "Sen: Hur många procent ökade antalet varje år?"
     }
    ]
