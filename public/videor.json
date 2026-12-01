@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-01T05:44:29.387Z",
+ "byggd": "2026-12-01T05:54:18.936Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -63917,7 +63917,7 @@
    "bokkapitel": {
     "Matematik 2c": 2
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2c-02-polynom-v3/ma2c-02-polynom-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2c-02-polynom-v4/ma2c-02-polynom-1080p.mp4",
    "moment": "Polynom",
    "kortnamn": "Polynom",
    "bygger": [
@@ -63943,7 +63943,7 @@
    ],
    "beskrivning": "Sommaren 1822 har Charles Babbage byggt en liten räknemaskin av mässing i sitt hem i London. Den räknar ut värdena av x² + x + 41. Vi tar reda på vilka uttryck maskinen klarar: termer, konstantterm, polynom, gradtal, fullständiga polynom och binom. Sedan multiplicerar vi ut (x + 2)(x − 5) med en rektangel och mallen (a + b)(c + d).",
    "youtube": null,
-   "langd": 382,
+   "langd": 366,
    "omslag": "omslag/ma2c-02-polynom.jpg?v=02cccca0",
    "omslagRen": "omslag/ma2c-02-polynom-ren.jpg?v=18614b6b",
    "omslagStor": null,
@@ -63953,71 +63953,71 @@
      "text": "Det är sommaren artonhundratjugotvå, i London. Charles Babbage är trettio år och matematiker, och hemma hos honom står en liten maskin av mässing på bordet. Den är full av kugghjul, och han har byggt den för att räkna."
     },
     {
-     "t": 25,
+     "t": 24,
      "text": "Varför behövs en sån maskin? Sjömän hittar rätt på havet med hjälp av tabeller, långa listor med tal. Men tabellerna räknas ut för hand, och människor gör fel. Ett enda fel i en tabell kan få ett skepp att hamna fel. Därför vill Babbage att en maskin ska räkna i stället, för en maskin blir aldrig trött."
     },
     {
-     "t": 47,
+     "t": 45,
      "text": "Men maskinen kan bara en sak, och det är att lägga ihop tal. Babbage vevar, kugghjulen snurrar, och fram kommer talen fyrtioett, fyrtiotre, fyrtiosju och femtiotre. De är värdena av x i kvadrat plus x plus fyrtioett, när x är noll, ett, två och tre."
     },
     {
-     "t": 68,
+     "t": 66,
      "text": "Babbage skriver ett brev till Humphry Davy, som leder forskarnas sällskap i London, och i brevet förklarar han vilka uttryck maskinen klarar. Vilka uttryck är det då?"
     },
     {
-     "t": 81,
-     "text": "Vi tittar på uttrycket x i kvadrat plus x plus fyrtioett. Det består av tre delar som läggs ihop, och varje del kallas en term. Den första termen är x i kvadrat, den andra är x och den tredje är fyrtioett. Men den termen har inget x, så den ändras ju aldrig, och därför kallas den konstantterm."
+     "t": 78,
+     "text": "Vi tittar på uttrycket x i kvadrat plus x plus fyrtioett. Det består av tre delar som läggs ihop, och varje del kallas en term. Den första termen är x i kvadrat, den andra är x och den tredje är fyrtioett. Den sista har inget x, så den ändras aldrig. Därför kallas den konstantterm."
     },
     {
-     "t": 104,
-     "text": "Ett uttryck som är en summa av termer kallas ett polynom, men det finns ett krav. Exponenterna på x ska vara positiva heltal, som ett, två, tre och så vidare. I x i kvadrat är exponenten två. Men vad är exponenten i bara x? Där står det en osynlig etta, för x är detsamma som x upphöjt till ett. Alltså är det här ett polynom."
+     "t": 100,
+     "text": "Exponenterna på x är positiva heltal. I x i kvadrat är exponenten två. Men vad är exponenten i bara x? Där står det en osynlig etta, för x är detsamma som x upphöjt till ett. En summa av sådana termer kallas ett polynom."
     },
     {
-     "t": 131,
-     "text": "Den högsta exponenten kallas polynomets gradtal. Här är den högsta exponenten två, så gradtalet är två. Och där har vi svaret på frågan. Babbages maskin klarar polynom med gradtal två eller lägre."
+     "t": 119,
+     "text": "Den högsta exponenten kallas polynomets gradtal. Här är den högsta exponenten två, så gradtalet är två. Och där har vi svaret på Babbages fråga. Maskinen klarar polynom med gradtal två eller lägre."
     },
     {
-     "t": 148,
-     "text": "Polynomet är också fullständigt, och det betyder att ingen exponent saknas, från den högsta ner till konstanttermen. Här finns ju x i kvadrat, x och fyrtioett. Men om termen x saknades, skulle polynomet inte vara fullständigt längre."
+     "t": 135,
+     "text": "I vårt polynom saknas ingen exponent, från den högsta ner till konstanttermen. Här finns x i kvadrat, x och fyrtioett. Då säger man att polynomet är fullständigt. Saknades termen x, skulle det inte vara fullständigt längre."
     },
     {
-     "t": 165,
+     "t": 152,
      "text": "Ett polynom med bara två termer kallas ett binom, för bi betyder två. Så x plus två är ett binom, och x minus fem är också ett binom."
     },
     {
-     "t": 177,
-     "text": "Tänk dig nu att Babbage får uttrycket x plus två, gånger x minus fem, skrivet med parenteser. Klarar maskinen det? Uttrycket är ingen summa av termer, utan en produkt, så vi kan inte se gradtalet direkt. Vi måste multiplicera ut det först, och det är det svåraste vi gör i dag."
+     "t": 163,
+     "text": "Tänk dig nu att Babbage får uttrycket x plus två, gånger x minus fem, skrivet med parenteser. Klarar maskinen det? Uttrycket är ingen summa av termer utan en produkt, så vi kan inte se gradtalet direkt. Vi måste multiplicera ut det först, och det är det svåraste vi gör i dag."
     },
     {
-     "t": 198,
-     "text": "Det är lättare att förstå med en bild, så tänk dig en rektangel. Den ena sidan är x plus två, och den andra sidan är x plus tre. Arean är sidorna gånger varandra, alltså x plus två gånger x plus tre. Dela nu rektangeln i fyra rutor, så kan vi räkna ut varje ruta för sig."
+     "t": 183,
+     "text": "Det är lättare att förstå med en bild, så tänk dig en rektangel. Den ena sidan är x plus två, och den andra sidan är x plus tre. Arean är sidorna gånger varandra, x plus två gånger x plus tre. Dela nu rektangeln i fyra rutor, så kan vi räkna ut varje ruta för sig."
     },
     {
-     "t": 219,
-     "text": "Hur stor är den stora rutan? Den är x gånger x, alltså x i kvadrat. Rutan bredvid är x gånger tre, så den blir tre x. Rutan under är två gånger x, och det ger två x. Den lilla rutan är två gånger tre, och det är sex. Lägg ihop rutorna, så är hela arean x i kvadrat plus tre x plus två x plus sex. Men tre x och två x är ju fem x, så svaret är x i kvadrat plus fem x plus sex."
+     "t": 203,
+     "text": "Hur stor är den stora rutan? Den är x gånger x, alltså x i kvadrat. Rutan bredvid är x gånger tre, så den blir tre x. Rutan under är två gånger x, och det ger två x. Den lilla rutan är två gånger tre, och det är sex. Lägg ihop rutorna, så är hela arean x i kvadrat plus tre x plus två x plus sex. Tre x och två x är fem x, så svaret är x i kvadrat plus fem x plus sex."
     },
     {
-     "t": 253,
-     "text": "Ser du vad vi gjorde? Varje term i den ena parentesen gångrade vi med varje term i den andra. Med bokstäver ser samma regel ut så här. Parentesen a plus b, gånger parentesen c plus d, är lika med a c plus a d plus b c plus b d. Det är fyra rutor, och därför blir det fyra produkter."
+     "t": 237,
+     "text": "Ser du vad vi gjorde? Varje term i den ena parentesen gångrade vi med varje term i den andra. Med bokstäver ser samma regel ut så här. Parentesen a plus b, gånger parentesen c plus d, är lika med a c plus a d plus b c plus b d. Fyra rutor ger fyra produkter."
     },
     {
-     "t": 277,
-     "text": "Då tar vi Babbages uttryck, x plus två gånger x minus fem, och sätter in det i regeln. Här är a lika med x, b är två, c är x och d är minus fem. Först a c, som är x gånger x, alltså x i kvadrat. Sen a d, som är x gånger minus fem, så det blir minus fem x. Sen b c, två gånger x, och det ger två x. Sist b d, som är två gånger minus fem. Och vad blir plus gånger minus? Det blir minus, så den sista produkten blir minus tio."
+     "t": 260,
+     "text": "Då tar vi Babbages uttryck, x plus två gånger x minus fem, och sätter in det i regeln. Här är a lika med x, b är två, c är x och d är minus fem. Först a c, x gånger x, alltså x i kvadrat. Sen a d, x gånger minus fem, så det blir minus fem x. Sen b c, två gånger x, och det ger två x. Sist b d, två gånger minus fem. Plus gånger minus blir minus, så den sista produkten blir minus tio."
     },
     {
-     "t": 316,
-     "text": "Nu lägger vi ihop minus fem x plus två x, och det blir minus tre x. Tänk dig att du går fem steg bakåt och sen två steg framåt, så har du kommit tre steg bakåt. Svaret är x i kvadrat minus tre x minus tio. Den högsta exponenten är två, och därför är gradtalet två, så Babbages maskin klarar det."
+     "t": 298,
+     "text": "Nu lägger vi ihop minus fem x plus två x. Tänk dig att du går fem steg bakåt och sen två steg framåt. Då har du kommit tre steg bakåt, så det blir minus tre x. Svaret är x i kvadrat minus tre x minus tio. Den högsta exponenten är två, så gradtalet är två, och Babbages maskin klarar det."
     },
     {
-     "t": 341,
+     "t": 324,
      "text": "Humphry Davy läser brevet, och året efter får Babbage pengar av staten för att bygga en stor maskin. Han arbetar med den i tio år, men den blir aldrig färdig."
     },
     {
-     "t": 352,
+     "t": 336,
      "text": "Långt senare, år nittonhundranittioett, byggde Science Museum i London en av hans maskiner efter hans egna ritningar. Den räknar rätt, och i dag står den i museet."
     },
     {
-     "t": 365,
+     "t": 349,
      "text": "Nu är det din tur. Uttrycket är x plus fyra, gånger x minus två. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: multiplicera ut och förenkla. Sen: vilken är konstanttermen?"
     }
    ],
@@ -64028,53 +64028,53 @@
      "typ": "historia"
     },
     {
-     "t": 81,
+     "t": 78,
      "rubrik": "Term och konstantterm",
      "typ": "matte"
     },
     {
-     "t": 104,
+     "t": 100,
      "rubrik": "Polynom",
      "typ": "matte"
     },
     {
-     "t": 131,
+     "t": 119,
      "rubrik": "Gradtal",
      "typ": "matte"
     },
     {
-     "t": 148,
+     "t": 135,
      "rubrik": "Fullständigt polynom och binom",
      "typ": "matte"
     },
     {
-     "t": 177,
+     "t": 163,
      "rubrik": "Två binom: rektangeln",
      "typ": "matte"
     },
     {
-     "t": 253,
+     "t": 237,
      "rubrik": "Mallen (a + b)(c + d)",
      "typ": "matte"
     },
     {
-     "t": 277,
+     "t": 260,
      "rubrik": "(x + 2)(x − 5) = x² − 3x − 10",
      "typ": "matte"
     },
     {
-     "t": 341,
+     "t": 324,
      "rubrik": "Den stora maskinen",
      "typ": "historia"
     },
     {
-     "t": 365,
+     "t": 349,
      "rubrik": "(x + 4)(x − 2)",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 365,
+    "notisFran": 349,
     "fraga": "Uttrycket är (x + 4)(x − 2). Du ska svara på två frågor.",
     "slut": [
      "Först: multiplicera ut och förenkla.",
@@ -64175,7 +64175,7 @@
     ],
     "ledtrad": {
      "text": "Gör som med (x + 2)(x − 5). Här är a = x, b = 4, c = x och d = −2. Räkna a c, a d, b c och b d, och lägg sedan ihop termerna med x.",
-     "t": 277
+     "t": 260
     },
     "losning": [
      "a = x, b = 4, c = x och d = −2.",
@@ -64191,407 +64191,407 @@
    "undertext": [
     {
      "s": 9.5,
-     "e": 12.5,
+     "e": 12.42,
      "text": "Det är sommaren artonhundratjugotvå, i London."
     },
     {
-     "s": 13.3,
-     "e": 18.3,
+     "s": 13.22,
+     "e": 18.02,
      "text": "Charles Babbage är trettio år och matematiker, och hemma hos honom står en liten maskin"
     },
     {
-     "s": 18.36,
-     "e": 19.62,
+     "s": 18.08,
+     "e": 19.28,
      "text": "av mässing på bordet."
     },
     {
-     "s": 20.42,
-     "e": 23.92,
+     "s": 20.08,
+     "e": 23.32,
      "text": "Den är full av kugghjul, och han har byggt den för att räkna."
     },
     {
-     "s": 25.02,
-     "e": 26.52,
+     "s": 24.42,
+     "e": 25.82,
      "text": "Varför behövs en sån maskin?"
     },
     {
-     "s": 27.4,
-     "e": 31.92,
+     "s": 26.62,
+     "e": 30.72,
      "text": "Sjömän hittar rätt på havet med hjälp av tabeller, långa listor med tal."
     },
     {
-     "s": 32.72,
-     "e": 36.08,
+     "s": 31.52,
+     "e": 34.78,
      "text": "Men tabellerna räknas ut för hand, och människor gör fel."
     },
     {
-     "s": 36.88,
-     "e": 40.1,
+     "s": 35.58,
+     "e": 38.56,
      "text": "Ett enda fel i en tabell kan få ett skepp att hamna fel."
     },
     {
-     "s": 40.9,
-     "e": 45.92,
+     "s": 39.36,
+     "e": 44.24,
      "text": "Därför vill Babbage att en maskin ska räkna i stället, för en maskin blir aldrig trött."
     },
     {
-     "s": 47.02,
-     "e": 50.78,
+     "s": 45.34,
+     "e": 49.2,
      "text": "Men maskinen kan bara en sak, och det är att lägga ihop tal."
     },
     {
-     "s": 51.64,
-     "e": 56.28,
+     "s": 50,
+     "e": 54.4,
      "text": "Babbage vevar, kugghjulen snurrar, och fram kommer talen fyrtioett,"
     },
     {
-     "s": 56.66,
-     "e": 59.4,
+     "s": 54.64,
+     "e": 57.06,
      "text": "fyrtiotre, fyrtiosju och femtiotre."
     },
     {
-     "s": 60.34,
-     "e": 65.8,
+     "s": 57.86,
+     "e": 63.1,
      "text": "De är värdena av x i kvadrat plus x plus fyrtioett, när x är noll,"
     },
     {
-     "s": 66.24,
-     "e": 67.74,
+     "s": 63.44,
+     "e": 64.94,
      "text": "ett, två och tre."
     },
     {
-     "s": 68.84,
-     "e": 73.44,
+     "s": 66.04,
+     "e": 70.52,
      "text": "Babbage skriver ett brev till Humphry Davy, som leder forskarnas sällskap i London,"
     },
     {
-     "s": 73.9,
-     "e": 76.8,
+     "s": 70.96,
+     "e": 73.86,
      "text": "och i brevet förklarar han vilka uttryck maskinen klarar."
     },
     {
-     "s": 77.7,
-     "e": 78.7,
+     "s": 74.68,
+     "e": 75.76,
      "text": "Vilka uttryck är det då?"
     },
     {
-     "s": 81.16,
-     "e": 85.22,
+     "s": 78.26,
+     "e": 82.16,
      "text": "Vi tittar på uttrycket x i kvadrat plus x plus fyrtioett."
     },
     {
-     "s": 86.02,
-     "e": 90.34,
+     "s": 82.96,
+     "e": 87.22,
      "text": "Det består av tre delar som läggs ihop, och varje del kallas en term."
     },
     {
-     "s": 91.14,
-     "e": 96.76,
+     "s": 88.02,
+     "e": 93.44,
      "text": "Den första termen är x i kvadrat, den andra är x och den tredje är fyrtioett."
     },
     {
-     "s": 97.56,
-     "e": 103.38,
-     "text": "Men den termen har inget x, så den ändras ju aldrig, och därför kallas den konstantterm."
+     "s": 94.24,
+     "e": 96.82,
+     "text": "Den sista har inget x, så den ändras aldrig."
     },
     {
-     "s": 104.48,
-     "e": 109.5,
-     "text": "Ett uttryck som är en summa av termer kallas ett polynom, men det finns ett krav."
+     "s": 97.62,
+     "e": 99.72,
+     "text": "Därför kallas den konstantterm."
     },
     {
-     "s": 110.3,
-     "e": 116.16,
-     "text": "Exponenterna på x ska vara positiva heltal, som ett, två, tre och så vidare."
+     "s": 100.82,
+     "e": 103.5,
+     "text": "Exponenterna på x är positiva heltal."
     },
     {
-     "s": 116.96,
-     "e": 119.28,
+     "s": 104.3,
+     "e": 106.6,
      "text": "I x i kvadrat är exponenten två."
     },
     {
-     "s": 120.18,
-     "e": 122.56,
+     "s": 107.4,
+     "e": 109.56,
      "text": "Men vad är exponenten i bara x?"
     },
     {
-     "s": 123.36,
-     "e": 128.34,
+     "s": 110.36,
+     "e": 114.98,
      "text": "Där står det en osynlig etta, för x är detsamma som x upphöjt till ett."
     },
     {
-     "s": 129.14,
-     "e": 130.8,
-     "text": "Alltså är det här ett polynom."
+     "s": 115.78,
+     "e": 118.5,
+     "text": "En summa av sådana termer kallas ett polynom."
     },
     {
-     "s": 131.9,
-     "e": 135.18,
+     "s": 119.6,
+     "e": 122.64,
      "text": "Den högsta exponenten kallas polynomets gradtal."
     },
     {
-     "s": 135.98,
-     "e": 139.5,
+     "s": 123.44,
+     "e": 127.14,
      "text": "Här är den högsta exponenten två, så gradtalet är två."
     },
     {
-     "s": 140.3,
-     "e": 142.04,
-     "text": "Och där har vi svaret på frågan."
+     "s": 127.94,
+     "e": 130,
+     "text": "Och där har vi svaret på Babbages fråga."
     },
     {
-     "s": 142.84,
-     "e": 146.94,
-     "text": "Babbages maskin klarar polynom med gradtal två eller lägre."
+     "s": 130.8,
+     "e": 134.32,
+     "text": "Maskinen klarar polynom med gradtal två eller lägre."
     },
     {
-     "s": 148.04,
-     "e": 152.62,
-     "text": "Polynomet är också fullständigt, och det betyder att ingen exponent saknas,"
+     "s": 135.42,
+     "e": 140.22,
+     "text": "I vårt polynom saknas ingen exponent, från den högsta ner till konstanttermen."
     },
     {
-     "s": 153.02,
-     "e": 155.3,
-     "text": "från den högsta ner till konstanttermen."
+     "s": 141.02,
+     "e": 143.98,
+     "text": "Här finns x i kvadrat, x och fyrtioett."
     },
     {
-     "s": 156.1,
-     "e": 159.22,
-     "text": "Här finns ju x i kvadrat, x och fyrtioett."
+     "s": 144.78,
+     "e": 147.12,
+     "text": "Då säger man att polynomet är fullständigt."
     },
     {
-     "s": 160.02,
-     "e": 164.48,
-     "text": "Men om termen x saknades, skulle polynomet inte vara fullständigt längre."
+     "s": 147.92,
+     "e": 151.12,
+     "text": "Saknades termen x, skulle det inte vara fullständigt längre."
     },
     {
-     "s": 165.58,
-     "e": 170.52,
+     "s": 152.22,
+     "e": 157.14,
      "text": "Ett polynom med bara två termer kallas ett binom, för bi betyder två."
     },
     {
-     "s": 171.32,
-     "e": 176.06,
+     "s": 157.94,
+     "e": 162.34,
      "text": "Så x plus två är ett binom, och x minus fem är också ett binom."
     },
     {
-     "s": 177.16,
-     "e": 182.24,
+     "s": 163.44,
+     "e": 168.06,
      "text": "Tänk dig nu att Babbage får uttrycket x plus två, gånger x minus fem,"
     },
     {
-     "s": 182.5,
-     "e": 183.72,
+     "s": 168.3,
+     "e": 169.48,
      "text": "skrivet med parenteser."
     },
     {
-     "s": 184.52,
-     "e": 185.52,
+     "s": 170.28,
+     "e": 171.28,
      "text": "Klarar maskinen det?"
     },
     {
-     "s": 186.38,
-     "e": 192.16,
-     "text": "Uttrycket är ingen summa av termer, utan en produkt, så vi kan inte se gradtalet direkt."
+     "s": 172,
+     "e": 177.2,
+     "text": "Uttrycket är ingen summa av termer utan en produkt, så vi kan inte se gradtalet direkt."
     },
     {
-     "s": 192.96,
-     "e": 197.42,
+     "s": 178,
+     "e": 182.08,
      "text": "Vi måste multiplicera ut det först, och det är det svåraste vi gör i dag."
     },
     {
-     "s": 198.52,
-     "e": 201.88,
+     "s": 183.18,
+     "e": 186.58,
      "text": "Det är lättare att förstå med en bild, så tänk dig en rektangel."
     },
     {
-     "s": 202.68,
-     "e": 207.54,
+     "s": 187.38,
+     "e": 191.66,
      "text": "Den ena sidan är x plus två, och den andra sidan är x plus tre."
     },
     {
-     "s": 208.34,
-     "e": 213.56,
-     "text": "Arean är sidorna gånger varandra, alltså x plus två gånger x plus tre."
+     "s": 192.46,
+     "e": 196.8,
+     "text": "Arean är sidorna gånger varandra, x plus två gånger x plus tre."
     },
     {
-     "s": 214.36,
-     "e": 218.52,
+     "s": 197.6,
+     "e": 202.16,
      "text": "Dela nu rektangeln i fyra rutor, så kan vi räkna ut varje ruta för sig."
     },
     {
-     "s": 219.62,
-     "e": 221.2,
+     "s": 203.26,
+     "e": 204.92,
      "text": "Hur stor är den stora rutan?"
     },
     {
-     "s": 222,
-     "e": 225.4,
+     "s": 205.72,
+     "e": 208.94,
      "text": "Den är x gånger x, alltså x i kvadrat."
     },
     {
-     "s": 226.2,
-     "e": 229.68,
+     "s": 209.74,
+     "e": 213.26,
      "text": "Rutan bredvid är x gånger tre, så den blir tre x."
     },
     {
-     "s": 230.48,
-     "e": 233.98,
+     "s": 214.06,
+     "e": 217.56,
      "text": "Rutan under är två gånger x, och det ger två x."
     },
     {
-     "s": 234.78,
-     "e": 237.94,
+     "s": 218.36,
+     "e": 221.56,
      "text": "Den lilla rutan är två gånger tre, och det är sex."
     },
     {
-     "s": 238.74,
-     "e": 244.92,
+     "s": 222.54,
+     "e": 228.86,
      "text": "Lägg ihop rutorna, så är hela arean x i kvadrat plus tre x plus två x plus sex."
     },
     {
-     "s": 245.72,
-     "e": 252.52,
-     "text": "Men tre x och två x är ju fem x, så svaret är x i kvadrat plus fem x plus sex."
+     "s": 229.7,
+     "e": 236.16,
+     "text": "Tre x och två x är fem x, så svaret är x i kvadrat plus fem x plus sex."
     },
     {
-     "s": 253.62,
-     "e": 254.62,
+     "s": 237.26,
+     "e": 238.26,
      "text": "Ser du vad vi gjorde?"
     },
     {
-     "s": 255.2,
-     "e": 259.5,
+     "s": 238.88,
+     "e": 243.22,
      "text": "Varje term i den ena parentesen gångrade vi med varje term i den andra."
     },
     {
-     "s": 260.3,
-     "e": 262.54,
+     "s": 244.02,
+     "e": 246.34,
      "text": "Med bokstäver ser samma regel ut så här."
     },
     {
-     "s": 263.34,
-     "e": 272.3,
+     "s": 247.14,
+     "e": 256.28,
      "text": "Parentesen a plus b, gånger parentesen c plus d, är lika med a c plus a d plus b c plus b d."
     },
     {
-     "s": 273.1,
-     "e": 276.08,
-     "text": "Det är fyra rutor, och därför blir det fyra produkter."
+     "s": 257.16,
+     "e": 259.4,
+     "text": "Fyra rutor ger fyra produkter."
     },
     {
-     "s": 277.18,
-     "e": 282.68,
+     "s": 260.5,
+     "e": 266.04,
      "text": "Då tar vi Babbages uttryck, x plus två gånger x minus fem, och sätter in det i regeln."
     },
     {
-     "s": 283.48,
-     "e": 289.62,
+     "s": 266.84,
+     "e": 273.14,
      "text": "Här är a lika med x, b är två, c är x och d är minus fem."
     },
     {
-     "s": 290.42,
-     "e": 294.66,
-     "text": "Först a c, som är x gånger x, alltså x i kvadrat."
+     "s": 273.94,
+     "e": 278.18,
+     "text": "Först a c, x gånger x, alltså x i kvadrat."
     },
     {
-     "s": 295.46,
-     "e": 300.36,
-     "text": "Sen a d, som är x gånger minus fem, så det blir minus fem x."
+     "s": 278.98,
+     "e": 283.86,
+     "text": "Sen a d, x gånger minus fem, så det blir minus fem x."
     },
     {
-     "s": 301.16,
-     "e": 305.04,
+     "s": 284.66,
+     "e": 288.74,
      "text": "Sen b c, två gånger x, och det ger två x."
     },
     {
-     "s": 305.84,
-     "e": 309.04,
-     "text": "Sist b d, som är två gånger minus fem."
+     "s": 289.54,
+     "e": 292.56,
+     "text": "Sist b d, två gånger minus fem."
     },
     {
-     "s": 309.84,
-     "e": 311.52,
-     "text": "Och vad blir plus gånger minus?"
+     "s": 293.36,
+     "e": 297.72,
+     "text": "Plus gånger minus blir minus, så den sista produkten blir minus tio."
     },
     {
-     "s": 312.32,
-     "e": 315.7,
-     "text": "Det blir minus, så den sista produkten blir minus tio."
+     "s": 298.82,
+     "e": 301.78,
+     "text": "Nu lägger vi ihop minus fem x plus två x."
     },
     {
-     "s": 316.8,
-     "e": 321.5,
-     "text": "Nu lägger vi ihop minus fem x plus två x, och det blir minus tre x."
+     "s": 302.58,
+     "e": 306.24,
+     "text": "Tänk dig att du går fem steg bakåt och sen två steg framåt."
     },
     {
-     "s": 322.3,
-     "e": 327.88,
-     "text": "Tänk dig att du går fem steg bakåt och sen två steg framåt, så har du kommit tre steg bakåt."
+     "s": 307.04,
+     "e": 311.02,
+     "text": "Då har du kommit tre steg bakåt, så det blir minus tre x."
     },
     {
-     "s": 328.68,
-     "e": 332.54,
+     "s": 311.88,
+     "e": 315.88,
      "text": "Svaret är x i kvadrat minus tre x minus tio."
     },
     {
-     "s": 333.34,
-     "e": 338.84,
-     "text": "Den högsta exponenten är två, och därför är gradtalet två, så Babbages maskin klarar det."
+     "s": 316.68,
+     "e": 322.34,
+     "text": "Den högsta exponenten är två, så gradtalet är två, och Babbages maskin klarar det."
     },
     {
-     "s": 341.34,
-     "e": 346.04,
+     "s": 324.84,
+     "e": 329.72,
      "text": "Humphry Davy läser brevet, och året efter får Babbage pengar av staten för att bygga"
     },
     {
-     "s": 346.08,
-     "e": 347.08,
+     "s": 329.78,
+     "e": 330.8,
      "text": "en stor maskin."
     },
     {
-     "s": 347.86,
-     "e": 351.14,
+     "s": 331.6,
+     "e": 335,
      "text": "Han arbetar med den i tio år, men den blir aldrig färdig."
     },
     {
-     "s": 352.24,
-     "e": 358.02,
+     "s": 336.1,
+     "e": 341.94,
      "text": "Långt senare, år nittonhundranittioett, byggde Science Museum i London en av hans maskiner"
     },
     {
-     "s": 358.12,
-     "e": 359.46,
+     "s": 342.02,
+     "e": 343.36,
      "text": "efter hans egna ritningar."
     },
     {
-     "s": 360.26,
-     "e": 362.9,
+     "s": 344.16,
+     "e": 346.9,
      "text": "Den räknar rätt, och i dag står den i museet."
     },
     {
-     "s": 365.4,
-     "e": 366.4,
+     "s": 349.4,
+     "e": 350.4,
      "text": "Nu är det din tur."
     },
     {
-     "s": 367.04,
-     "e": 370.44,
+     "s": 351.1,
+     "e": 354.38,
      "text": "Uttrycket är x plus fyra, gånger x minus två."
     },
     {
-     "s": 371.24,
-     "e": 374.94,
+     "s": 355.18,
+     "e": 358.92,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 375.74,
-     "e": 378.12,
+     "s": 359.72,
+     "e": 362.14,
      "text": "Först: multiplicera ut och förenkla."
     },
     {
-     "s": 378.92,
-     "e": 381.18,
+     "s": 362.94,
+     "e": 365.3,
      "text": "Sen: vilken är konstanttermen?"
     }
    ]
