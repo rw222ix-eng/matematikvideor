@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-01T15:41:34.877Z",
+ "byggd": "2026-12-01T16:30:46.517Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -58816,7 +58816,7 @@
     "Matematik 2a": 4,
     "Matematik 2c": 5
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-16-standardavvikelse-v3/ma2a-16-standardavvikelse-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-16-standardavvikelse-v4/ma2a-16-standardavvikelse-1080p.mp4",
    "moment": "Standardavvikelse",
    "kortnamn": "Standardavvikelse",
    "bygger": [
@@ -58848,105 +58848,105 @@
    ],
    "beskrivning": "År 1904 i Dublin får William Gosset, kemist på bryggeriet Guinness, skördarna från gårdar som provar två sorter korn. Archer ger mest i medel, men vilken sort ger jämnast skörd? Vi räknar avvikelser från medelvärdet, kvadrerar dem, tar medelvärdet och roten, skriver stegen som formeln med summatecknet, skiljer på stickprov och totalundersökning och låter GeoGebra räkna standardavvikelsen.",
    "youtube": null,
-   "langd": 549,
+   "langd": 542,
    "omslag": "omslag/ma2a-16-standardavvikelse.jpg?v=f45e54cd",
    "omslagRen": "omslag/ma2a-16-standardavvikelse-ren.jpg?v=78fb9f12",
    "omslagStor": null,
    "repliker": [
     {
      "t": 9,
-     "text": "Det är år nittonhundrafyra, i Dublin på Irland, och här ligger bryggeriet Guinness, som gör öl av korn. William Gosset är tjugoåtta år och har läst kemi och matematik i Oxford. Guinness har anställt honom för att han ska göra ölen bättre med hjälp av vetenskap."
+     "text": "Det är år nittonhundrafyra, i Dublin på Irland. Här ligger bryggeriet Guinness, som gör öl av korn. William Gosset är tjugoåtta år och har läst kemi och matematik i Oxford. Guinness har anställt honom för att han ska göra ölen bättre med hjälp av vetenskap."
     },
     {
      "t": 28,
-     "text": "Kornet köper Guinness av bönder runt om på Irland, och därför provar Irlands jordbruksdepartement två sorter korn, Archer och Goldthorpe. På varje gård i försöket sår bonden båda sorterna på lika stora fält bredvid varandra, och Gosset får siffrorna från skörden."
+     "text": "Kornet köper Guinness av bönder runt om på Irland. Därför provar Irlands jordbruksdepartement två sorter korn, Archer och Goldthorpe. På varje gård i försöket sår bonden båda sorterna på lika stora fält bredvid varandra, och Gosset får siffrorna från skörden."
     },
     {
      "t": 46,
-     "text": "Skörden räknas i stone, en gammal vikt på ungefär sex kilo, och från hösten nittonhundratre har Gosset siffror från åtta gårdar. Archer gav i medel hundrafyrtioåtta stone och Goldthorpe gav i medel hundratrettioett, så det var Archer som gav mest."
+     "text": "Skörden räknas i stone, en gammal vikt. Från hösten nittonhundratre har Gosset siffror från åtta gårdar. Archer gav i medel hundrafyrtioåtta stone, och Goldthorpe gav i medel hundratrettioett. Archer gav mest."
     },
     {
      "t": 63,
-     "text": "Men Gosset ser något mer i siffrorna. På en gård gav Archer hundranittionio stone och på en annan bara åttiofem, medan Goldthorpe gav ungefär lika mycket på alla gårdarna. Bryggeriet vill veta hur mycket korn det kan räkna med. Så hur mycket skiljer sig skörden från medelvärdet, och vilken sort ger jämnast skörd?"
+     "text": "Men Gosset ser något mer i siffrorna. På en gård gav Archer hundranittionio stone och på en annan bara åttiofem. Goldthorpe gav ungefär lika mycket på alla gårdarna. Bryggeriet vill veta hur mycket korn det kan räkna med. Så hur mycket skiljer sig skörden från medelvärdet? Och vilken sort ger jämnast skörd?"
     },
     {
      "t": 87,
-     "text": "Hur utspridda värdena är kallas spridning. Ett sätt att mäta spridningen är variationsbredden, alltså det största värdet minus det minsta. Men variationsbredden använder bara två av värdena. Vi vill mäta spridningen med alla värdena, och det måttet heter standardavvikelse."
+     "text": "Hur utspridda värdena är kallas spridningen. Man kan ta det största värdet minus det minsta. Men då används bara två av värdena. Vi vill mäta spridningen med alla värdena, och det måttet heter standardavvikelse."
     },
     {
-     "t": 107,
-     "text": "Vi tar fem av gårdarna med Goldthorpe, så att du ser hur man räknar. Skördarna är hundrasexton, hundrasjutton, hundratjugotre, hundratrettiofem och hundrafemtionio stone, och vi sätter en punkt för varje skörd på en tallinje."
+     "t": 103,
+     "text": "Vi tar fem av gårdarna med Goldthorpe, så att du ser hur man räknar. Skördarna är hundrasexton, hundrasjutton, hundratjugotre, hundratrettiofem och hundrafemtionio stone. Vi sätter en punkt för varje skörd på en tallinje."
     },
     {
-     "t": 123,
-     "text": "Först behöver vi medelvärdet, så vi lägger ihop skördarna och delar med antalet. Summan är sexhundrafemtio, och sexhundrafemtio delat med fem är hundratrettio. Medelvärdet skrivs som ett x med ett streck över, och vi säger x streck. Här är x streck hundratrettio."
+     "t": 120,
+     "text": "Först behöver vi medelvärdet. Vi lägger ihop skördarna och delar med antalet. Summan är sexhundrafemtio, och sexhundrafemtio delat med fem är hundratrettio. Medelvärdet skrivs som ett x med ett streck över, och vi säger x streck. Här är x streck hundratrettio."
     },
     {
-     "t": 144,
-     "text": "Nu tittar vi på hur långt varje skörd ligger från medelvärdet. Det kallas avvikelsen, och du räknar den som skörden minus medelvärdet. Hundrasexton minus hundratrettio är minus fjorton. Skörden ligger ju fjorton under medelvärdet, så avvikelsen blir negativ. De andra avvikelserna räknar du på samma sätt, och de blir minus tretton, minus sju, fem och tjugonio."
+     "t": 141,
+     "text": "Hur långt ligger varje skörd från medelvärdet? Du räknar skörden minus medelvärdet, och det kallas avvikelsen. Hundrasexton minus hundratrettio är minus fjorton. Skörden ligger fjorton under medelvärdet, så avvikelsen blir negativ. De andra avvikelserna räknar du på samma sätt. De blir minus tretton, minus sju, fem och tjugonio."
     },
     {
-     "t": 172,
-     "text": "Kan vi inte bara ta medelvärdet av avvikelserna? Då lägger vi först ihop dem. Minus fjorton, minus tretton och minus sju blir minus trettiofyra tillsammans. Fem plus tjugonio är trettiofyra, och summan blir alltså noll. Avvikelserna under och över medelvärdet tar ut varandra, och det gör de alltid, så den summan säger ingenting om spridningen."
+     "t": 169,
+     "text": "Kan vi inte bara ta medelvärdet av avvikelserna? Då lägger vi först ihop dem. Minus fjorton, minus tretton och minus sju blir minus trettiofyra tillsammans. Fem plus tjugonio är trettiofyra. Summan blir noll. Avvikelserna under och över medelvärdet tar ut varandra, och det gör de alltid. Den summan säger ingenting om spridningen."
     },
     {
-     "t": 197,
-     "text": "Därför tar vi bort minustecknen, och det gör vi när vi kvadrerar varje avvikelse, alltså multiplicerar den med sig själv. Minus gånger minus är plus, så alla kvadraterna blir positiva. Minus fjorton i kvadrat är hundranittiosex, och sen blir det hundrasextionio, fyrtionio, tjugofem och åttahundrafyrtioett."
+     "t": 194,
+     "text": "Därför tar vi bort minustecknen. Det gör vi när vi multiplicerar varje avvikelse med sig själv, alltså tar den i kvadrat. Minus gånger minus är plus, så alla kvadraterna blir positiva. Minus fjorton i kvadrat är hundranittiosex. Sen blir det hundrasextionio, fyrtionio, tjugofem och åttahundrafyrtioett."
     },
     {
-     "t": 219,
-     "text": "Sen tar vi medelvärdet av kvadraterna, så vi lägger ihop dem och får ettusen tvåhundraåttio. Det är fem gårdar, så du delar med fem. Ettusen tvåhundraåttio delat med fem är tvåhundrafemtiosex, och det talet heter variansen."
+     "t": 217,
+     "text": "Sen tar vi medelvärdet av kvadraterna. Vi lägger ihop dem och får ettusen tvåhundraåttio. Det är fem gårdar, så du delar med fem. Ettusen tvåhundraåttio delat med fem är tvåhundrafemtiosex, och det talet heter variansen."
     },
     {
-     "t": 237,
-     "text": "Men tvåhundrafemtiosex är mycket större än avvikelserna vi började med, och det beror ju på att vi kvadrerade. Kvadraten tar vi tillbaka med kvadratroten. Roten ur tvåhundrafemtiosex är sexton, för sexton gånger sexton är tvåhundrafemtiosex. Standardavvikelsen är alltså sexton stone."
+     "t": 235,
+     "text": "Men tvåhundrafemtiosex är mycket större än avvikelserna vi började med. Det beror på att vi tog dem i kvadrat. Kvadraten tar vi tillbaka med roten ur. Roten ur tvåhundrafemtiosex är sexton, för sexton gånger sexton är tvåhundrafemtiosex. Standardavvikelsen är sexton stone."
     },
     {
-     "t": 258,
-     "text": "Vad betyder sexton? Jo, skörden ligger i genomsnitt ungefär sexton stone från medelvärdet, över eller under. På tallinjen ritar vi sexton åt varje håll från hundratrettio, så det blir från hundrafjorton till hundrafyrtiosex. Fyra av de fem skördarna ligger där."
+     "t": 256,
+     "text": "Vad betyder sexton? Skörden ligger i genomsnitt ungefär sexton stone från medelvärdet, över eller under. På tallinjen ritar vi sexton åt varje håll från hundratrettio, alltså från hundrafjorton till hundrafyrtiosex. Fyra av de fem skördarna ligger där."
     },
     {
-     "t": 279,
-     "text": "Alla stegen kan vi skriva som en formel. Standardavvikelsen skrivs med den grekiska bokstaven sigma, och under rottecknet står ett stort sigma. Det betyder summa, alltså att vi lägger ihop. Det vi lägger ihop står efter, x minus x streck i kvadrat, och det är avvikelsen i kvadrat. Under bråkstrecket står n, antalet värden."
+     "t": 276,
+     "text": "Alla stegen kan vi skriva som en formel. Standardavvikelsen skrivs med den grekiska bokstaven sigma. Under rottecknet står ett stort sigma, och det betyder summa, att vi lägger ihop. Det vi lägger ihop står efter, x minus x streck i kvadrat. Det är avvikelsen i kvadrat. Under bråkstrecket står n, antalet värden."
     },
     {
-     "t": 305,
-     "text": "Formeln läser du inifrån och ut, i samma ordning som vi räknade. x minus x streck är avvikelserna, och kvadraten tar bort minustecknen. Summatecknet lägger ihop kvadraterna till ettusen tvåhundraåttio. Delat med n, alltså fem, blir det variansen tvåhundrafemtiosex. Och roten ger standardavvikelsen sexton. Ibland står det k är lika med ett under summatecknet och n över. k är värdets nummer, så du lägger ihop från första värdet till sista."
+     "t": 301,
+     "text": "Formeln läser du inifrån och ut, i samma ordning som vi räknade. X minus x streck är avvikelserna, och kvadraten tar bort minustecknen. Summatecknet lägger ihop kvadraterna till ettusen tvåhundraåttio. Delat med n, alltså fem, blir det variansen tvåhundrafemtiosex. Och roten ger standardavvikelsen sexton. Ibland står det k är lika med ett under summatecknet och n över. Då lägger du ihop från första värdet till sista."
     },
     {
-     "t": 341,
-     "text": "Men en sak är lätt att missa, för vi räknade bara på fem av gårdarna. Ett sådant urval kallas ett stickprov, och räknar man på alla kallas det en totalundersökning. I ett stickprov delar man med n minus ett i stället för med n. Statistiker har visat att det ger en bättre bild av spridningen hos alla gårdarna. Standardavvikelsen i ett stickprov skrivs med bokstaven s."
+     "t": 333,
+     "text": "Men en sak är lätt att missa. Vi räknade bara på fem av gårdarna, och ett sådant urval kallas ett stickprov. I ett stickprov delar man med n minus ett i stället för med n. Statistiker har visat att det ger en bättre bild av spridningen hos alla gårdarna. Räknar man på alla, kallas det en totalundersökning, och då delar man med n."
     },
     {
-     "t": 368,
-     "text": "Vi räknar s för de fem gårdarna, och summan av kvadraterna är fortfarande ettusen tvåhundraåttio. Fem minus ett är fyra, så du delar med fyra och får trehundratjugo. Det är variansen i stickprovet, och den skrivs s i kvadrat. Roten ur trehundratjugo tar vi på räknaren. Du trycker på second-knappen och sen på x i kvadrat, så får du rottecknet. Svaret blir ungefär sjutton komma nio, så s är sjutton komma nio stone, lite mer än sigma."
+     "t": 357,
+     "text": "Vi räknar om för de fem gårdarna. Summan av kvadraterna är fortfarande ettusen tvåhundraåttio. Fem minus ett är fyra, så du delar med fyra och får trehundratjugo. Roten ur trehundratjugo tar vi på räknaren. Du trycker på second-knappen och sen på x i kvadrat, så får du rottecknet. Svaret blir ungefär sjutton komma nio, lite mer än sexton. Standardavvikelsen i ett stickprov skrivs med bokstaven s, så s är sjutton komma nio stone. Variansen i stickprovet, trehundratjugo, skrivs s i kvadrat."
     },
     {
-     "t": 402,
-     "text": "Att räkna så här för hand tar tid, och här är det sexton skördar, så det går fortare med GeoGebra. Vi öppnar kalkylbladet och skriver Archers åtta skördar i kolumn A och Goldthorpes åtta skördar i kolumn B."
+     "t": 396,
+     "text": "Att räkna så här för hand tar tid, och här är det sexton skördar. Det går fortare med GeoGebra. Vi öppnar kalkylbladet och skriver Archers åtta skördar i kolumn A och Goldthorpes åtta skördar i kolumn B."
     },
     {
-     "t": 416,
+     "t": 410,
      "text": "Först provar vi med våra fem gårdar. Du markerar dem, väljer Envariabelanalys och klickar på summa x, Visa statistik. Då kommer en lista, och där står sigma sexton och s sjutton komma nio. Skönt, samma som vi räknade för hand."
     },
     {
-     "t": 435,
-     "text": "Sen markerar vi Archers åtta skördar och gör likadant. Medelvärdet är hundrafyrtioåtta. Gårdarna är ett stickprov av alla gårdar på Irland, så vi läser av s, och den är ungefär fyrtio. Gör sen samma sak med Goldthorpe. Medelvärdet är ungefär hundratrettioett, och s är ungefär femton."
+     "t": 429,
+     "text": "Sen markerar vi Archers åtta skördar och gör likadant. Medelvärdet är hundrafyrtioåtta. Gårdarna är ett stickprov av alla gårdar på Irland, så vi läser av s, och den är ungefär fyrtio. Sen samma sak med Goldthorpe. Medelvärdet är ungefär hundratrettioett, och s är ungefär femton."
     },
     {
-     "t": 457,
-     "text": "Så nu kan vi svara på frågan. Archer gav i medel hundrafyrtioåtta stone, men skörden låg i genomsnitt ungefär fyrtio stone från medelvärdet. Goldthorpe gav i medel hundratrettioett och låg bara ungefär femton från medelvärdet. En hög standardavvikelse betyder stor spridning. Archer ger alltså mest korn, men Goldthorpe ger jämnast skörd."
+     "t": 451,
+     "text": "Så nu kan vi svara på frågan. Archer gav i medel hundrafyrtioåtta stone, men skörden låg i genomsnitt ungefär fyrtio stone från medelvärdet. Goldthorpe gav i medel hundratrettioett och låg bara ungefär femton från medelvärdet. En hög standardavvikelse betyder stor spridning. Archer ger mest korn, men Goldthorpe ger jämnast skörd."
     },
     {
-     "t": 484,
+     "t": 477,
      "text": "Gosset fortsätter med kornet i flera år, och Archer ger mer än Goldthorpe i medel varje år. Men skörden skiljer sig mycket från gård till gård, och Gosset har nästan alltid bara några få gårdar att räkna på."
     },
     {
-     "t": 498,
+     "t": 491,
      "text": "Därför tar han fram egna metoder för små stickprov. Men Guinness vill inte att andra bryggerier ska få veta vad bryggeriet håller på med. Så när Gosset ger ut sina metoder år nittonhundraåtta, skriver han under namnet Student. Hans metoder används än i dag, till exempel när man provar en ny medicin på några få personer."
     },
     {
-     "t": 521,
+     "t": 514,
      "text": "Nu är det din tur. En ny sort korn sås på fem fält, och det är alla fält med den nya sorten. Skördarna blir hundrafyrtiofyra, hundrafyrtioåtta, hundrafemtio, hundrafemtiotvå och hundrafemtiosex stone. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: Vad är medelvärdet? Sen: Vad är standardavvikelsen sigma?"
     }
    ],
@@ -58962,58 +58962,58 @@
      "typ": "matte"
     },
     {
-     "t": 107,
+     "t": 103,
      "rubrik": "Fem gårdar och medelvärdet",
      "typ": "matte"
     },
     {
-     "t": 144,
+     "t": 141,
      "rubrik": "Avvikelsen från medelvärdet",
      "typ": "matte"
     },
     {
-     "t": 197,
+     "t": 194,
      "rubrik": "Kvadrera avvikelserna",
      "typ": "matte"
     },
     {
-     "t": 219,
+     "t": 217,
      "rubrik": "Variansen och roten",
      "typ": "matte"
     },
     {
-     "t": 279,
+     "t": 276,
      "rubrik": "Formeln för standardavvikelsen σ",
      "typ": "matte"
     },
     {
-     "t": 341,
+     "t": 333,
      "rubrik": "Stickprov: s i stället för σ",
      "typ": "matte"
     },
     {
-     "t": 402,
+     "t": 396,
      "rubrik": "GeoGebra räknar åt oss",
      "typ": "matte"
     },
     {
-     "t": 457,
+     "t": 451,
      "rubrik": "Vilken sort ger jämnast skörd?",
      "typ": "matte"
     },
     {
-     "t": 484,
+     "t": 477,
      "rubrik": "Gosset blir Student",
      "typ": "historia"
     },
     {
-     "t": 521,
+     "t": 514,
      "rubrik": "Fem fält med en ny sort",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 521,
+    "notisFran": 514,
     "fraga": "En ny sort korn sås på 5 fält, och det är alla fält med den nya sorten. Skördarna blir 144, 148, 150, 152 och 156 stone. Du ska svara på två frågor.",
     "slut": [
      "Först: Vad är medelvärdet?",
@@ -59091,7 +59091,7 @@
     ],
     "ledtrad": {
      "text": "Gör som med Gossets fem gårdar. Räkna ut medelvärdet, sedan varje avvikelse från det. Kvadrera avvikelserna, lägg ihop dem och dela med 5. Ta roten till sist.",
-     "t": 279
+     "t": 276
     },
     "losning": [
      "Medelvärdet: 144 + 148 + 150 + 152 + 156 = 750, och 750 / 5 = 150 stone.",
@@ -59104,592 +59104,627 @@
    "undertext": [
     {
      "s": 9.5,
-     "e": 15.04,
-     "text": "Det är år nittonhundrafyra, i Dublin på Irland, och här ligger bryggeriet Guinness,"
+     "e": 13.18,
+     "text": "Det är år nittonhundrafyra, i Dublin på Irland."
     },
     {
-     "s": 15.38,
-     "e": 16.64,
-     "text": "som gör öl av korn."
+     "s": 13.98,
+     "e": 16.92,
+     "text": "Här ligger bryggeriet Guinness, som gör öl av korn."
     },
     {
-     "s": 17.64,
-     "e": 21.84,
+     "s": 17.78,
+     "e": 22.02,
      "text": "William Gosset är tjugoåtta år och har läst kemi och matematik i Oxford."
     },
     {
-     "s": 22.66,
-     "e": 26.94,
+     "s": 22.82,
+     "e": 26.96,
      "text": "Guinness har anställt honom för att han ska göra ölen bättre med hjälp av vetenskap."
     },
     {
-     "s": 28.04,
-     "e": 33.86,
-     "text": "Kornet köper Guinness av bönder runt om på Irland, och därför provar Irlands jordbruksdepartement"
+     "s": 28.06,
+     "e": 30.92,
+     "text": "Kornet köper Guinness av bönder runt om på Irland."
     },
     {
-     "s": 33.94,
-     "e": 36.7,
-     "text": "två sorter korn, Archer och Goldthorpe."
+     "s": 31.72,
+     "e": 37.04,
+     "text": "Därför provar Irlands jordbruksdepartement två sorter korn, Archer och Goldthorpe."
     },
     {
-     "s": 37.66,
-     "e": 42.56,
+     "s": 37.84,
+     "e": 42.92,
      "text": "På varje gård i försöket sår bonden båda sorterna på lika stora fält bredvid varandra,"
     },
     {
-     "s": 43.02,
-     "e": 44.96,
+     "s": 43.44,
+     "e": 45.38,
      "text": "och Gosset får siffrorna från skörden."
     },
     {
-     "s": 46.06,
-     "e": 52,
-     "text": "Skörden räknas i stone, en gammal vikt på ungefär sex kilo, och från hösten nittonhundratre"
+     "s": 46.48,
+     "e": 49.22,
+     "text": "Skörden räknas i stone, en gammal vikt."
     },
     {
-     "s": 52.06,
-     "e": 54.12,
-     "text": "har Gosset siffror från åtta gårdar."
+     "s": 50.24,
+     "e": 54,
+     "text": "Från hösten nittonhundratre har Gosset siffror från åtta gårdar."
     },
     {
-     "s": 55.2,
-     "e": 60.66,
-     "text": "Archer gav i medel hundrafyrtioåtta stone och Goldthorpe gav i medel hundratrettioett,"
+     "s": 54.8,
+     "e": 60.56,
+     "text": "Archer gav i medel hundrafyrtioåtta stone, och Goldthorpe gav i medel hundratrettioett."
     },
     {
-     "s": 61.06,
-     "e": 62.66,
-     "text": "så det var Archer som gav mest."
+     "s": 61.36,
+     "e": 62.44,
+     "text": "Archer gav mest."
     },
     {
-     "s": 63.76,
-     "e": 65.7,
+     "s": 63.54,
+     "e": 65.54,
      "text": "Men Gosset ser något mer i siffrorna."
     },
     {
-     "s": 66.5,
-     "e": 71.2,
-     "text": "På en gård gav Archer hundranittionio stone och på en annan bara åttiofem,"
+     "s": 66.34,
+     "e": 71.44,
+     "text": "På en gård gav Archer hundranittionio stone och på en annan bara åttiofem."
     },
     {
-     "s": 71.68,
-     "e": 74.9,
-     "text": "medan Goldthorpe gav ungefär lika mycket på alla gårdarna."
+     "s": 72.26,
+     "e": 75.36,
+     "text": "Goldthorpe gav ungefär lika mycket på alla gårdarna."
     },
     {
-     "s": 75.76,
-     "e": 78.8,
+     "s": 76.16,
+     "e": 79.22,
      "text": "Bryggeriet vill veta hur mycket korn det kan räkna med."
     },
     {
-     "s": 79.6,
-     "e": 84.92,
-     "text": "Så hur mycket skiljer sig skörden från medelvärdet, och vilken sort ger jämnast skörd?"
+     "s": 80.02,
+     "e": 82.64,
+     "text": "Så hur mycket skiljer sig skörden från medelvärdet?"
     },
     {
-     "s": 87.42,
-     "e": 90.12,
-     "text": "Hur utspridda värdena är kallas spridning."
+     "s": 83.44,
+     "e": 85.46,
+     "text": "Och vilken sort ger jämnast skörd?"
     },
     {
-     "s": 90.92,
-     "e": 96.88,
-     "text": "Ett sätt att mäta spridningen är variationsbredden, alltså det största värdet minus det minsta."
+     "s": 87.96,
+     "e": 90.8,
+     "text": "Hur utspridda värdena är kallas spridningen."
     },
     {
-     "s": 97.68,
-     "e": 100.68,
-     "text": "Men variationsbredden använder bara två av värdena."
+     "s": 91.6,
+     "e": 94.4,
+     "text": "Man kan ta det största värdet minus det minsta."
     },
     {
-     "s": 101.48,
-     "e": 106.7,
+     "s": 95.2,
+     "e": 97.02,
+     "text": "Men då används bara två av värdena."
+    },
+    {
+     "s": 97.82,
+     "e": 102.88,
      "text": "Vi vill mäta spridningen med alla värdena, och det måttet heter standardavvikelse."
     },
     {
-     "s": 107.8,
-     "e": 111.42,
+     "s": 103.98,
+     "e": 107.46,
      "text": "Vi tar fem av gårdarna med Goldthorpe, så att du ser hur man räknar."
     },
     {
-     "s": 112.22,
-     "e": 118.42,
-     "text": "Skördarna är hundrasexton, hundrasjutton, hundratjugotre, hundratrettiofem och hundrafemtionio"
+     "s": 108.26,
+     "e": 115.5,
+     "text": "Skördarna är hundrasexton, hundrasjutton, hundratjugotre, hundratrettiofem och hundrafemtionio stone."
     },
     {
-     "s": 118.5,
-     "e": 122.26,
-     "text": "stone, och vi sätter en punkt för varje skörd på en tallinje."
+     "s": 116.3,
+     "e": 119.04,
+     "text": "Vi sätter en punkt för varje skörd på en tallinje."
     },
     {
-     "s": 123.36,
-     "e": 128.2,
-     "text": "Först behöver vi medelvärdet, så vi lägger ihop skördarna och delar med antalet."
+     "s": 120.14,
+     "e": 121.84,
+     "text": "Först behöver vi medelvärdet."
     },
     {
-     "s": 129.04,
-     "e": 134.42,
+     "s": 122.64,
+     "e": 125.26,
+     "text": "Vi lägger ihop skördarna och delar med antalet."
+    },
+    {
+     "s": 126.06,
+     "e": 131.44,
      "text": "Summan är sexhundrafemtio, och sexhundrafemtio delat med fem är hundratrettio."
     },
     {
-     "s": 135.34,
-     "e": 140.28,
+     "s": 132.42,
+     "e": 137.46,
      "text": "Medelvärdet skrivs som ett x med ett streck över, och vi säger x streck."
     },
     {
-     "s": 141.08,
-     "e": 143.24,
+     "s": 138.26,
+     "e": 140.58,
      "text": "Här är x streck hundratrettio."
     },
     {
-     "s": 144.34,
-     "e": 148,
-     "text": "Nu tittar vi på hur långt varje skörd ligger från medelvärdet."
+     "s": 141.68,
+     "e": 144.54,
+     "text": "Hur långt ligger varje skörd från medelvärdet?"
     },
     {
-     "s": 148.8,
-     "e": 153.8,
-     "text": "Det kallas avvikelsen, och du räknar den som skörden minus medelvärdet."
+     "s": 145.34,
+     "e": 149.72,
+     "text": "Du räknar skörden minus medelvärdet, och det kallas avvikelsen."
     },
     {
-     "s": 154.74,
-     "e": 158.22,
+     "s": 150.52,
+     "e": 154.1,
      "text": "Hundrasexton minus hundratrettio är minus fjorton."
     },
     {
-     "s": 159.02,
-     "e": 163.64,
-     "text": "Skörden ligger ju fjorton under medelvärdet, så avvikelsen blir negativ."
+     "s": 154.9,
+     "e": 159.56,
+     "text": "Skörden ligger fjorton under medelvärdet, så avvikelsen blir negativ."
     },
     {
-     "s": 164.52,
-     "e": 168.98,
-     "text": "De andra avvikelserna räknar du på samma sätt, och de blir minus tretton,"
+     "s": 160.36,
+     "e": 162.9,
+     "text": "De andra avvikelserna räknar du på samma sätt."
     },
     {
-     "s": 169.3,
-     "e": 171.7,
-     "text": "minus sju, fem och tjugonio."
+     "s": 163.7,
+     "e": 168,
+     "text": "De blir minus tretton, minus sju, fem och tjugonio."
     },
     {
-     "s": 172.8,
-     "e": 175.34,
+     "s": 169.1,
+     "e": 171.52,
      "text": "Kan vi inte bara ta medelvärdet av avvikelserna?"
     },
     {
-     "s": 176.36,
-     "e": 177.66,
+     "s": 172.68,
+     "e": 174.02,
      "text": "Då lägger vi först ihop dem."
     },
     {
-     "s": 178.46,
-     "e": 183.28,
+     "s": 174.82,
+     "e": 179.9,
      "text": "Minus fjorton, minus tretton och minus sju blir minus trettiofyra tillsammans."
     },
     {
-     "s": 184.08,
-     "e": 188.04,
-     "text": "Fem plus tjugonio är trettiofyra, och summan blir alltså noll."
+     "s": 180.7,
+     "e": 182.84,
+     "text": "Fem plus tjugonio är trettiofyra."
     },
     {
-     "s": 188.84,
-     "e": 193.64,
-     "text": "Avvikelserna under och över medelvärdet tar ut varandra, och det gör de alltid,"
+     "s": 183.64,
+     "e": 184.66,
+     "text": "Summan blir noll."
     },
     {
-     "s": 194.02,
-     "e": 196.62,
-     "text": "så den summan säger ingenting om spridningen."
+     "s": 185.54,
+     "e": 190.56,
+     "text": "Avvikelserna under och över medelvärdet tar ut varandra, och det gör de alltid."
     },
     {
-     "s": 197.72,
-     "e": 202.36,
-     "text": "Därför tar vi bort minustecknen, och det gör vi när vi kvadrerar varje avvikelse,"
+     "s": 191.36,
+     "e": 193.86,
+     "text": "Den summan säger ingenting om spridningen."
     },
     {
-     "s": 202.74,
-     "e": 204.8,
-     "text": "alltså multiplicerar den med sig själv."
+     "s": 194.96,
+     "e": 196.72,
+     "text": "Därför tar vi bort minustecknen."
     },
     {
-     "s": 205.68,
-     "e": 209.66,
+     "s": 197.52,
+     "e": 201.04,
+     "text": "Det gör vi när vi multiplicerar varje avvikelse med sig själv,"
+    },
+    {
+     "s": 201.38,
+     "e": 202.76,
+     "text": "alltså tar den i kvadrat."
+    },
+    {
+     "s": 203.56,
+     "e": 207.7,
      "text": "Minus gånger minus är plus, så alla kvadraterna blir positiva."
     },
     {
-     "s": 210.64,
-     "e": 215.1,
-     "text": "Minus fjorton i kvadrat är hundranittiosex, och sen blir det hundrasextionio,"
+     "s": 208.5,
+     "e": 211.1,
+     "text": "Minus fjorton i kvadrat är hundranittiosex."
     },
     {
-     "s": 215.58,
-     "e": 218.82,
-     "text": "fyrtionio, tjugofem och åttahundrafyrtioett."
+     "s": 211.9,
+     "e": 216.86,
+     "text": "Sen blir det hundrasextionio, fyrtionio, tjugofem och åttahundrafyrtioett."
     },
     {
-     "s": 219.92,
-     "e": 225.34,
-     "text": "Sen tar vi medelvärdet av kvadraterna, så vi lägger ihop dem och får ettusen tvåhundraåttio."
+     "s": 217.96,
+     "e": 220.14,
+     "text": "Sen tar vi medelvärdet av kvadraterna."
     },
     {
-     "s": 226.14,
-     "e": 228.62,
+     "s": 220.94,
+     "e": 223.82,
+     "text": "Vi lägger ihop dem och får ettusen tvåhundraåttio."
+    },
+    {
+     "s": 224.62,
+     "e": 227.1,
      "text": "Det är fem gårdar, så du delar med fem."
     },
     {
-     "s": 229.46,
-     "e": 236.14,
+     "s": 227.9,
+     "e": 234.34,
      "text": "Ettusen tvåhundraåttio delat med fem är tvåhundrafemtiosex, och det talet heter variansen."
     },
     {
-     "s": 237.26,
-     "e": 241.26,
-     "text": "Men tvåhundrafemtiosex är mycket större än avvikelserna vi började med,"
+     "s": 235.44,
+     "e": 239.54,
+     "text": "Men tvåhundrafemtiosex är mycket större än avvikelserna vi började med."
     },
     {
-     "s": 241.66,
-     "e": 243.38,
-     "text": "och det beror ju på att vi kvadrerade."
+     "s": 240.34,
+     "e": 242.34,
+     "text": "Det beror på att vi tog dem i kvadrat."
     },
     {
-     "s": 244.18,
-     "e": 246.9,
-     "text": "Kvadraten tar vi tillbaka med kvadratroten."
+     "s": 243.14,
+     "e": 245.66,
+     "text": "Kvadraten tar vi tillbaka med roten ur."
     },
     {
-     "s": 247.76,
-     "e": 253.64,
+     "s": 246.46,
+     "e": 252.34,
      "text": "Roten ur tvåhundrafemtiosex är sexton, för sexton gånger sexton är tvåhundrafemtiosex."
     },
     {
-     "s": 254.58,
-     "e": 257.48,
-     "text": "Standardavvikelsen är alltså sexton stone."
+     "s": 253.14,
+     "e": 255.66,
+     "text": "Standardavvikelsen är sexton stone."
     },
     {
-     "s": 258.58,
-     "e": 259.78,
+     "s": 256.76,
+     "e": 258,
      "text": "Vad betyder sexton?"
     },
     {
-     "s": 260.64,
-     "e": 265.46,
-     "text": "Jo, skörden ligger i genomsnitt ungefär sexton stone från medelvärdet,"
+     "s": 259,
+     "e": 263.18,
+     "text": "Skörden ligger i genomsnitt ungefär sexton stone från medelvärdet,"
     },
     {
-     "s": 265.84,
-     "e": 266.9,
+     "s": 263.56,
+     "e": 264.56,
      "text": "över eller under."
     },
     {
-     "s": 267.84,
-     "e": 271.78,
+     "s": 265.34,
+     "e": 269.32,
      "text": "På tallinjen ritar vi sexton åt varje håll från hundratrettio,"
     },
     {
-     "s": 272.3,
-     "e": 275.58,
-     "text": "så det blir från hundrafjorton till hundrafyrtiosex."
+     "s": 269.82,
+     "e": 272.68,
+     "text": "alltså från hundrafjorton till hundrafyrtiosex."
     },
     {
-     "s": 276.5,
-     "e": 278.62,
+     "s": 273.48,
+     "e": 275.44,
      "text": "Fyra av de fem skördarna ligger där."
     },
     {
-     "s": 279.72,
-     "e": 281.92,
+     "s": 276.54,
+     "e": 278.64,
      "text": "Alla stegen kan vi skriva som en formel."
     },
     {
-     "s": 282.72,
-     "e": 287.86,
-     "text": "Standardavvikelsen skrivs med den grekiska bokstaven sigma, och under rottecknet står"
+     "s": 279.44,
+     "e": 282.94,
+     "text": "Standardavvikelsen skrivs med den grekiska bokstaven sigma."
     },
     {
-     "s": 287.9,
-     "e": 288.9,
-     "text": "ett stort sigma."
+     "s": 283.74,
+     "e": 287.42,
+     "text": "Under rottecknet står ett stort sigma, och det betyder summa,"
     },
     {
-     "s": 289.56,
-     "e": 292.14,
-     "text": "Det betyder summa, alltså att vi lägger ihop."
+     "s": 287.72,
+     "e": 288.72,
+     "text": "att vi lägger ihop."
     },
     {
-     "s": 293.14,
-     "e": 299.98,
-     "text": "Det vi lägger ihop står efter, x minus x streck i kvadrat, och det är avvikelsen i kvadrat."
+     "s": 289.42,
+     "e": 293.7,
+     "text": "Det vi lägger ihop står efter, x minus x streck i kvadrat."
     },
     {
-     "s": 301.08,
-     "e": 304.02,
+     "s": 294.5,
+     "e": 296.42,
+     "text": "Det är avvikelsen i kvadrat."
+    },
+    {
+     "s": 297.22,
+     "e": 300.24,
      "text": "Under bråkstrecket står n, antalet värden."
     },
     {
-     "s": 305.12,
-     "e": 309.3,
+     "s": 301.34,
+     "e": 305.24,
      "text": "Formeln läser du inifrån och ut, i samma ordning som vi räknade."
     },
     {
-     "s": 310.54,
-     "e": 315.5,
-     "text": "x minus x streck är avvikelserna, och kvadraten tar bort minustecknen."
+     "s": 306.04,
+     "e": 310.54,
+     "text": "X minus x streck är avvikelserna, och kvadraten tar bort minustecknen."
     },
     {
-     "s": 316.46,
-     "e": 320.5,
+     "s": 311.34,
+     "e": 315.3,
      "text": "Summatecknet lägger ihop kvadraterna till ettusen tvåhundraåttio."
     },
     {
-     "s": 321.36,
-     "e": 325.9,
+     "s": 316.1,
+     "e": 320.5,
      "text": "Delat med n, alltså fem, blir det variansen tvåhundrafemtiosex."
     },
     {
-     "s": 326.7,
-     "e": 329.6,
+     "s": 321.3,
+     "e": 324.1,
      "text": "Och roten ger standardavvikelsen sexton."
     },
     {
-     "s": 330.48,
-     "e": 335.08,
+     "s": 324.9,
+     "e": 329.3,
      "text": "Ibland står det k är lika med ett under summatecknet och n över."
     },
     {
-     "s": 335.94,
-     "e": 340.56,
-     "text": "k är värdets nummer, så du lägger ihop från första värdet till sista."
+     "s": 330.1,
+     "e": 332.66,
+     "text": "Då lägger du ihop från första värdet till sista."
     },
     {
-     "s": 341.92,
-     "e": 346.1,
-     "text": "Men en sak är lätt att missa, för vi räknade bara på fem av gårdarna."
+     "s": 333.76,
+     "e": 335.78,
+     "text": "Men en sak är lätt att missa."
     },
     {
-     "s": 346.9,
-     "e": 352.76,
-     "text": "Ett sådant urval kallas ett stickprov, och räknar man på alla kallas det en totalundersökning."
+     "s": 336.58,
+     "e": 341.34,
+     "text": "Vi räknade bara på fem av gårdarna, och ett sådant urval kallas ett stickprov."
     },
     {
-     "s": 353.8,
-     "e": 357.68,
+     "s": 342.14,
+     "e": 345.82,
      "text": "I ett stickprov delar man med n minus ett i stället för med n."
     },
     {
-     "s": 358.48,
-     "e": 363.04,
+     "s": 346.62,
+     "e": 351.06,
      "text": "Statistiker har visat att det ger en bättre bild av spridningen hos alla gårdarna."
     },
     {
-     "s": 364.16,
-     "e": 367.58,
-     "text": "Standardavvikelsen i ett stickprov skrivs med bokstaven s."
+     "s": 351.86,
+     "e": 356.46,
+     "text": "Räknar man på alla, kallas det en totalundersökning, och då delar man med n."
     },
     {
-     "s": 368.68,
-     "e": 374.94,
-     "text": "Vi räknar s för de fem gårdarna, och summan av kvadraterna är fortfarande ettusen tvåhundraåttio."
+     "s": 357.56,
+     "e": 359.48,
+     "text": "Vi räknar om för de fem gårdarna."
     },
     {
-     "s": 375.74,
-     "e": 380.34,
+     "s": 360.28,
+     "e": 363.72,
+     "text": "Summan av kvadraterna är fortfarande ettusen tvåhundraåttio."
+    },
+    {
+     "s": 364.52,
+     "e": 369.08,
      "text": "Fem minus ett är fyra, så du delar med fyra och får trehundratjugo."
     },
     {
-     "s": 381.14,
-     "e": 385.24,
-     "text": "Det är variansen i stickprovet, och den skrivs s i kvadrat."
-    },
-    {
-     "s": 386.04,
-     "e": 388.5,
+     "s": 369.88,
+     "e": 372.46,
      "text": "Roten ur trehundratjugo tar vi på räknaren."
     },
     {
-     "s": 389.3,
-     "e": 393.74,
+     "s": 373.26,
+     "e": 377.84,
      "text": "Du trycker på second-knappen och sen på x i kvadrat, så får du rottecknet."
     },
     {
-     "s": 394.54,
-     "e": 399.64,
-     "text": "Svaret blir ungefär sjutton komma nio, så s är sjutton komma nio stone,"
+     "s": 378.64,
+     "e": 382.5,
+     "text": "Svaret blir ungefär sjutton komma nio, lite mer än sexton."
     },
     {
-     "s": 400.06,
-     "e": 401.26,
-     "text": "lite mer än sigma."
+     "s": 383.3,
+     "e": 390.02,
+     "text": "Standardavvikelsen i ett stickprov skrivs med bokstaven s, så s är sjutton komma nio stone."
     },
     {
-     "s": 402.36,
-     "e": 406,
-     "text": "Att räkna så här för hand tar tid, och här är det sexton skördar,"
+     "s": 390.82,
+     "e": 395.06,
+     "text": "Variansen i stickprovet, trehundratjugo, skrivs s i kvadrat."
     },
     {
-     "s": 406.3,
-     "e": 407.86,
-     "text": "så det går fortare med GeoGebra."
+     "s": 396.16,
+     "e": 399.96,
+     "text": "Att räkna så här för hand tar tid, och här är det sexton skördar."
     },
     {
-     "s": 408.66,
-     "e": 414.42,
+     "s": 400.76,
+     "e": 402.34,
+     "text": "Det går fortare med GeoGebra."
+    },
+    {
+     "s": 403.14,
+     "e": 408.66,
      "text": "Vi öppnar kalkylbladet och skriver Archers åtta skördar i kolumn A och Goldthorpes åtta"
     },
     {
-     "s": 414.46,
-     "e": 415.54,
+     "s": 408.7,
+     "e": 409.7,
      "text": "skördar i kolumn B."
     },
     {
-     "s": 416.64,
-     "e": 418.52,
+     "s": 410.78,
+     "e": 412.7,
      "text": "Först provar vi med våra fem gårdar."
     },
     {
-     "s": 419.32,
-     "e": 425.7,
+     "s": 413.5,
+     "e": 419.6,
      "text": "Du markerar dem, väljer Envariabelanalys och klickar på summa x, Visa statistik."
     },
     {
-     "s": 426.5,
-     "e": 431.6,
+     "s": 420.4,
+     "e": 425.36,
      "text": "Då kommer en lista, och där står sigma sexton och s sjutton komma nio."
     },
     {
-     "s": 432.46,
-     "e": 434.62,
+     "s": 426.2,
+     "e": 428.54,
      "text": "Skönt, samma som vi räknade för hand."
     },
     {
-     "s": 435.72,
-     "e": 438.8,
+     "s": 429.64,
+     "e": 432.66,
      "text": "Sen markerar vi Archers åtta skördar och gör likadant."
     },
     {
-     "s": 439.6,
-     "e": 441.66,
+     "s": 433.46,
+     "e": 435.48,
      "text": "Medelvärdet är hundrafyrtioåtta."
     },
     {
-     "s": 442.46,
-     "e": 446.9,
+     "s": 436.28,
+     "e": 440.64,
      "text": "Gårdarna är ett stickprov av alla gårdar på Irland, så vi läser av s,"
     },
     {
-     "s": 447.16,
-     "e": 448.82,
+     "s": 440.92,
+     "e": 442.52,
      "text": "och den är ungefär fyrtio."
     },
     {
-     "s": 449.62,
-     "e": 451.46,
-     "text": "Gör sen samma sak med Goldthorpe."
+     "s": 443.32,
+     "e": 444.96,
+     "text": "Sen samma sak med Goldthorpe."
     },
     {
-     "s": 452.26,
-     "e": 456.76,
+     "s": 445.76,
+     "e": 450.46,
      "text": "Medelvärdet är ungefär hundratrettioett, och s är ungefär femton."
     },
     {
-     "s": 457.86,
-     "e": 459.28,
+     "s": 451.56,
+     "e": 453.1,
      "text": "Så nu kan vi svara på frågan."
     },
     {
-     "s": 460.08,
-     "e": 465.74,
+     "s": 453.9,
+     "e": 459.64,
      "text": "Archer gav i medel hundrafyrtioåtta stone, men skörden låg i genomsnitt ungefär fyrtio"
     },
     {
-     "s": 465.82,
-     "e": 467.16,
+     "s": 459.72,
+     "e": 460.98,
      "text": "stone från medelvärdet."
     },
     {
-     "s": 467.96,
-     "e": 473.34,
+     "s": 461.78,
+     "e": 466.98,
      "text": "Goldthorpe gav i medel hundratrettioett och låg bara ungefär femton från medelvärdet."
     },
     {
-     "s": 474.14,
-     "e": 477.22,
+     "s": 467.78,
+     "e": 470.9,
      "text": "En hög standardavvikelse betyder stor spridning."
     },
     {
-     "s": 478.02,
-     "e": 482.02,
-     "text": "Archer ger alltså mest korn, men Goldthorpe ger jämnast skörd."
+     "s": 471.7,
+     "e": 475.36,
+     "text": "Archer ger mest korn, men Goldthorpe ger jämnast skörd."
     },
     {
-     "s": 484.52,
-     "e": 490.4,
+     "s": 477.86,
+     "e": 483.66,
      "text": "Gosset fortsätter med kornet i flera år, och Archer ger mer än Goldthorpe i medel varje år."
     },
     {
-     "s": 491.2,
-     "e": 495.8,
+     "s": 484.46,
+     "e": 489.02,
      "text": "Men skörden skiljer sig mycket från gård till gård, och Gosset har nästan alltid bara"
     },
     {
-     "s": 495.84,
-     "e": 497.54,
+     "s": 489.06,
+     "e": 490.74,
      "text": "några få gårdar att räkna på."
     },
     {
-     "s": 498.64,
-     "e": 501.62,
+     "s": 491.84,
+     "e": 494.84,
      "text": "Därför tar han fram egna metoder för små stickprov."
     },
     {
-     "s": 502.76,
-     "e": 506.98,
+     "s": 495.88,
+     "e": 500.26,
      "text": "Men Guinness vill inte att andra bryggerier ska få veta vad bryggeriet håller på med."
     },
     {
-     "s": 507.78,
-     "e": 512.94,
+     "s": 501.06,
+     "e": 506.14,
      "text": "Så när Gosset ger ut sina metoder år nittonhundraåtta, skriver han under namnet Student."
     },
     {
-     "s": 513.74,
-     "e": 519.18,
+     "s": 506.94,
+     "e": 512.3,
      "text": "Hans metoder används än i dag, till exempel när man provar en ny medicin på några få personer."
     },
     {
-     "s": 521.68,
-     "e": 522.68,
+     "s": 514.8,
+     "e": 515.86,
      "text": "Nu är det din tur."
     },
     {
-     "s": 523.44,
-     "e": 528.14,
+     "s": 516.66,
+     "e": 521.46,
      "text": "En ny sort korn sås på fem fält, och det är alla fält med den nya sorten."
     },
     {
-     "s": 528.94,
-     "e": 533.3,
+     "s": 522.26,
+     "e": 526.6,
      "text": "Skördarna blir hundrafyrtiofyra, hundrafyrtioåtta, hundrafemtio,"
     },
     {
-     "s": 533.6,
-     "e": 536.3,
+     "s": 526.88,
+     "e": 529.5,
      "text": "hundrafemtiotvå och hundrafemtiosex stone."
     },
     {
-     "s": 537.1,
-     "e": 540.96,
+     "s": 530.3,
+     "e": 534.12,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 541.76,
-     "e": 543.9,
+     "s": 534.92,
+     "e": 537.02,
      "text": "Först: Vad är medelvärdet?"
     },
     {
-     "s": 544.7,
-     "e": 547.32,
+     "s": 537.82,
+     "e": 540.54,
      "text": "Sen: Vad är standardavvikelsen sigma?"
     }
    ]
