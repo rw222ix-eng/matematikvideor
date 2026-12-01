@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-01T16:30:46.517Z",
+ "byggd": "2026-12-01T17:17:41.442Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -59747,7 +59747,7 @@
     "Matematik 2a": 4,
     "Matematik 2c": 5
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-17-normalfordelning-v2/ma2a-17-normalfordelning-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-17-normalfordelning-v3/ma2a-17-normalfordelning-1080p.mp4",
    "moment": "Normalfördelning",
    "kortnamn": "Normalfördelning",
    "bygger": [
@@ -59777,93 +59777,93 @@
    ],
    "beskrivning": "År 1846 i Bryssel har astronomen Adolphe Quetelet en tabell med bröstmåttet på 5 738 skotska soldater. Staplarna liknar astronomernas kurva för mätfel. Stämmer kurvan med soldaterna? Vi lär oss normalfördelningen, ytan under kurvan och formelbladets figur med μ och σ, räknar ut hur många soldater som borde ha ett visst bröstmått och jämför med Quetelets tabell.",
    "youtube": null,
-   "langd": 483,
+   "langd": 448,
    "omslag": "omslag/ma2a-17-normalfordelning.jpg?v=0c29ac75",
    "omslagRen": "omslag/ma2a-17-normalfordelning-ren.jpg?v=6c62b644",
    "omslagStor": null,
    "repliker": [
     {
      "t": 9,
-     "text": "Det är år artonhundrafyrtiosex, i Bryssel i Belgien. Adolphe Quetelet är astronom och chef för stjärnobservatoriet i staden, och på nätterna mäter han var stjärnorna står på himlen. Han mäter samma stjärna många gånger, och varje gång blir det lite olika."
+     "text": "Det är år artonhundrafyrtiosex, i Bryssel i Belgien. Adolphe Quetelet är astronom och chef för stjärnobservatoriet i staden. På nätterna mäter han var stjärnorna står på himlen. Han mäter samma stjärna många gånger, och varje gång blir det lite olika."
     },
     {
      "t": 28,
-     "text": "Mätningarna hamnar tätt kring ett mittvärde, så de flesta ligger nära och bara några få hamnar långt ifrån. Astronomerna vet att mätfelen följer en kurva som ser ut som en kyrkklocka, och mitt i kurvan ligger medelvärdet av mätningarna."
+     "text": "Mätningarna hamnar tätt kring ett mittvärde. De flesta ligger nära, och bara några få hamnar långt ifrån. Astronomerna vet att mätfelen följer en kurva som ser ut som en kyrkklocka. Mitt i kurvan ligger medelvärdet av mätningarna."
     },
     {
      "t": 44,
-     "text": "Men nu har Quetelet en helt annan tabell framför sig. Den kommer från Skottland, och där står bröstmåttet på femtusen sjuhundratrettioåtta soldater. Bröstmåttet är hur långt det är runt bröstet. Måtten står i tum, men vi räknar om dem till centimeter, och då är medelvärdet ungefär hundraett centimeter."
+     "text": "Men nu har Quetelet en helt annan tabell framför sig. Den kommer från Skottland, och där står bröstmåttet på femtusen sjuhundratrettioåtta soldater. Bröstmåttet är hur långt det är runt bröstet. Medelvärdet är ungefär hundraett centimeter."
     },
     {
-     "t": 66,
-     "text": "Quetelet ritar soldaterna som staplar. De flesta har ett bröstmått nära medelvärdet, och ju längre bort från medelvärdet man kommer, desto färre soldater blir det. Staplarna liknar ju astronomens kurva. Följer bröstmåtten samma kurva som mätfelen? Kurvan säger hur många soldater som borde ha ett visst mått, så det vi vill veta är om den stämmer med soldaterna i tabellen."
+     "t": 62,
+     "text": "Quetelet ritar soldaterna som staplar. De flesta har ett bröstmått nära medelvärdet. Ju längre bort från medelvärdet man kommer, desto färre soldater blir det. Staplarna liknar astronomens kurva. Följer bröstmåtten samma kurva som mätfelen? Kurvan säger hur många soldater som borde ha ett visst mått. Vi vill veta om den stämmer med soldaterna i tabellen."
     },
     {
-     "t": 94,
-     "text": "En sådan kurva kallas en normalfördelning. Tänk dig att vi gör staplarna smalare och smalare, så blir toppen av staplarna till slut en mjuk kurva. Kurvan är högst vid medelvärdet, och den är likadan på båda sidorna, som en spegelbild."
+     "t": 89,
+     "text": "Tänk dig att vi gör staplarna smalare och smalare. Till slut blir toppen av staplarna en mjuk kurva. Kurvan är högst vid medelvärdet, och den är likadan på båda sidorna, som en spegelbild. En sådan kurva kallas en normalfördelning."
     },
     {
-     "t": 111,
-     "text": "Alla femtusen sjuhundratrettioåtta soldater finns under kurvan, alltså hundra procent. Ytan under kurvan visar hur många som har ett visst mått. Andelen soldater mellan två mått är lika stor som andelen av ytan mellan måtten, så en stor yta betyder många soldater."
+     "t": 106,
+     "text": "Alla femtusen sjuhundratrettioåtta soldater finns under kurvan, alltså hundra procent. Ytan under kurvan visar hur många som har ett visst mått. Andelen soldater mellan två mått är lika stor som andelen av ytan mellan måtten. En stor yta betyder många soldater."
     },
     {
-     "t": 132,
-     "text": "Kurvan är symmetrisk kring medelvärdet, och därför har hälften av soldaterna ett bröstmått under medelvärdet och hälften över. I en normalfördelning är medelvärdet och medianen alltså samma tal, här hundraett centimeter."
+     "t": 126,
+     "text": "Kurvan är likadan på båda sidorna om medelvärdet. Därför har hälften av soldaterna ett bröstmått under medelvärdet, och hälften över. Medelvärdet är alltså också medianen, här hundraett centimeter."
     },
     {
-     "t": 148,
-     "text": "Hur bred kurvan är beror på spridningen, och spridningen mäter vi med standardavvikelsen. Standardavvikelsen säger hur långt från medelvärdet måtten ligger i genomsnitt, och för soldaterna är standardavvikelsen ungefär fem centimeter."
+     "t": 141,
+     "text": "Hur bred kurvan är beror på spridningen, och spridningen mäter vi med standardavvikelsen. Den säger hur långt från medelvärdet måtten ligger i genomsnitt. För soldaterna är standardavvikelsen ungefär fem centimeter."
     },
     {
-     "t": 164,
-     "text": "Nu tar vi fram formelbladet, för där finns en figur som heter normalfördelning, och den ska vi använda som mall. Mitt under kurvan står den grekiska bokstaven my. My betyder medelvärdet, och den grekiska bokstaven sigma betyder standardavvikelsen."
+     "t": 157,
+     "text": "Nu tar vi fram formelbladet. Där finns en figur som heter normalfördelning, och den ska vi använda som mall. Mitt under kurvan står den grekiska bokstaven my, och my betyder medelvärdet. Den grekiska bokstaven sigma betyder standardavvikelsen."
     },
     {
-     "t": 183,
-     "text": "Under figuren står my plus sigma och my minus sigma. Det betyder medelvärdet plus en standardavvikelse och medelvärdet minus en standardavvikelse. Mellan strecken står hur stor andel av ytan som ligger där. Mellan my och my plus sigma ligger till exempel trettiofyra komma ett procent."
+     "t": 176,
+     "text": "Under figuren står my plus sigma och my minus sigma. Det betyder medelvärdet plus en standardavvikelse, och medelvärdet minus en standardavvikelse. Mellan strecken står hur stor andel av ytan som ligger där. Mellan my och my plus sigma ligger till exempel trettiofyra komma ett procent."
     },
     {
-     "t": 205,
-     "text": "Vi ritar samma figur med soldaternas tal, där my är hundraett och sigma är fem. Vad blir då my plus sigma? Det är hundraett plus fem, alltså hundrasex. Och my minus sigma är hundraett minus fem, så där står nittiosex. Ett steg längre ut står my plus två sigma. Två standardavvikelser är två gånger fem, och det är tio, så my plus två sigma blir hundraelva. På samma sätt blir my minus två sigma nittioett."
+     "t": 198,
+     "text": "Vi ritar samma figur med soldaternas tal, där my är hundraett och sigma är fem. Vad blir då my plus sigma? Hundraett plus fem, alltså hundrasex. Och my minus sigma är hundraett minus fem, nittiosex. Ett steg längre ut står my plus två sigma. Två gånger fem är tio, så my plus två sigma blir hundraelva. På samma sätt blir my minus två sigma nittioett."
     },
     {
-     "t": 240,
-     "text": "Hur många procent av soldaterna har ett bröstmått mellan nittiosex och hundrasex centimeter? Det är ju de två bitarna i mitten, så du lägger ihop dem. Trettiofyra komma ett plus trettiofyra komma ett är sextioåtta komma två. Alltså har sextioåtta komma två procent av soldaterna ett bröstmått mellan nittiosex och hundrasex centimeter, och det är ungefär två av tre."
+     "t": 228,
+     "text": "Hur många procent av soldaterna har ett bröstmått mellan nittiosex och hundrasex centimeter? Det är de två bitarna i mitten, så du lägger ihop dem. Trettiofyra komma ett plus trettiofyra komma ett är sextioåtta komma två. Sextioåtta komma två procent av soldaterna har ett bröstmått där. Ungefär två av tre."
     },
     {
-     "t": 265,
-     "text": "Hur många soldater är det? Då räknar du sextioåtta komma två procent av femtusen sjuhundratrettioåtta. Procent betyder hundradelar, så sextioåtta komma två procent är noll komma sex åtta två. Vi multiplicerar noll komma sex åtta två gånger femtusen sjuhundratrettioåtta på räknaren, och då får vi ungefär tretusen niohundra. Kurvan säger alltså att ungefär tretusen niohundra soldater borde ha ett bröstmått mellan nittiosex och hundrasex centimeter."
+     "t": 250,
+     "text": "Hur många soldater är det? Då räknar du sextioåtta komma två procent av femtusen sjuhundratrettioåtta. Procent betyder hundradelar, så sextioåtta komma två procent är noll komma sex åtta två. Noll komma sex åtta två gånger femtusen sjuhundratrettioåtta tar vi på räknaren. Det blir ungefär tretusen niohundra soldater."
     },
     {
-     "t": 299,
-     "text": "Men stämmer det med Quetelets tabell? I tabellen räknar vi soldaterna mellan nittiosex och hundrasex centimeter, och de är ungefär tretusen åttahundra. Kurvan sa ungefär tretusen niohundra. Det är nästan samma."
+     "t": 275,
+     "text": "Men stämmer det med Quetelets tabell? I tabellen räknar vi soldaterna mellan nittiosex och hundrasex centimeter. De är ungefär tretusen åttahundra. Kurvan sa ungefär tretusen niohundra. Nästan samma."
     },
     {
-     "t": 315,
-     "text": "Nu går vi ett steg längre ut, till mellan nittioett och hundraelva centimeter. Till de sextioåtta komma två procenten lägger du de två bitarna med tretton komma sex procent. Sextioåtta komma två plus tretton komma sex är åttioett komma åtta, och åttioett komma åtta plus tretton komma sex är nittiofem komma fyra. Kurvan säger alltså att nittiofem komma fyra procent av soldaterna har ett bröstmått mellan nittioett och hundraelva centimeter. I tabellen är det nittiofem komma tre procent, så det är nästan exakt samma."
+     "t": 291,
+     "text": "Nu går vi ett steg längre ut, till mellan nittioett och hundraelva centimeter. Till de sextioåtta komma två procenten lägger du de två bitarna med tretton komma sex procent. Sextioåtta komma två plus tretton komma sex är åttioett komma åtta. Plus tretton komma sex igen blir nittiofem komma fyra. Kurvan säger alltså att nittiofem komma fyra procent av soldaterna har ett bröstmått där. I tabellen är det nittiofem komma tre procent. Nästan exakt samma."
+    },
+    {
+     "t": 323,
+     "text": "Hur många har ett bröstmått över hundraelva centimeter? Det är biten längst ut till höger på formelbladet, och där står två komma tre procent. Två komma tre procent är noll komma noll två tre. Noll komma noll två tre gånger femtusen sjuhundratrettioåtta är ungefär hundratrettio. Ungefär hundratrettio soldater har alltså ett bröstmått över hundraelva centimeter."
     },
     {
      "t": 349,
-     "text": "Hur många har ett bröstmått över hundraelva centimeter? Det är biten längst ut till höger på formelbladet, och där står två komma tre procent. Två komma tre procent är noll komma noll två tre, och noll komma noll två tre gånger femtusen sjuhundratrettioåtta är ungefär hundratrettio. Kurvan säger alltså att ungefär hundratrettio soldater har ett bröstmått över hundraelva centimeter."
+     "text": "Men en sak är lätt att missa. Kurvan fortsätter åt båda hållen och når aldrig riktigt ner till axeln. Ändå har ingen soldat ett bröstmått på femtio eller hundrafemtio centimeter. Kurvan är en modell. Den stämmer bra nära mitten, men längst ut i kanterna ska vi inte lita på den."
     },
     {
-     "t": 378,
-     "text": "Men det finns en sak som är lätt att missa. Kurvan fortsätter åt båda hållen och når aldrig riktigt ner till axeln. Ändå har ingen soldat ett bröstmått på femtio eller hundrafemtio centimeter. Kurvan är en modell, som stämmer bra nära mitten, men längst ut i kanterna ska vi inte lita på den."
-    },
-    {
-     "t": 399,
+     "t": 370,
      "text": "En normalfördelning bestäms alltså av två tal. My säger var kurvans topp ligger, och sigma säger hur bred kurvan är. Med ett större sigma blir kurvan lägre och bredare, för då är måtten mer utspridda. Men ytan under kurvan är alltid hundra procent."
     },
     {
-     "t": 420,
-     "text": "Quetelet skriver om soldaterna i en bok med brev till en hertig i Tyskland, som han en gång var lärare åt. Han tror att naturen siktar på en medelmänniska, och han skriver att alla vi andra är som mätfel kring henne."
+     "t": 391,
+     "text": "Quetelet skriver om soldaterna i en bok. Han tror att naturen siktar på en medelmänniska, och att alla vi andra är som mätfel kring henne."
     },
     {
-     "t": 435,
+     "t": 401,
      "text": "Quetelet fortsätter att mäta människor hela livet. Han räknar till exempel ut vikten delat med längden i kvadrat, och det talet kallas i dag BMI. Och när skolsköterskan jämför din längd med en kurva, så är det en normalfördelning hon använder."
     },
     {
-     "t": 454,
+     "t": 420,
      "text": "Nu är det din tur. I ett annat regemente finns tusen soldater. Deras bröstmått är normalfördelade med medelvärdet hundra centimeter och standardavvikelsen fyra centimeter. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: Hur många procent av soldaterna har ett bröstmått mellan hundra och hundraåtta centimeter? Sen: Hur många soldater är det?"
     }
    ],
@@ -59879,78 +59879,78 @@
      "typ": "historia"
     },
     {
-     "t": 94,
+     "t": 102,
      "rubrik": "Normalfördelningen",
      "typ": "matte"
     },
     {
-     "t": 111,
+     "t": 106,
      "rubrik": "Ytan under kurvan",
      "typ": "matte"
     },
     {
-     "t": 132,
+     "t": 126,
      "rubrik": "Medelvärde och median",
      "typ": "matte"
     },
     {
-     "t": 148,
+     "t": 141,
      "rubrik": "Standardavvikelsen",
      "typ": "matte"
     },
     {
-     "t": 164,
+     "t": 157,
      "rubrik": "Formelbladet: μ och σ",
      "typ": "matte"
     },
     {
-     "t": 205,
+     "t": 198,
      "rubrik": "Soldaternas tal i figuren",
      "typ": "matte"
     },
     {
-     "t": 240,
+     "t": 228,
      "rubrik": "Mellan 96 och 106 cm",
      "typ": "matte"
     },
     {
-     "t": 299,
+     "t": 275,
      "rubrik": "Kurvan mot tabellen",
      "typ": "matte"
     },
     {
-     "t": 315,
+     "t": 291,
      "rubrik": "Mellan 91 och 111 cm",
      "typ": "matte"
     },
     {
-     "t": 349,
+     "t": 323,
      "rubrik": "Över 111 cm",
      "typ": "matte"
     },
     {
-     "t": 378,
+     "t": 349,
      "rubrik": "Kurvan är en modell",
      "typ": "matte"
     },
     {
-     "t": 399,
+     "t": 370,
      "rubrik": "μ och σ bestämmer kurvan",
      "typ": "matte"
     },
     {
-     "t": 420,
+     "t": 391,
      "rubrik": "Medelmänniskan och BMI",
      "typ": "historia"
     },
     {
-     "t": 454,
+     "t": 420,
      "rubrik": "1 000 soldater, μ = 100 och σ = 4",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 454,
+    "notisFran": 420,
     "fraga": "I ett annat regemente finns 1 000 soldater. Deras bröstmått är normalfördelade med medelvärdet 100 centimeter och standardavvikelsen 4 centimeter. Du ska svara på två frågor.",
     "passFraga": "I ett regemente finns 1 000 soldater. Deras bröstmått är normalfördelade med medelvärdet 100 centimeter och standardavvikelsen 4 centimeter. Du ska svara på två frågor.",
     "slut": [
@@ -60029,7 +60029,7 @@
     ],
     "ledtrad": {
      "text": "Rita formelbladets figur med regementets tal: μ = 100 och σ = 4. Då är μ + σ = 104 och μ + 2σ = 108. Lägg ihop bitarna mellan 100 och 108.",
-     "t": 315
+     "t": 291
     },
     "losning": [
      "μ = 100 och σ = 4, så μ + σ = 104 och μ + 2σ = 108.",
@@ -60041,517 +60041,492 @@
    "undertext": [
     {
      "s": 9.5,
-     "e": 13.26,
+     "e": 13.22,
      "text": "Det är år artonhundrafyrtiosex, i Bryssel i Belgien."
     },
     {
-     "s": 14.06,
-     "e": 18.3,
-     "text": "Adolphe Quetelet är astronom och chef för stjärnobservatoriet i staden,"
+     "s": 14.02,
+     "e": 18.18,
+     "text": "Adolphe Quetelet är astronom och chef för stjärnobservatoriet i staden."
     },
     {
-     "s": 18.76,
-     "e": 21.5,
-     "text": "och på nätterna mäter han var stjärnorna står på himlen."
+     "s": 18.98,
+     "e": 21.62,
+     "text": "På nätterna mäter han var stjärnorna står på himlen."
     },
     {
-     "s": 22.3,
-     "e": 27.06,
+     "s": 22.42,
+     "e": 27.22,
      "text": "Han mäter samma stjärna många gånger, och varje gång blir det lite olika."
     },
     {
-     "s": 28.16,
-     "e": 33.08,
-     "text": "Mätningarna hamnar tätt kring ett mittvärde, så de flesta ligger nära och bara några"
+     "s": 28.32,
+     "e": 30.58,
+     "text": "Mätningarna hamnar tätt kring ett mittvärde."
     },
     {
-     "s": 33.26,
-     "e": 34.78,
-     "text": "få hamnar långt ifrån."
+     "s": 31.38,
+     "e": 35.06,
+     "text": "De flesta ligger nära, och bara några få hamnar långt ifrån."
     },
     {
-     "s": 35.58,
-     "e": 39.96,
-     "text": "Astronomerna vet att mätfelen följer en kurva som ser ut som en kyrkklocka,"
+     "s": 35.86,
+     "e": 40.32,
+     "text": "Astronomerna vet att mätfelen följer en kurva som ser ut som en kyrkklocka."
     },
     {
-     "s": 40.44,
-     "e": 43.28,
-     "text": "och mitt i kurvan ligger medelvärdet av mätningarna."
+     "s": 41.12,
+     "e": 43.78,
+     "text": "Mitt i kurvan ligger medelvärdet av mätningarna."
     },
     {
-     "s": 44.38,
-     "e": 47.38,
+     "s": 44.88,
+     "e": 47.7,
      "text": "Men nu har Quetelet en helt annan tabell framför sig."
     },
     {
-     "s": 48.18,
-     "e": 54.4,
+     "s": 48.5,
+     "e": 54.56,
      "text": "Den kommer från Skottland, och där står bröstmåttet på femtusen sjuhundratrettioåtta soldater."
     },
     {
-     "s": 55.2,
+     "s": 55.36,
      "e": 57.68,
      "text": "Bröstmåttet är hur långt det är runt bröstet."
     },
     {
      "s": 58.48,
-     "e": 65.22,
-     "text": "Måtten står i tum, men vi räknar om dem till centimeter, och då är medelvärdet ungefär hundraett centimeter."
+     "e": 60.96,
+     "text": "Medelvärdet är ungefär hundraett centimeter."
     },
     {
-     "s": 66.32,
-     "e": 68.74,
+     "s": 62.06,
+     "e": 64.4,
      "text": "Quetelet ritar soldaterna som staplar."
     },
     {
-     "s": 69.54,
-     "e": 74.3,
-     "text": "De flesta har ett bröstmått nära medelvärdet, och ju längre bort från medelvärdet man"
+     "s": 65.2,
+     "e": 67.88,
+     "text": "De flesta har ett bröstmått nära medelvärdet."
     },
     {
-     "s": 74.36,
-     "e": 76.62,
-     "text": "kommer, desto färre soldater blir det."
+     "s": 68.68,
+     "e": 72.6,
+     "text": "Ju längre bort från medelvärdet man kommer, desto färre soldater blir det."
     },
     {
-     "s": 77.42,
-     "e": 79.76,
-     "text": "Staplarna liknar ju astronomens kurva."
+     "s": 73.4,
+     "e": 75.6,
+     "text": "Staplarna liknar astronomens kurva."
     },
     {
-     "s": 80.56,
-     "e": 83.46,
+     "s": 76.4,
+     "e": 79.1,
      "text": "Följer bröstmåtten samma kurva som mätfelen?"
     },
     {
-     "s": 84.26,
-     "e": 87.8,
-     "text": "Kurvan säger hur många soldater som borde ha ett visst mått,"
+     "s": 79.9,
+     "e": 83.26,
+     "text": "Kurvan säger hur många soldater som borde ha ett visst mått."
     },
     {
-     "s": 88.24,
-     "e": 91.68,
-     "text": "så det vi vill veta är om den stämmer med soldaterna i tabellen."
+     "s": 84.06,
+     "e": 86.86,
+     "text": "Vi vill veta om den stämmer med soldaterna i tabellen."
     },
     {
-     "s": 94.18,
-     "e": 96.94,
-     "text": "En sådan kurva kallas en normalfördelning."
+     "s": 89.36,
+     "e": 92.1,
+     "text": "Tänk dig att vi gör staplarna smalare och smalare."
     },
     {
-     "s": 97.74,
-     "e": 102.74,
-     "text": "Tänk dig att vi gör staplarna smalare och smalare, så blir toppen av staplarna till slut"
+     "s": 92.9,
+     "e": 95.76,
+     "text": "Till slut blir toppen av staplarna en mjuk kurva."
     },
     {
-     "s": 102.8,
-     "e": 103.98,
-     "text": "en mjuk kurva."
-    },
-    {
-     "s": 104.78,
-     "e": 108.9,
+     "s": 96.56,
+     "e": 100.72,
      "text": "Kurvan är högst vid medelvärdet, och den är likadan på båda sidorna,"
     },
     {
-     "s": 109.22,
-     "e": 110.22,
+     "s": 101.12,
+     "e": 102.12,
      "text": "som en spegelbild."
     },
     {
-     "s": 111.3,
-     "e": 115.56,
+     "s": 102.82,
+     "e": 105.26,
+     "text": "En sådan kurva kallas en normalfördelning."
+    },
+    {
+     "s": 106.36,
+     "e": 110.46,
      "text": "Alla femtusen sjuhundratrettioåtta soldater finns under kurvan,"
     },
     {
-     "s": 115.96,
-     "e": 117.28,
+     "s": 110.9,
+     "e": 112.22,
      "text": "alltså hundra procent."
     },
     {
-     "s": 118.14,
-     "e": 121.66,
+     "s": 113.02,
+     "e": 116.42,
      "text": "Ytan under kurvan visar hur många som har ett visst mått."
     },
     {
-     "s": 122.46,
-     "e": 127.82,
-     "text": "Andelen soldater mellan två mått är lika stor som andelen av ytan mellan måtten,"
+     "s": 117.22,
+     "e": 122.52,
+     "text": "Andelen soldater mellan två mått är lika stor som andelen av ytan mellan måtten."
     },
     {
-     "s": 128.28,
-     "e": 130.9,
-     "text": "så en stor yta betyder många soldater."
+     "s": 123.32,
+     "e": 125.8,
+     "text": "En stor yta betyder många soldater."
     },
     {
-     "s": 132,
-     "e": 137.66,
-     "text": "Kurvan är symmetrisk kring medelvärdet, och därför har hälften av soldaterna ett bröstmått"
+     "s": 126.9,
+     "e": 130.12,
+     "text": "Kurvan är likadan på båda sidorna om medelvärdet."
     },
     {
-     "s": 137.78,
-     "e": 140.02,
-     "text": "under medelvärdet och hälften över."
+     "s": 130.92,
+     "e": 134.52,
+     "text": "Därför har hälften av soldaterna ett bröstmått under medelvärdet,"
     },
     {
-     "s": 140.82,
-     "e": 144.94,
-     "text": "I en normalfördelning är medelvärdet och medianen alltså samma tal,"
+     "s": 134.88,
+     "e": 135.88,
+     "text": "och hälften över."
     },
     {
-     "s": 145.3,
-     "e": 146.94,
-     "text": "här hundraett centimeter."
+     "s": 136.68,
+     "e": 140.84,
+     "text": "Medelvärdet är alltså också medianen, här hundraett centimeter."
     },
     {
-     "s": 148.04,
-     "e": 153.88,
+     "s": 141.94,
+     "e": 147.46,
      "text": "Hur bred kurvan är beror på spridningen, och spridningen mäter vi med standardavvikelsen."
     },
     {
-     "s": 154.68,
-     "e": 159.32,
-     "text": "Standardavvikelsen säger hur långt från medelvärdet måtten ligger i genomsnitt,"
+     "s": 148.26,
+     "e": 151.96,
+     "text": "Den säger hur långt från medelvärdet måtten ligger i genomsnitt."
     },
     {
-     "s": 159.82,
-     "e": 163.7,
-     "text": "och för soldaterna är standardavvikelsen ungefär fem centimeter."
+     "s": 152.76,
+     "e": 156.5,
+     "text": "För soldaterna är standardavvikelsen ungefär fem centimeter."
     },
     {
-     "s": 164.8,
-     "e": 169.8,
-     "text": "Nu tar vi fram formelbladet, för där finns en figur som heter normalfördelning,"
+     "s": 157.6,
+     "e": 159.24,
+     "text": "Nu tar vi fram formelbladet."
     },
     {
-     "s": 170.1,
-     "e": 171.8,
-     "text": "och den ska vi använda som mall."
+     "s": 160.04,
+     "e": 164.62,
+     "text": "Där finns en figur som heter normalfördelning, och den ska vi använda som mall."
     },
     {
-     "s": 172.6,
-     "e": 176.08,
-     "text": "Mitt under kurvan står den grekiska bokstaven my."
+     "s": 165.42,
+     "e": 170.84,
+     "text": "Mitt under kurvan står den grekiska bokstaven my, och my betyder medelvärdet."
     },
     {
-     "s": 176.88,
-     "e": 182.7,
-     "text": "My betyder medelvärdet, och den grekiska bokstaven sigma betyder standardavvikelsen."
+     "s": 171.64,
+     "e": 175.06,
+     "text": "Den grekiska bokstaven sigma betyder standardavvikelsen."
     },
     {
-     "s": 183.8,
-     "e": 188.1,
+     "s": 176.16,
+     "e": 180.58,
      "text": "Under figuren står my plus sigma och my minus sigma."
     },
     {
-     "s": 188.9,
-     "e": 194.84,
-     "text": "Det betyder medelvärdet plus en standardavvikelse och medelvärdet minus en standardavvikelse."
+     "s": 181.38,
+     "e": 187.64,
+     "text": "Det betyder medelvärdet plus en standardavvikelse, och medelvärdet minus en standardavvikelse."
     },
     {
-     "s": 195.64,
-     "e": 199.16,
+     "s": 188.44,
+     "e": 191.96,
      "text": "Mellan strecken står hur stor andel av ytan som ligger där."
     },
     {
-     "s": 199.96,
-     "e": 204.8,
+     "s": 192.76,
+     "e": 197.44,
      "text": "Mellan my och my plus sigma ligger till exempel trettiofyra komma ett procent."
     },
     {
-     "s": 205.9,
-     "e": 211.18,
+     "s": 198.54,
+     "e": 203.46,
      "text": "Vi ritar samma figur med soldaternas tal, där my är hundraett och sigma är fem."
     },
     {
-     "s": 211.98,
-     "e": 213.78,
+     "s": 204.26,
+     "e": 205.86,
      "text": "Vad blir då my plus sigma?"
     },
     {
-     "s": 214.58,
-     "e": 217.78,
-     "text": "Det är hundraett plus fem, alltså hundrasex."
+     "s": 206.66,
+     "e": 209.48,
+     "text": "Hundraett plus fem, alltså hundrasex."
     },
     {
-     "s": 218.58,
-     "e": 223.46,
-     "text": "Och my minus sigma är hundraett minus fem, så där står nittiosex."
+     "s": 210.28,
+     "e": 214.34,
+     "text": "Och my minus sigma är hundraett minus fem, nittiosex."
     },
     {
-     "s": 224.26,
-     "e": 227.36,
+     "s": 215.14,
+     "e": 218.12,
      "text": "Ett steg längre ut står my plus två sigma."
     },
     {
-     "s": 228.16,
-     "e": 235.08,
-     "text": "Två standardavvikelser är två gånger fem, och det är tio, så my plus två sigma blir hundraelva."
+     "s": 218.92,
+     "e": 223.42,
+     "text": "Två gånger fem är tio, så my plus två sigma blir hundraelva."
     },
     {
-     "s": 235.88,
-     "e": 239.36,
+     "s": 224.22,
+     "e": 227.62,
      "text": "På samma sätt blir my minus två sigma nittioett."
     },
     {
-     "s": 240.46,
-     "e": 245.98,
+     "s": 228.72,
+     "e": 233.86,
      "text": "Hur många procent av soldaterna har ett bröstmått mellan nittiosex och hundrasex centimeter?"
     },
     {
-     "s": 247.38,
-     "e": 250.22,
-     "text": "Det är ju de två bitarna i mitten, så du lägger ihop dem."
+     "s": 235.32,
+     "e": 238.12,
+     "text": "Det är de två bitarna i mitten, så du lägger ihop dem."
     },
     {
-     "s": 251.02,
-     "e": 255.44,
+     "s": 238.92,
+     "e": 243.16,
      "text": "Trettiofyra komma ett plus trettiofyra komma ett är sextioåtta komma två."
     },
     {
-     "s": 256.24,
-     "e": 261.26,
-     "text": "Alltså har sextioåtta komma två procent av soldaterna ett bröstmått mellan nittiosex"
+     "s": 243.96,
+     "e": 247.32,
+     "text": "Sextioåtta komma två procent av soldaterna har ett bröstmått där."
     },
     {
-     "s": 261.3,
-     "e": 264.86,
-     "text": "och hundrasex centimeter, och det är ungefär två av tre."
+     "s": 248.12,
+     "e": 249.56,
+     "text": "Ungefär två av tre."
     },
     {
-     "s": 265.96,
-     "e": 267.14,
+     "s": 250.66,
+     "e": 251.82,
      "text": "Hur många soldater är det?"
     },
     {
-     "s": 267.94,
-     "e": 273,
+     "s": 252.62,
+     "e": 257.52,
      "text": "Då räknar du sextioåtta komma två procent av femtusen sjuhundratrettioåtta."
     },
     {
-     "s": 273.8,
-     "e": 280.12,
+     "s": 258.32,
+     "e": 264.5,
      "text": "Procent betyder hundradelar, så sextioåtta komma två procent är noll komma sex åtta två."
     },
     {
-     "s": 280.92,
-     "e": 286.4,
-     "text": "Vi multiplicerar noll komma sex åtta två gånger femtusen sjuhundratrettioåtta på räknaren,"
+     "s": 265.3,
+     "e": 270.26,
+     "text": "Noll komma sex åtta två gånger femtusen sjuhundratrettioåtta tar vi på räknaren."
     },
     {
-     "s": 286.66,
-     "e": 289.38,
-     "text": "och då får vi ungefär tretusen niohundra."
+     "s": 271.06,
+     "e": 274.1,
+     "text": "Det blir ungefär tretusen niohundra soldater."
     },
     {
-     "s": 290.18,
-     "e": 295.74,
-     "text": "Kurvan säger alltså att ungefär tretusen niohundra soldater borde ha ett bröstmått mellan"
-    },
-    {
-     "s": 295.84,
-     "e": 297.94,
-     "text": "nittiosex och hundrasex centimeter."
-    },
-    {
-     "s": 299.04,
-     "e": 300.98,
+     "s": 275.2,
+     "e": 277.22,
      "text": "Men stämmer det med Quetelets tabell?"
     },
     {
-     "s": 301.78,
-     "e": 306.06,
-     "text": "I tabellen räknar vi soldaterna mellan nittiosex och hundrasex centimeter,"
+     "s": 278.02,
+     "e": 282.16,
+     "text": "I tabellen räknar vi soldaterna mellan nittiosex och hundrasex centimeter."
     },
     {
-     "s": 306.34,
-     "e": 308.7,
-     "text": "och de är ungefär tretusen åttahundra."
+     "s": 282.96,
+     "e": 285.14,
+     "text": "De är ungefär tretusen åttahundra."
     },
     {
-     "s": 309.5,
-     "e": 311.92,
-     "text": "Kurvan sa ungefär tretusen niohundra."
+     "s": 285.94,
+     "e": 290.2,
+     "text": "Kurvan sa ungefär tretusen niohundra. Nästan samma."
     },
     {
-     "s": 312.9,
-     "e": 314.04,
-     "text": "Det är nästan samma."
-    },
-    {
-     "s": 315.14,
-     "e": 319.58,
+     "s": 291.3,
+     "e": 295.82,
      "text": "Nu går vi ett steg längre ut, till mellan nittioett och hundraelva centimeter."
     },
     {
-     "s": 320.38,
-     "e": 325.64,
+     "s": 296.62,
+     "e": 301.62,
      "text": "Till de sextioåtta komma två procenten lägger du de två bitarna med tretton komma sex procent."
     },
     {
-     "s": 326.44,
-     "e": 330.64,
-     "text": "Sextioåtta komma två plus tretton komma sex är åttioett komma åtta,"
+     "s": 302.42,
+     "e": 306.76,
+     "text": "Sextioåtta komma två plus tretton komma sex är åttioett komma åtta."
     },
     {
-     "s": 331.04,
-     "e": 335.48,
-     "text": "och åttioett komma åtta plus tretton komma sex är nittiofem komma fyra."
+     "s": 307.56,
+     "e": 310.98,
+     "text": "Plus tretton komma sex igen blir nittiofem komma fyra."
     },
     {
-     "s": 336.28,
-     "e": 340.88,
-     "text": "Kurvan säger alltså att nittiofem komma fyra procent av soldaterna har ett bröstmått"
+     "s": 311.78,
+     "e": 316.44,
+     "text": "Kurvan säger alltså att nittiofem komma fyra procent av soldaterna har ett bröstmått där."
     },
     {
-     "s": 340.96,
-     "e": 343.44,
-     "text": "mellan nittioett och hundraelva centimeter."
+     "s": 317.24,
+     "e": 319.78,
+     "text": "I tabellen är det nittiofem komma tre procent."
     },
     {
-     "s": 344.24,
-     "e": 348.58,
-     "text": "I tabellen är det nittiofem komma tre procent, så det är nästan exakt samma."
+     "s": 320.58,
+     "e": 321.94,
+     "text": "Nästan exakt samma."
     },
     {
-     "s": 349.68,
-     "e": 352.76,
+     "s": 323.04,
+     "e": 326.04,
      "text": "Hur många har ett bröstmått över hundraelva centimeter?"
     },
     {
-     "s": 354.1,
-     "e": 359.26,
+     "s": 327.34,
+     "e": 332.42,
      "text": "Det är biten längst ut till höger på formelbladet, och där står två komma tre procent."
     },
     {
-     "s": 360.06,
-     "e": 366.56,
-     "text": "Två komma tre procent är noll komma noll två tre, och noll komma noll två tre gånger"
+     "s": 333.22,
+     "e": 336.44,
+     "text": "Två komma tre procent är noll komma noll två tre."
     },
     {
-     "s": 366.64,
-     "e": 370.62,
-     "text": "femtusen sjuhundratrettioåtta är ungefär hundratrettio."
+     "s": 337.24,
+     "e": 342.76,
+     "text": "Noll komma noll två tre gånger femtusen sjuhundratrettioåtta är ungefär hundratrettio."
     },
     {
-     "s": 371.42,
-     "e": 377.32,
-     "text": "Kurvan säger alltså att ungefär hundratrettio soldater har ett bröstmått över hundraelva centimeter."
+     "s": 343.56,
+     "e": 348.3,
+     "text": "Ungefär hundratrettio soldater har alltså ett bröstmått över hundraelva centimeter."
     },
     {
-     "s": 378.62,
-     "e": 381.12,
-     "text": "Men det finns en sak som är lätt att missa."
+     "s": 349.5,
+     "e": 351.4,
+     "text": "Men en sak är lätt att missa."
     },
     {
-     "s": 381.92,
-     "e": 386.2,
+     "s": 352.2,
+     "e": 356.14,
      "text": "Kurvan fortsätter åt båda hållen och når aldrig riktigt ner till axeln."
     },
     {
-     "s": 387,
-     "e": 391.52,
+     "s": 356.94,
+     "e": 361.42,
      "text": "Ändå har ingen soldat ett bröstmått på femtio eller hundrafemtio centimeter."
     },
     {
-     "s": 392.32,
-     "e": 398.08,
-     "text": "Kurvan är en modell, som stämmer bra nära mitten, men längst ut i kanterna ska vi inte"
+     "s": 362.22,
+     "e": 363.52,
+     "text": "Kurvan är en modell."
     },
     {
-     "s": 398.12,
-     "e": 399.12,
-     "text": "lita på den."
+     "s": 364.32,
+     "e": 369.04,
+     "text": "Den stämmer bra nära mitten, men längst ut i kanterna ska vi inte lita på den."
     },
     {
-     "s": 399.9,
-     "e": 402.68,
+     "s": 370.14,
+     "e": 373.08,
      "text": "En normalfördelning bestäms alltså av två tal."
     },
     {
-     "s": 403.48,
-     "e": 408.24,
+     "s": 373.88,
+     "e": 378.8,
      "text": "My säger var kurvans topp ligger, och sigma säger hur bred kurvan är."
     },
     {
-     "s": 409.04,
-     "e": 414.1,
+     "s": 379.6,
+     "e": 384.76,
      "text": "Med ett större sigma blir kurvan lägre och bredare, för då är måtten mer utspridda."
     },
     {
-     "s": 414.9,
-     "e": 418.16,
+     "s": 385.56,
+     "e": 388.66,
      "text": "Men ytan under kurvan är alltid hundra procent."
     },
     {
-     "s": 420.66,
-     "e": 425.02,
-     "text": "Quetelet skriver om soldaterna i en bok med brev till en hertig i Tyskland,"
+     "s": 391.16,
+     "e": 393.48,
+     "text": "Quetelet skriver om soldaterna i en bok."
     },
     {
-     "s": 425.3,
-     "e": 426.7,
-     "text": "som han en gång var lärare åt."
+     "s": 394.28,
+     "e": 400.36,
+     "text": "Han tror att naturen siktar på en medelmänniska, och att alla vi andra är som mätfel kring henne."
     },
     {
-     "s": 427.5,
-     "e": 432.92,
-     "text": "Han tror att naturen siktar på en medelmänniska, och han skriver att alla vi andra är"
-    },
-    {
-     "s": 432.98,
-     "e": 434.5,
-     "text": "som mätfel kring henne."
-    },
-    {
-     "s": 435.6,
-     "e": 438.58,
+     "s": 401.46,
+     "e": 404.52,
      "text": "Quetelet fortsätter att mäta människor hela livet."
     },
     {
-     "s": 439.58,
-     "e": 443.14,
+     "s": 405.34,
+     "e": 408.9,
      "text": "Han räknar till exempel ut vikten delat med längden i kvadrat,"
     },
     {
-     "s": 443.56,
-     "e": 446.08,
+     "s": 409.26,
+     "e": 411.74,
      "text": "och det talet kallas i dag BMI."
     },
     {
-     "s": 446.88,
-     "e": 452.04,
+     "s": 412.54,
+     "e": 417.7,
      "text": "Och när skolsköterskan jämför din längd med en kurva, så är det en normalfördelning hon använder."
     },
     {
-     "s": 454.54,
-     "e": 455.54,
+     "s": 420.2,
+     "e": 421.2,
      "text": "Nu är det din tur."
     },
     {
-     "s": 456.2,
-     "e": 458.9,
+     "s": 421.98,
+     "e": 424.62,
      "text": "I ett annat regemente finns tusen soldater."
     },
     {
-     "s": 459.7,
-     "e": 466.54,
+     "s": 425.42,
+     "e": 432.2,
      "text": "Deras bröstmått är normalfördelade med medelvärdet hundra centimeter och standardavvikelsen fyra centimeter."
     },
     {
-     "s": 467.34,
-     "e": 471.22,
+     "s": 433,
+     "e": 436.8,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 472.02,
-     "e": 478.2,
+     "s": 437.6,
+     "e": 443.82,
      "text": "Först: Hur många procent av soldaterna har ett bröstmått mellan hundra och hundraåtta centimeter?"
     },
     {
-     "s": 479,
-     "e": 481.28,
+     "s": 444.62,
+     "e": 446.84,
      "text": "Sen: Hur många soldater är det?"
     }
    ]
