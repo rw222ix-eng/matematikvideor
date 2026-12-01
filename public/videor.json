@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-01T03:30:14.191Z",
+ "byggd": "2026-12-01T04:27:30.158Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -55299,7 +55299,7 @@
     "Matematik 2a": 3,
     "Matematik 2c": 2
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-11-storsta-och-minsta-varde-v3/ma2a-11-storsta-och-minsta-varde-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-11-storsta-och-minsta-varde-v4/ma2a-11-storsta-och-minsta-varde-1080p.mp4",
    "moment": "Största och minsta värde",
    "kortnamn": "Största och minsta värde",
    "bygger": [
@@ -55332,7 +55332,7 @@
    ],
    "beskrivning": "År 1636 skickar domaren Pierre de Fermat i Toulouse en metod till matematikerna i Paris. Hans första exempel är en sträcka som ska delas så att produkten av delarna blir så stor som möjligt. Vi skriver arean som en andragradsfunktion, hittar symmetrilinjen mitt emellan nollställena och räknar ut det största värdet. Sedan hittar vi ett minsta värde med pq-formeln när nollställen saknas, och bestämmer en konstant ur ett känt värde.",
    "youtube": null,
-   "langd": 609,
+   "langd": 594,
    "omslag": "omslag/ma2a-11-storsta-och-minsta-varde.jpg?v=1c09e974",
    "omslagRen": "omslag/ma2a-11-storsta-och-minsta-varde-ren.jpg?v=92b6fa44",
    "omslagStor": null,
@@ -55350,95 +55350,95 @@
      "text": "Matematikerna i Paris ber Fermat berätta hur han räknar. Så han skickar dem en text med en metod för att hitta det största och det minsta värdet. Hans första exempel är en sträcka som ska delas i två delar, och sen ska delarna multipliceras med varandra. Det man får när man multiplicerar kallas produkten. Var ska man dela sträckan, för att produkten ska bli så stor som möjligt?"
     },
     {
-     "t": 72,
-     "text": "Delar du nära ena änden, blir ju den ena delen pytteliten, och då blir produkten också liten. Men var någonstans blir den störst?"
+     "t": 73,
+     "text": "Delar du nära ena änden, blir den ena delen pytteliten, och då blir produkten också liten. Men var blir den störst?"
     },
     {
      "t": 83,
-     "text": "Säg att sträckan är tio centimeter lång, och kalla den ena delen för x. Hur lång är då den andra delen? Den är tio minus x, för tillsammans ska de bli tio. Fermat ritar delarna som sidorna i en rektangel, så produkten av delarna blir rektangelns area, alltså basen gånger höjden."
+     "text": "Säg att sträckan är tio centimeter lång, och kalla den ena delen för x. Hur lång är då den andra delen? Tio minus x, för tillsammans ska de bli tio. Fermat ritar delarna som sidorna i en rektangel. Då blir produkten av delarna rektangelns area, basen gånger höjden."
     },
     {
      "t": 105,
      "text": "Arean beror på var vi delar, alltså på x, så vi skriver arean som en funktion. A av x är lika med x gånger parentesen tio minus x. Vad blir arean om x är två? Då blir den andra delen åtta, och två gånger åtta är sexton. Om x är fyra, får du fyra gånger sex, och det är tjugofyra."
     },
     {
-     "t": 128,
-     "text": "Om x är sex, blir det sex gånger fyra, och det är också tjugofyra, precis som när x var fyra. Om x är åtta, blir det åtta gånger två, och då har du sexton igen. Värdena kommer alltså i par. Det syns tydligt när vi ritar punkterna i ett koordinatsystem."
+     "t": 129,
+     "text": "Om x är sex, blir det sex gånger fyra, och det är också tjugofyra. Om x är åtta, blir det åtta gånger två, och då har du sexton igen. Värdena kommer alltså i par. Det syns tydligt när vi ritar punkterna i ett koordinatsystem."
     },
     {
      "t": 146,
-     "text": "Punkterna går upp och sen ner igen, som en båge. Multiplicerar vi in x i parentesen, får vi tio X minus x i kvadrat. På formelbladet står andragradsfunktionen som y är lika med a X i kvadrat plus b X plus c. Talet a är det som står framför x i kvadrat, och här är a minus ett, för det står minus x i kvadrat. När a är negativt, öppnar sig grafen nedåt, och då har den en högsta punkt, som kallas maximipunkt."
+     "text": "Punkterna går upp och sen ner igen, som en båge. Multiplicerar vi in x i parentesen, får vi tio X minus x i kvadrat. På formelbladet står andragradsfunktionen som y är lika med a X i kvadrat plus b X plus c. Talet a står framför x i kvadrat, och här är a minus ett. När a är negativt, öppnar sig grafen nedåt, och då har den en högsta punkt. Den kallas maximipunkt."
     },
     {
      "t": 180,
-     "text": "Grafen till en andragradsfunktion kallas parabel, och den är symmetrisk. Det betyder att den ena halvan är som en spegelbild av den andra. Spegeln är en lodrät linje rakt genom maximipunkten, och den linjen kallas symmetrilinje. Det var därför värdena kom i par. Fyra och sex ligger ju lika långt från symmetrilinjen."
+     "text": "Grafen till en andragradsfunktion kallas parabel. Den ena halvan är som en spegelbild av den andra, och spegeln är en lodrät linje rakt genom maximipunkten. Den linjen kallas symmetrilinje. Det var därför värdena kom i par, för fyra och sex ligger lika långt från symmetrilinjen."
     },
     {
-     "t": 203,
-     "text": "Så var går symmetrilinjen? Den går mitt emellan nollställena. Nollställena är de x där funktionen är noll, alltså där parabeln skär x-axeln. Så då löser vi ekvationen x gånger parentesen tio minus x är lika med noll."
+     "t": 202,
+     "text": "Så var går symmetrilinjen? Mitt emellan de x där parabeln skär x-axeln. Där är funktionen noll, och de x kallas nollställen. Så vi löser ekvationen x gånger parentesen tio minus x är lika med noll."
     },
     {
-     "t": 221,
-     "text": "En produkt blir bara noll om ett av talen vi multiplicerar är noll. De talen kallas faktorer, och det här sättet att lösa ekvationen kallas nollproduktmetoden. Antingen är x noll, eller så är tio minus x noll, och det är det när x är tio. Det stämmer med sträckan också, för om vi delar i ena änden, blir den ena delen noll, och då blir arean noll."
+     "t": 218,
+     "text": "En produkt blir bara noll om något av talen vi multiplicerar är noll. De talen kallas faktorer, och sättet kallas nollproduktmetoden. Antingen är x noll, eller så är tio minus x noll, och det är det när x är tio. Det stämmer med sträckan också. Delar vi i ena änden, blir den ena delen noll, och då blir arean noll."
     },
     {
-     "t": 245,
-     "text": "Mitt emellan noll och tio ligger fem, och det kan du räkna ut som medelvärdet. Noll plus tio är tio, och tio delat med två är fem. Så symmetrilinjen är x är lika med fem. Det största värdet får vi när vi sätter in fem i funktionen. Fem gånger parentesen tio minus fem är fem gånger fem, alltså tjugofem."
+     "t": 241,
+     "text": "Mitt emellan noll och tio ligger fem. Noll plus tio är tio, och tio delat med två är fem. Så symmetrilinjen är x är lika med fem. Det största värdet får vi när vi sätter in fem i funktionen. Fem gånger parentesen tio minus fem är fem gånger fem, alltså tjugofem."
     },
     {
-     "t": 270,
-     "text": "Där är den, och det är precis Fermats svar. Sträckan ska delas mitt itu, och då blir rektangeln en kvadrat. Men maximipunkten och det största värdet är lätta att blanda ihop. Maximipunkten är en punkt, och den har två koordinater, fem och tjugofem. Det största värdet är bara y-värdet, alltså tjugofem."
+     "t": 262,
+     "text": "Det är precis Fermats svar. Sträckan ska delas mitt itu, och då blir rektangeln en kvadrat. Men maximipunkten och det största värdet är lätta att blanda ihop. Maximipunkten är en punkt med två koordinater, fem och tjugofem. Det största värdet är bara y-värdet, tjugofem."
     },
     {
-     "t": 293,
-     "text": "Ta nu samma sträcka igen och rita en kvadrat på varje del, och lägg sen ihop kvadraternas areor. Var ska vi dela den här gången, för att summan ska bli så liten som möjligt? Det här är det svåraste vi gör i dag, så vi tar ett steg i taget."
+     "t": 282,
+     "text": "Ta nu samma sträcka igen och rita en kvadrat på varje del. Sen lägger vi ihop kvadraternas areor. Var ska vi dela den här gången, för att summan ska bli så liten som möjligt? Det här är det svåraste vi gör i dag, så vi tar ett steg i taget."
     },
     {
-     "t": 309,
+     "t": 298,
      "text": "Den ena kvadraten har sidan x, så dess area är x i kvadrat. Den andra har sidan tio minus x, och då är arean parentesen tio minus x i kvadrat. Den parentesen skriver vi om med kvadreringsregeln från formelbladet, och då blir den hundra minus tjugo X plus x i kvadrat."
     },
     {
-     "t": 330,
-     "text": "Summan blir x i kvadrat plus hundra minus tjugo X plus x i kvadrat. Här har vi x i kvadrat två gånger, och det blir två X i kvadrat. Så funktionen blir två X i kvadrat minus tjugo X plus hundra. Nu är a två, alltså positivt, och då öppnar sig parabeln uppåt, som en skål. Den har en lägsta punkt, som kallas minimipunkt. Maximipunkter och minimipunkter kallas med ett gemensamt ord för extrempunkter."
+     "t": 318,
+     "text": "Summan blir x i kvadrat plus hundra minus tjugo X plus x i kvadrat. Här har vi x i kvadrat två gånger, och det blir två X i kvadrat. Så funktionen blir två X i kvadrat minus tjugo X plus hundra. Nu är a två, alltså positivt, och då öppnar sig parabeln uppåt, som en skål. Den har en lägsta punkt, och den kallas minimipunkt."
     },
     {
-     "t": 363,
-     "text": "Vi letar efter nollställena igen, så vi sätter funktionen lika med noll. Men för att kunna använda pq-formeln får det bara stå x i kvadrat först, utan något tal framför. Därför delar vi båda leden med två, alltså båda sidorna om likhetstecknet. Då får vi x i kvadrat minus tio X plus femtio är lika med noll. Här är p talet i mitten, minus tio, och q är talet sist, femtio."
+     "t": 344,
+     "text": "Vi letar efter nollställena igen, så vi sätter funktionen lika med noll. Men i pq-formeln får det bara stå x i kvadrat först, utan något tal framför. Därför delar vi båda sidorna om likhetstecknet med två. Då får vi x i kvadrat minus tio X plus femtio är lika med noll. Här är p talet i mitten, minus tio, och q är talet sist, femtio."
     },
     {
-     "t": 392,
-     "text": "På formelbladet står pq-formeln. x är lika med minus p halva, plus eller minus roten ur p halva i kvadrat minus q. Här är p halva lika med minus fem, så minus p halva blir fem. Under rottecknet får vi minus fem i kvadrat, alltså tjugofem, minus femtio, och det blir minus tjugofem."
+     "t": 368,
+     "text": "På formelbladet står pq-formeln. x är lika med minus p halva, plus eller minus roten ur p halva i kvadrat minus q. Här är p halva minus fem, så minus p halva blir fem. Under rottecknet får vi minus fem i kvadrat, alltså tjugofem, minus femtio. Det blir minus tjugofem."
     },
     {
-     "t": 416,
-     "text": "Men roten ur ett negativt tal finns inte, för inget tal gånger sig självt blir negativt. Funktionen har alltså inga nollställen, och parabeln skär aldrig x-axeln. Hur hittar vi då symmetrilinjen? Jo, pq-formeln ger ju två svar, fem plus något och fem minus något, och de ligger alltid lika långt åt varsitt håll från fem. Därför är symmetrilinjen talet före rottecknet, x är lika med fem, också när nollställena saknas."
+     "t": 393,
+     "text": "Men roten ur ett negativt tal finns inte, för inget tal gånger sig självt blir negativt. Funktionen har alltså inga nollställen, och parabeln skär aldrig x-axeln. Hur hittar vi då symmetrilinjen? pq-formeln ger två svar, fem plus något och fem minus något. De ligger alltid lika långt åt varsitt håll från fem. Därför är symmetrilinjen talet före rottecknet, x är lika med fem, också när nollställena saknas."
     },
     {
-     "t": 447,
-     "text": "Nu sätter vi in fem i funktionen. Två gånger fem i kvadrat är två gånger tjugofem, och det blir femtio. Tjugo gånger fem är hundra, och femtio minus hundra plus hundra är femtio. Det minsta värdet är alltså femtio, och du får det också när du delar sträckan mitt itu. Två kvadrater med sidan fem har ju arean tjugofem var."
+     "t": 425,
+     "text": "Nu sätter vi in fem i funktionen. Två gånger fem i kvadrat är två gånger tjugofem, alltså femtio. Tjugo gånger fem är hundra, och femtio minus hundra plus hundra är femtio. Det minsta värdet är femtio, och du får det också när du delar sträckan mitt itu. Två kvadrater med sidan fem har ju arean tjugofem var. Maximipunkter och minimipunkter kallas med ett gemensamt ord för extrempunkter."
     },
     {
-     "t": 471,
-     "text": "Ibland vet vi inte alla tal i funktionen. Säg att Fermat ritar en ny sträcka, men vi vet inte hur lång den är, så vi kallar längden för k. Då är arean A av x lika med x gånger parentesen k minus x. Talet k kallas en konstant, för det ändrar sig inte när x ändras."
+     "t": 455,
+     "text": "Ibland vet vi inte alla tal i funktionen. Säg att Fermat ritar en ny sträcka, men vi vet inte hur lång den är, så vi kallar längden för k. Då är arean A av x lika med x gånger parentesen k minus x. Talet k ändrar sig inte när x ändras, och därför kallas det en konstant."
     },
     {
-     "t": 491,
-     "text": "Men vi vet att när ena sidan är två, är arean tjugofyra. Det betyder att A av två är tjugofyra, så vi sätter in två där det står x. Två gånger parentesen k minus två är lika med tjugofyra. Nu är k det enda tal vi inte vet, och då kan vi lösa ekvationen. Att räkna ut k på det här sättet kallas konstantbestämning."
+     "t": 476,
+     "text": "Men vi vet att när ena sidan är två, är arean tjugofyra. Det betyder att A av två är tjugofyra, så vi sätter in två där det står x. Två gånger parentesen k minus två är lika med tjugofyra. Nu är k det enda tal vi inte vet, så vi kan lösa ekvationen. Att räkna ut k så kallas konstantbestämning."
     },
     {
-     "t": 515,
-     "text": "Gånger två tar vi bort genom att dela båda leden med två, och då är k minus två lika med tolv. Sen lägger vi till två i båda leden, så k är lika med fjorton. Sträckan är alltså fjorton centimeter. Nollställena är noll och fjorton, och mitt emellan ligger sju. Sju gånger sju är fyrtionio, så det största värdet är fyrtionio."
+     "t": 500,
+     "text": "Vi delar båda leden med två, och då är k minus två lika med tolv. Sen lägger vi till två i båda leden, så k är lika med fjorton. Sträckan är fjorton centimeter. Nollställena är noll och fjorton, och mitt emellan ligger sju. Sju gånger sju är fyrtionio, så det största värdet är fyrtionio."
     },
     {
-     "t": 540,
+     "t": 524,
      "text": "Mersenne skickar Fermats text vidare, och i början av år sextonhundratrettioåtta läser René Descartes den. Descartes är en av tidens mest kända matematiker, och han bor i Holland. Men han skriver att metoden inte fungerar."
     },
     {
-     "t": 555,
+     "t": 540,
      "text": "Fermat svarar med fler exempel, som visar att metoden fungerar, och breven går fram och tillbaka genom Mersenne i flera månader. Till slut skriver Descartes att metoden är mycket bra. Fermats sätt att hitta det största och det minsta värdet blev början på något som i dag kallas derivata. Det kommer du att läsa om i en senare kurs."
     },
     {
-     "t": 578,
+     "t": 563,
      "text": "Nu är det din tur. Fermat ritar en ny sträcka som är sexton centimeter lång. Den delas i två delar, x och sexton minus x, och delarna blir sidorna i en rektangel. Arean är A av x lika med x gånger parentesen sexton minus x. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: Var går symmetrilinjen? Sen: Vilket är funktionens största värde?"
     }
    ],
@@ -55464,33 +55464,33 @@
      "typ": "matte"
     },
     {
-     "t": 293,
+     "t": 282,
      "rubrik": "Minsta värde: två kvadrater",
      "typ": "matte"
     },
     {
-     "t": 363,
+     "t": 344,
      "rubrik": "Symmetrilinjen när nollställen saknas",
      "typ": "matte"
     },
     {
-     "t": 471,
+     "t": 455,
      "rubrik": "Konstantbestämning",
      "typ": "matte"
     },
     {
-     "t": 540,
+     "t": 524,
      "rubrik": "Descartes och början på derivatan",
      "typ": "historia"
     },
     {
-     "t": 578,
+     "t": 563,
      "rubrik": "Sträckan på sexton centimeter",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 578,
+    "notisFran": 563,
     "fraga": "Fermat ritar en ny sträcka som är 16 centimeter lång. Den delas i två delar, x och 16 − x, och delarna blir sidorna i en rektangel. Arean är A(x) = x(16 − x). Du ska svara på två frågor.",
     "passFraga": "En sträcka är 16 centimeter lång. Den delas i två delar, x och 16 − x, och delarna blir sidorna i en rektangel. Arean är A(x) = x(16 − x). Du ska svara på två frågor.",
     "slut": [
@@ -55678,7 +55678,7 @@
     ],
     "ledtrad": {
      "text": "Gör som med sträckan på tio centimeter. Hitta först nollställena genom att lösa x(16 − x) = 0. Symmetrilinjen går mitt emellan dem. Sätt sedan in det x-värdet i funktionen.",
-     "t": 203
+     "t": 202
     },
     "losning": [
      "Nollställena: x(16 − x) = 0. En produkt är noll bara om en av faktorerna är noll, så x = 0 eller x = 16.",
@@ -55690,657 +55690,642 @@
    "undertext": [
     {
      "s": 9.5,
-     "e": 14.32,
+     "e": 14.12,
      "text": "Det är år sextonhundratrettiosex i Toulouse, en stad i södra Frankrike,"
     },
     {
-     "s": 14.86,
-     "e": 18.46,
+     "s": 14.6,
+     "e": 18.34,
      "text": "och Pierre de Fermat arbetar som domare i stadens domstol."
     },
     {
-     "s": 19.26,
-     "e": 22.72,
+     "s": 19.14,
+     "e": 22.52,
      "text": "På dagarna läser han papper från rättegångar och dömer i målen,"
     },
     {
-     "s": 23.1,
-     "e": 26.44,
+     "s": 23.02,
+     "e": 26.3,
      "text": "men på kvällarna sitter han hemma vid skrivbordet och räknar."
     },
     {
-     "s": 27.54,
-     "e": 32.44,
+     "s": 27.4,
+     "e": 32.42,
      "text": "Samma år får Fermat ett brev från Paris, och det är skrivet av Marin Mersenne,"
     },
     {
-     "s": 32.98,
-     "e": 36.22,
+     "s": 32.72,
+     "e": 35.94,
      "text": "en munk som skriver brev med matematiker i hela Europa."
     },
     {
-     "s": 37.02,
-     "e": 40.28,
+     "s": 36.86,
+     "e": 40.12,
      "text": "Mersenne har hört att Fermat har räknat på hur saker faller,"
     },
     {
-     "s": 40.66,
-     "e": 41.66,
+     "s": 40.54,
+     "e": 41.54,
      "text": "och han vill veta mer."
     },
     {
-     "s": 42.38,
-     "e": 45.28,
+     "s": 42.32,
+     "e": 45.24,
      "text": "Fermat svarar, och snart skriver de ofta till varandra."
     },
     {
      "s": 46.38,
-     "e": 49.86,
+     "e": 49.84,
      "text": "Matematikerna i Paris ber Fermat berätta hur han räknar."
     },
     {
-     "s": 50.66,
+     "s": 50.64,
      "e": 55.42,
      "text": "Så han skickar dem en text med en metod för att hitta det största och det minsta värdet."
     },
     {
-     "s": 56.22,
-     "e": 59.76,
+     "s": 56.34,
+     "e": 60.02,
      "text": "Hans första exempel är en sträcka som ska delas i två delar,"
     },
     {
-     "s": 60.24,
-     "e": 62.54,
+     "s": 60.48,
+     "e": 62.72,
      "text": "och sen ska delarna multipliceras med varandra."
     },
     {
-     "s": 63.34,
-     "e": 66.2,
+     "s": 63.58,
+     "e": 66.38,
      "text": "Det man får när man multiplicerar kallas produkten."
     },
     {
-     "s": 67,
-     "e": 70.98,
+     "s": 67.44,
+     "e": 71.66,
      "text": "Var ska man dela sträckan, för att produkten ska bli så stor som möjligt?"
     },
     {
-     "s": 72.84,
-     "e": 78.42,
-     "text": "Delar du nära ena änden, blir ju den ena delen pytteliten, och då blir produkten också liten."
+     "s": 73.14,
+     "e": 78.88,
+     "text": "Delar du nära ena änden, blir den ena delen pytteliten, och då blir produkten också liten."
     },
     {
-     "s": 79.22,
-     "e": 80.94,
-     "text": "Men var någonstans blir den störst?"
+     "s": 79.68,
+     "e": 81.1,
+     "text": "Men var blir den störst?"
     },
     {
-     "s": 83.44,
-     "e": 87.8,
+     "s": 83.6,
+     "e": 88.12,
      "text": "Säg att sträckan är tio centimeter lång, och kalla den ena delen för x."
     },
     {
-     "s": 88.6,
-     "e": 90.42,
+     "s": 88.92,
+     "e": 90.58,
      "text": "Hur lång är då den andra delen?"
     },
     {
-     "s": 91.22,
-     "e": 95.1,
-     "text": "Den är tio minus x, för tillsammans ska de bli tio."
+     "s": 91.38,
+     "e": 94.82,
+     "text": "Tio minus x, för tillsammans ska de bli tio."
     },
     {
-     "s": 95.9,
-     "e": 101.48,
-     "text": "Fermat ritar delarna som sidorna i en rektangel, så produkten av delarna blir rektangelns"
+     "s": 95.82,
+     "e": 98.7,
+     "text": "Fermat ritar delarna som sidorna i en rektangel."
     },
     {
-     "s": 101.6,
-     "e": 104.1,
-     "text": "area, alltså basen gånger höjden."
+     "s": 99.5,
+     "e": 104.22,
+     "text": "Då blir produkten av delarna rektangelns area, basen gånger höjden."
     },
     {
-     "s": 105.2,
-     "e": 110.3,
+     "s": 105.32,
+     "e": 110.6,
      "text": "Arean beror på var vi delar, alltså på x, så vi skriver arean som en funktion."
     },
     {
-     "s": 111.1,
-     "e": 115.52,
+     "s": 111.4,
+     "e": 116.16,
      "text": "A av x är lika med x gånger parentesen tio minus x."
     },
     {
-     "s": 116.32,
-     "e": 118.18,
+     "s": 117.3,
+     "e": 119.24,
      "text": "Vad blir arean om x är två?"
     },
     {
-     "s": 118.98,
-     "e": 122.94,
+     "s": 120.04,
+     "e": 124.1,
      "text": "Då blir den andra delen åtta, och två gånger åtta är sexton."
     },
     {
-     "s": 123.74,
-     "e": 127.66,
+     "s": 124.98,
+     "e": 128.82,
      "text": "Om x är fyra, får du fyra gånger sex, och det är tjugofyra."
     },
     {
-     "s": 128.76,
-     "e": 132.7,
-     "text": "Om x är sex, blir det sex gånger fyra, och det är också tjugofyra,"
+     "s": 129.92,
+     "e": 133.84,
+     "text": "Om x är sex, blir det sex gånger fyra, och det är också tjugofyra."
     },
     {
-     "s": 132.96,
-     "e": 134.42,
-     "text": "precis som när x var fyra."
-    },
-    {
-     "s": 135.22,
-     "e": 139.24,
+     "s": 134.76,
+     "e": 139.06,
      "text": "Om x är åtta, blir det åtta gånger två, och då har du sexton igen."
     },
     {
-     "s": 140.04,
-     "e": 141.7,
+     "s": 139.9,
+     "e": 141.6,
      "text": "Värdena kommer alltså i par."
     },
     {
-     "s": 142.5,
-     "e": 145.7,
+     "s": 142.4,
+     "e": 145.66,
      "text": "Det syns tydligt när vi ritar punkterna i ett koordinatsystem."
     },
     {
-     "s": 146.8,
-     "e": 149.82,
+     "s": 146.76,
+     "e": 150,
      "text": "Punkterna går upp och sen ner igen, som en båge."
     },
     {
-     "s": 150.62,
-     "e": 155.8,
+     "s": 151.14,
+     "e": 156.76,
      "text": "Multiplicerar vi in x i parentesen, får vi tio X minus x i kvadrat."
     },
     {
-     "s": 156.6,
-     "e": 163.98,
+     "s": 157.78,
+     "e": 165.24,
      "text": "På formelbladet står andragradsfunktionen som y är lika med a X i kvadrat plus b X plus c."
     },
     {
-     "s": 164.78,
-     "e": 169.66,
-     "text": "Talet a är det som står framför x i kvadrat, och här är a minus ett,"
+     "s": 166.28,
+     "e": 170.96,
+     "text": "Talet a står framför x i kvadrat, och här är a minus ett."
     },
     {
-     "s": 169.88,
-     "e": 171.8,
-     "text": "för det står minus x i kvadrat."
+     "s": 171.86,
+     "e": 176.66,
+     "text": "När a är negativt, öppnar sig grafen nedåt, och då har den en högsta punkt."
     },
     {
-     "s": 172.6,
-     "e": 177.36,
-     "text": "När a är negativt, öppnar sig grafen nedåt, och då har den en högsta punkt,"
+     "s": 177.46,
+     "e": 179.18,
+     "text": "Den kallas maximipunkt."
     },
     {
-     "s": 177.64,
-     "e": 179.22,
-     "text": "som kallas maximipunkt."
+     "s": 180.28,
+     "e": 183.18,
+     "text": "Grafen till en andragradsfunktion kallas parabel."
     },
     {
-     "s": 180.32,
-     "e": 184.74,
-     "text": "Grafen till en andragradsfunktion kallas parabel, och den är symmetrisk."
+     "s": 183.98,
+     "e": 191.26,
+     "text": "Den ena halvan är som en spegelbild av den andra, och spegeln är en lodrät linje rakt genom maximipunkten."
     },
     {
-     "s": 185.54,
-     "e": 189.04,
-     "text": "Det betyder att den ena halvan är som en spegelbild av den andra."
+     "s": 192.06,
+     "e": 194.4,
+     "text": "Den linjen kallas symmetrilinje."
     },
     {
-     "s": 189.84,
-     "e": 196.08,
-     "text": "Spegeln är en lodrät linje rakt genom maximipunkten, och den linjen kallas symmetrilinje."
+     "s": 195.3,
+     "e": 201.14,
+     "text": "Det var därför värdena kom i par, för fyra och sex ligger lika långt från symmetrilinjen."
     },
     {
-     "s": 196.88,
-     "e": 198.72,
-     "text": "Det var därför värdena kom i par."
-    },
-    {
-     "s": 199.52,
-     "e": 202.4,
-     "text": "Fyra och sex ligger ju lika långt från symmetrilinjen."
-    },
-    {
-     "s": 203.5,
-     "e": 205.28,
+     "s": 202.24,
+     "e": 204.18,
      "text": "Så var går symmetrilinjen?"
     },
     {
-     "s": 206.84,
-     "e": 209.02,
-     "text": "Den går mitt emellan nollställena."
+     "s": 204.98,
+     "e": 207.82,
+     "text": "Mitt emellan de x där parabeln skär x-axeln."
     },
     {
-     "s": 209.82,
-     "e": 214.64,
-     "text": "Nollställena är de x där funktionen är noll, alltså där parabeln skär x-axeln."
+     "s": 208.62,
+     "e": 212.1,
+     "text": "Där är funktionen noll, och de x kallas nollställen."
     },
     {
-     "s": 215.44,
-     "e": 220.42,
-     "text": "Så då löser vi ekvationen x gånger parentesen tio minus x är lika med noll."
+     "s": 212.9,
+     "e": 217.62,
+     "text": "Så vi löser ekvationen x gånger parentesen tio minus x är lika med noll."
     },
     {
-     "s": 221.52,
-     "e": 225.34,
-     "text": "En produkt blir bara noll om ett av talen vi multiplicerar är noll."
+     "s": 218.72,
+     "e": 222.5,
+     "text": "En produkt blir bara noll om något av talen vi multiplicerar är noll."
     },
     {
-     "s": 226.14,
-     "e": 231.62,
-     "text": "De talen kallas faktorer, och det här sättet att lösa ekvationen kallas nollproduktmetoden."
+     "s": 223.3,
+     "e": 227.44,
+     "text": "De talen kallas faktorer, och sättet kallas nollproduktmetoden."
     },
     {
-     "s": 232.42,
-     "e": 237.82,
+     "s": 228.24,
+     "e": 233.4,
      "text": "Antingen är x noll, eller så är tio minus x noll, och det är det när x är tio."
     },
     {
-     "s": 238.62,
-     "e": 241.8,
-     "text": "Det stämmer med sträckan också, för om vi delar i ena änden,"
+     "s": 234.2,
+     "e": 235.5,
+     "text": "Det stämmer med sträckan också."
     },
     {
-     "s": 241.98,
-     "e": 244.68,
-     "text": "blir den ena delen noll, och då blir arean noll."
+     "s": 236.3,
+     "e": 240.34,
+     "text": "Delar vi i ena änden, blir den ena delen noll, och då blir arean noll."
     },
     {
-     "s": 245.78,
-     "e": 250.42,
-     "text": "Mitt emellan noll och tio ligger fem, och det kan du räkna ut som medelvärdet."
+     "s": 241.44,
+     "e": 243.66,
+     "text": "Mitt emellan noll och tio ligger fem."
     },
     {
-     "s": 251.22,
-     "e": 254.96,
+     "s": 244.46,
+     "e": 248.06,
      "text": "Noll plus tio är tio, och tio delat med två är fem."
     },
     {
-     "s": 255.76,
-     "e": 258.66,
+     "s": 248.86,
+     "e": 251.46,
      "text": "Så symmetrilinjen är x är lika med fem."
     },
     {
-     "s": 259.46,
-     "e": 262.6,
+     "s": 252.26,
+     "e": 255.42,
      "text": "Det största värdet får vi när vi sätter in fem i funktionen."
     },
     {
-     "s": 263.4,
-     "e": 268.94,
+     "s": 256.22,
+     "e": 261.36,
      "text": "Fem gånger parentesen tio minus fem är fem gånger fem, alltså tjugofem."
     },
     {
-     "s": 270.16,
-     "e": 272.88,
-     "text": "Där är den, och det är precis Fermats svar."
+     "s": 262.46,
+     "e": 264.04,
+     "text": "Det är precis Fermats svar."
     },
     {
-     "s": 273.68,
-     "e": 277.52,
+     "s": 264.84,
+     "e": 268.34,
      "text": "Sträckan ska delas mitt itu, och då blir rektangeln en kvadrat."
     },
     {
-     "s": 278.9,
-     "e": 282.5,
+     "s": 269.28,
+     "e": 273.12,
      "text": "Men maximipunkten och det största värdet är lätta att blanda ihop."
     },
     {
-     "s": 283.3,
-     "e": 287.98,
-     "text": "Maximipunkten är en punkt, och den har två koordinater, fem och tjugofem."
+     "s": 273.92,
+     "e": 277.72,
+     "text": "Maximipunkten är en punkt med två koordinater, fem och tjugofem."
     },
     {
-     "s": 288.78,
-     "e": 292.36,
-     "text": "Det största värdet är bara y-värdet, alltså tjugofem."
+     "s": 278.52,
+     "e": 281.44,
+     "text": "Det största värdet är bara y-värdet, tjugofem."
     },
     {
-     "s": 293.46,
-     "e": 299.48,
-     "text": "Ta nu samma sträcka igen och rita en kvadrat på varje del, och lägg sen ihop kvadraternas areor."
+     "s": 282.54,
+     "e": 285.88,
+     "text": "Ta nu samma sträcka igen och rita en kvadrat på varje del."
     },
     {
-     "s": 300.28,
-     "e": 304.16,
+     "s": 286.68,
+     "e": 288.52,
+     "text": "Sen lägger vi ihop kvadraternas areor."
+    },
+    {
+     "s": 289.32,
+     "e": 293.04,
      "text": "Var ska vi dela den här gången, för att summan ska bli så liten som möjligt?"
     },
     {
-     "s": 304.96,
-     "e": 308.56,
+     "s": 293.84,
+     "e": 297.06,
      "text": "Det här är det svåraste vi gör i dag, så vi tar ett steg i taget."
     },
     {
-     "s": 309.66,
-     "e": 314.08,
+     "s": 298.16,
+     "e": 302.3,
      "text": "Den ena kvadraten har sidan x, så dess area är x i kvadrat."
     },
     {
-     "s": 314.88,
-     "e": 320.72,
+     "s": 303.1,
+     "e": 308.74,
      "text": "Den andra har sidan tio minus x, och då är arean parentesen tio minus x i kvadrat."
     },
     {
-     "s": 321.52,
-     "e": 325.22,
+     "s": 309.54,
+     "e": 313.18,
      "text": "Den parentesen skriver vi om med kvadreringsregeln från formelbladet,"
     },
     {
-     "s": 325.56,
-     "e": 329.62,
+     "s": 313.56,
+     "e": 317.34,
      "text": "och då blir den hundra minus tjugo X plus x i kvadrat."
     },
     {
-     "s": 330.72,
-     "e": 336.36,
+     "s": 318.44,
+     "e": 323.48,
      "text": "Summan blir x i kvadrat plus hundra minus tjugo X plus x i kvadrat."
     },
     {
-     "s": 337.16,
-     "e": 341.22,
+     "s": 324.28,
+     "e": 328.1,
      "text": "Här har vi x i kvadrat två gånger, och det blir två X i kvadrat."
     },
     {
-     "s": 342.02,
-     "e": 346.76,
+     "s": 328.9,
+     "e": 333.32,
      "text": "Så funktionen blir två X i kvadrat minus tjugo X plus hundra."
     },
     {
-     "s": 347.56,
-     "e": 351.92,
+     "s": 334.12,
+     "e": 338.2,
      "text": "Nu är a två, alltså positivt, och då öppnar sig parabeln uppåt,"
     },
     {
-     "s": 352.18,
-     "e": 353.18,
+     "s": 338.44,
+     "e": 339.44,
      "text": "som en skål."
     },
     {
-     "s": 353.74,
-     "e": 356.64,
-     "text": "Den har en lägsta punkt, som kallas minimipunkt."
+     "s": 339.9,
+     "e": 342.98,
+     "text": "Den har en lägsta punkt, och den kallas minimipunkt."
     },
     {
-     "s": 357.44,
-     "e": 362.46,
-     "text": "Maximipunkter och minimipunkter kallas med ett gemensamt ord för extrempunkter."
-    },
-    {
-     "s": 363.56,
-     "e": 367.38,
+     "s": 344.08,
+     "e": 347.66,
      "text": "Vi letar efter nollställena igen, så vi sätter funktionen lika med noll."
     },
     {
-     "s": 368.18,
-     "e": 372.42,
-     "text": "Men för att kunna använda pq-formeln får det bara stå x i kvadrat först,"
+     "s": 348.46,
+     "e": 353.06,
+     "text": "Men i pq-formeln får det bara stå x i kvadrat först, utan något tal framför."
     },
     {
-     "s": 372.78,
-     "e": 374.04,
-     "text": "utan något tal framför."
+     "s": 353.86,
+     "e": 356.72,
+     "text": "Därför delar vi båda sidorna om likhetstecknet med två."
     },
     {
-     "s": 374.84,
-     "e": 379.62,
-     "text": "Därför delar vi båda leden med två, alltså båda sidorna om likhetstecknet."
-    },
-    {
-     "s": 380.42,
-     "e": 385.26,
+     "s": 357.52,
+     "e": 362.08,
      "text": "Då får vi x i kvadrat minus tio X plus femtio är lika med noll."
     },
     {
-     "s": 386.06,
-     "e": 391.02,
+     "s": 362.88,
+     "e": 367.84,
      "text": "Här är p talet i mitten, minus tio, och q är talet sist, femtio."
     },
     {
-     "s": 392.12,
-     "e": 394.52,
+     "s": 368.94,
+     "e": 371.26,
      "text": "På formelbladet står pq-formeln."
     },
     {
-     "s": 395.32,
-     "e": 401.48,
+     "s": 372.06,
+     "e": 378.2,
      "text": "x är lika med minus p halva, plus eller minus roten ur p halva i kvadrat minus q."
     },
     {
-     "s": 402.28,
-     "e": 406.82,
-     "text": "Här är p halva lika med minus fem, så minus p halva blir fem."
+     "s": 379,
+     "e": 382.98,
+     "text": "Här är p halva minus fem, så minus p halva blir fem."
     },
     {
-     "s": 407.62,
-     "e": 411.6,
-     "text": "Under rottecknet får vi minus fem i kvadrat, alltså tjugofem,"
+     "s": 383.78,
+     "e": 388.88,
+     "text": "Under rottecknet får vi minus fem i kvadrat, alltså tjugofem, minus femtio."
     },
     {
-     "s": 411.92,
-     "e": 414.84,
-     "text": "minus femtio, och det blir minus tjugofem."
+     "s": 389.68,
+     "e": 391.44,
+     "text": "Det blir minus tjugofem."
     },
     {
-     "s": 416.44,
-     "e": 422.1,
+     "s": 393.14,
+     "e": 398.96,
      "text": "Men roten ur ett negativt tal finns inte, för inget tal gånger sig självt blir negativt."
     },
     {
-     "s": 422.9,
-     "e": 427.42,
+     "s": 399.76,
+     "e": 404.3,
      "text": "Funktionen har alltså inga nollställen, och parabeln skär aldrig x-axeln."
     },
     {
-     "s": 428.22,
-     "e": 429.8,
+     "s": 405.1,
+     "e": 406.66,
      "text": "Hur hittar vi då symmetrilinjen?"
     },
     {
-     "s": 431.06,
-     "e": 436.24,
-     "text": "Jo, pq-formeln ger ju två svar, fem plus något och fem minus något,"
+     "s": 408.46,
+     "e": 413.36,
+     "text": "pq-formeln ger två svar, fem plus något och fem minus något."
     },
     {
-     "s": 436.64,
-     "e": 439.62,
-     "text": "och de ligger alltid lika långt åt varsitt håll från fem."
+     "s": 414.16,
+     "e": 417.18,
+     "text": "De ligger alltid lika långt åt varsitt håll från fem."
     },
     {
-     "s": 440.42,
-     "e": 444.74,
+     "s": 417.98,
+     "e": 422.54,
      "text": "Därför är symmetrilinjen talet före rottecknet, x är lika med fem,"
     },
     {
-     "s": 445.14,
-     "e": 446.86,
+     "s": 422.98,
+     "e": 424.76,
      "text": "också när nollställena saknas."
     },
     {
-     "s": 447.96,
-     "e": 449.64,
+     "s": 425.86,
+     "e": 427.64,
      "text": "Nu sätter vi in fem i funktionen."
     },
     {
-     "s": 450.44,
-     "e": 454.56,
-     "text": "Två gånger fem i kvadrat är två gånger tjugofem, och det blir femtio."
+     "s": 428.44,
+     "e": 432.52,
+     "text": "Två gånger fem i kvadrat är två gånger tjugofem, alltså femtio."
     },
     {
-     "s": 455.36,
-     "e": 460.36,
+     "s": 433.32,
+     "e": 438.38,
      "text": "Tjugo gånger fem är hundra, och femtio minus hundra plus hundra är femtio."
     },
     {
-     "s": 461.16,
-     "e": 465.88,
-     "text": "Det minsta värdet är alltså femtio, och du får det också när du delar sträckan mitt itu."
+     "s": 439.18,
+     "e": 443.76,
+     "text": "Det minsta värdet är femtio, och du får det också när du delar sträckan mitt itu."
     },
     {
-     "s": 466.68,
-     "e": 470.16,
+     "s": 444.56,
+     "e": 448.26,
      "text": "Två kvadrater med sidan fem har ju arean tjugofem var."
     },
     {
-     "s": 471.26,
-     "e": 473.4,
+     "s": 449.12,
+     "e": 454.08,
+     "text": "Maximipunkter och minimipunkter kallas med ett gemensamt ord för extrempunkter."
+    },
+    {
+     "s": 455.18,
+     "e": 457.48,
      "text": "Ibland vet vi inte alla tal i funktionen."
     },
     {
-     "s": 474.2,
-     "e": 477.92,
+     "s": 458.28,
+     "e": 461.86,
      "text": "Säg att Fermat ritar en ny sträcka, men vi vet inte hur lång den är,"
     },
     {
-     "s": 478.12,
-     "e": 479.5,
+     "s": 462.18,
+     "e": 463.76,
      "text": "så vi kallar längden för k."
     },
     {
-     "s": 480.3,
-     "e": 485.64,
+     "s": 464.56,
+     "e": 470.06,
      "text": "Då är arean A av x lika med x gånger parentesen k minus x."
     },
     {
-     "s": 486.44,
-     "e": 490.46,
-     "text": "Talet k kallas en konstant, för det ändrar sig inte när x ändras."
+     "s": 470.86,
+     "e": 475.4,
+     "text": "Talet k ändrar sig inte när x ändras, och därför kallas det en konstant."
     },
     {
-     "s": 491.56,
-     "e": 495.14,
+     "s": 476.5,
+     "e": 480.2,
      "text": "Men vi vet att när ena sidan är två, är arean tjugofyra."
     },
     {
-     "s": 495.94,
-     "e": 500.62,
+     "s": 481,
+     "e": 485.84,
      "text": "Det betyder att A av två är tjugofyra, så vi sätter in två där det står x."
     },
     {
-     "s": 501.42,
-     "e": 505.56,
+     "s": 486.64,
+     "e": 490.56,
      "text": "Två gånger parentesen k minus två är lika med tjugofyra."
     },
     {
-     "s": 506.36,
-     "e": 510.12,
-     "text": "Nu är k det enda tal vi inte vet, och då kan vi lösa ekvationen."
+     "s": 491.36,
+     "e": 495.34,
+     "text": "Nu är k det enda tal vi inte vet, så vi kan lösa ekvationen."
     },
     {
-     "s": 510.92,
-     "e": 514.38,
-     "text": "Att räkna ut k på det här sättet kallas konstantbestämning."
+     "s": 496.14,
+     "e": 499.08,
+     "text": "Att räkna ut k så kallas konstantbestämning."
     },
     {
-     "s": 515.48,
-     "e": 521.38,
-     "text": "Gånger två tar vi bort genom att dela båda leden med två, och då är k minus två lika med tolv."
+     "s": 500.18,
+     "e": 504.56,
+     "text": "Vi delar båda leden med två, och då är k minus två lika med tolv."
     },
     {
-     "s": 522.18,
-     "e": 525.9,
+     "s": 505.36,
+     "e": 509.42,
      "text": "Sen lägger vi till två i båda leden, så k är lika med fjorton."
     },
     {
-     "s": 526.7,
-     "e": 528.84,
-     "text": "Sträckan är alltså fjorton centimeter."
+     "s": 510.22,
+     "e": 512.26,
+     "text": "Sträckan är fjorton centimeter."
     },
     {
-     "s": 529.64,
-     "e": 533.36,
+     "s": 513.06,
+     "e": 516.92,
      "text": "Nollställena är noll och fjorton, och mitt emellan ligger sju."
     },
     {
-     "s": 534.16,
-     "e": 538.1,
+     "s": 517.72,
+     "e": 521.7,
      "text": "Sju gånger sju är fyrtionio, så det största värdet är fyrtionio."
     },
     {
-     "s": 540.6,
-     "e": 545.82,
+     "s": 524.2,
+     "e": 529.46,
      "text": "Mersenne skickar Fermats text vidare, och i början av år sextonhundratrettioåtta läser"
     },
     {
-     "s": 545.88,
-     "e": 546.88,
+     "s": 529.52,
+     "e": 530.56,
      "text": "René Descartes den."
     },
     {
-     "s": 547.66,
-     "e": 551.72,
+     "s": 531.36,
+     "e": 535.58,
      "text": "Descartes är en av tidens mest kända matematiker, och han bor i Holland."
     },
     {
-     "s": 552.6,
-     "e": 554.74,
+     "s": 536.7,
+     "e": 538.96,
      "text": "Men han skriver att metoden inte fungerar."
     },
     {
-     "s": 555.84,
-     "e": 559.5,
+     "s": 540.06,
+     "e": 543.62,
      "text": "Fermat svarar med fler exempel, som visar att metoden fungerar,"
     },
     {
-     "s": 559.88,
-     "e": 563.42,
+     "s": 543.9,
+     "e": 547.5,
      "text": "och breven går fram och tillbaka genom Mersenne i flera månader."
     },
     {
-     "s": 564.22,
-     "e": 567.04,
+     "s": 548.3,
+     "e": 551.58,
      "text": "Till slut skriver Descartes att metoden är mycket bra."
     },
     {
-     "s": 567.84,
-     "e": 574.12,
+     "s": 552.54,
+     "e": 558.7,
      "text": "Fermats sätt att hitta det största och det minsta värdet blev början på något som i dag kallas derivata."
     },
     {
-     "s": 574.92,
-     "e": 576.86,
+     "s": 559.5,
+     "e": 561.56,
      "text": "Det kommer du att läsa om i en senare kurs."
     },
     {
-     "s": 578.32,
-     "e": 579.32,
+     "s": 563,
+     "e": 564,
      "text": "Nu är det din tur."
     },
     {
-     "s": 580.08,
-     "e": 583.42,
+     "s": 564.64,
+     "e": 568.02,
      "text": "Fermat ritar en ny sträcka som är sexton centimeter lång."
     },
     {
-     "s": 584.22,
-     "e": 590.5,
+     "s": 568.82,
+     "e": 575.02,
      "text": "Den delas i två delar, x och sexton minus x, och delarna blir sidorna i en rektangel."
     },
     {
-     "s": 591.3,
-     "e": 596.38,
+     "s": 575.82,
+     "e": 581.06,
      "text": "Arean är A av x lika med x gånger parentesen sexton minus x."
     },
     {
-     "s": 597.18,
-     "e": 600.88,
+     "s": 581.86,
+     "e": 585.54,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 601.68,
-     "e": 604.08,
+     "s": 586.34,
+     "e": 588.92,
      "text": "Först: Var går symmetrilinjen?"
     },
     {
-     "s": 604.88,
-     "e": 607.94,
+     "s": 589.72,
+     "e": 592.78,
      "text": "Sen: Vilket är funktionens största värde?"
     }
    ]
