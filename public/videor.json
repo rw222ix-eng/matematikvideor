@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-02T21:41:31.227Z",
+ "byggd": "2026-12-02T21:59:22.619Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -25688,7 +25688,7 @@
    "bokkapitel": {
     "Matematik 1c": 3
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k3-04-beroende-och-komplementhandelse-v11/ma1c-k3-04-beroende-och-komplementhandelse-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k3-04-beroende-och-komplementhandelse-v12/ma1c-k3-04-beroende-och-komplementhandelse-1080p.mp4",
    "moment": "Beroende händelser och komplementhändelse",
    "kortnamn": "Beroende händelser",
    "bygger": [
@@ -25710,7 +25710,7 @@
    ],
    "beskrivning": "Våren 1961 sitter Edward Thorp, 28 år och lärare i matematik vid MIT, vid ett spelbord på ett kasino vid sjön Tahoe. Korten som har delats ut läggs inte tillbaka i leken. Hur stor är chansen att han får minst ett ess? Vi räknar sannolikheten för nästa kort utan återläggning, skiljer på beroende och oberoende händelser, ritar ett träddiagram och multiplicerar längs grenen (4/10 · 3/9 ≈ 13 %). Sedan räknar vi minst ett ess som komplementhändelsen till inget ess: 1 − 1/3 = 2/3. Med återläggning blir det 64 %.",
    "youtube": null,
-   "langd": 477,
+   "langd": 489,
    "omslag": "omslag/ma1c-k3-04-beroende-och-komplementhandelse.jpg?v=07dd99d4",
    "omslagRen": "omslag/ma1c-k3-04-beroende-och-komplementhandelse-ren.jpg?v=97791ae4",
    "omslagStor": null,
@@ -25757,50 +25757,50 @@
     },
     {
      "t": 207,
-     "text": "Hur stor är sannolikheten att båda korten är ess? Du följer grenen ess, ess och multiplicerar längs grenen, precis som med oberoende händelser. Det kallas multiplikationsprincipen. Det enda nya är att den andra sannolikheten har ändrats. Fyra tiondelar gånger tre niondelar. Överst blir fyra gånger tre tolv, och nederst blir tio gånger nio nittio. Tolv nittiondelar är ungefär tretton procent, så det händer inte så ofta."
+     "text": "Hur stor är sannolikheten att båda korten är ess? Du följer grenen ess, ess och multiplicerar längs grenen. Varför gånger? Det första kortet blir ett ess i fyra fall av tio. Av de gångerna blir det andra kortet också ett ess i tre fall av nio. Tre niondelar av fyra tiondelar räknar du med gånger. Det kallas multiplikationsprincipen. Fyra tiondelar gånger tre niondelar. Överst blir fyra gånger tre tolv, och nederst blir tio gånger nio nittio. Tolv nittiondelar är ungefär tretton procent, så det händer inte så ofta."
     },
     {
-     "t": 238,
+     "t": 250,
      "text": "Nu till Thorps fråga, minst ett ess. Det betyder ett ess eller två ess, och i trädet finns det tre sådana grenar. Ess och ess, ess och inte ess, och inte ess och ess. Du kunde räkna ut alla tre och lägga ihop dem. Men det blir mycket att räkna, och det finns ett kortare sätt."
     },
     {
-     "t": 260,
+     "t": 272,
      "text": "Bara en gren saknar ess helt, och det är inte ess och inte ess. Den grenen är sex tiondelar gånger fem niondelar. Sex gånger fem är trettio, och tio gånger nio är nittio, så det blir trettio nittiondelar. Trettio går tre gånger i nittio, så det är en tredjedel. Sannolikheten att Thorp inte får något ess alls är en tredjedel."
     },
     {
-     "t": 285,
+     "t": 297,
      "text": "Antingen får Thorp minst ett ess, eller så får han inget ess alls. Något tredje kan inte hända. Så de två sannolikheterna är ett tillsammans. Två sådana händelser kallas varandras komplementhändelser. Inget ess är komplementhändelsen till minst ett ess."
     },
     {
-     "t": 304,
+     "t": 316,
      "text": "Det kan du skriva som en regel. Pe av minst ett ess är lika med ett minus pe av inget ess. Här blir det ett minus en tredjedel. Ett är tre tredjedelar, och tar du bort en tredjedel är två tredjedelar kvar. Thorp får alltså minst ett ess i två fall av tre, och det är ganska ofta."
     },
     {
-     "t": 326,
+     "t": 338,
      "text": "Tänk om kortgivaren i stället lade tillbaka varje kort och blandade igen. Det kallas med återläggning, och då är korten oberoende händelser. Sannolikheten för inget ess är sex tiondelar båda gångerna. Sex tiondelar gånger sex tiondelar är trettiosex hundradelar. Minst ett ess blir då ett minus trettiosex hundradelar. Ett är hundra hundradelar, så det blir sextiofyra hundradelar, alltså sextiofyra procent."
     },
     {
-     "t": 355,
+     "t": 367,
      "text": "Utan återläggning var det två tredjedelar, ungefär sextiosju procent, så det är lite mer. Varför? När ett kort som inte är ess försvinner, blir essen en större del av korten som är kvar. Regeln ett minus pe av inget ess fungerar både med beroende och oberoende händelser."
     },
     {
-     "t": 376,
+     "t": 388,
      "text": "Thorp spelar på just det här sättet, och han håller räkningen på korten som har kommit. När många ess och tior är kvar i leken satsar han mycket, och när de är slut satsar han lite. På en enda helg vid sjön Tahoe vinner han elvatusen dollar."
     },
     {
-     "t": 393,
+     "t": 406,
      "text": "Men kasinona märker vad han gör, och kortgivarna börjar blanda om leken långt innan korten tar slut. Senare spelar många kasinon med flera kortlekar samtidigt. Thorp blir igenkänd och får inte spela längre."
     },
     {
-     "t": 408,
+     "t": 420,
      "text": "Så han klär ut sig, sätter på sig ett lösskägg och andra glasögon och går tillbaka till spelbordet. Det går bra för Thorp, men kasinot tjänar ändå pengar, eftersom de andra spelarna inte räknar korten som han gör."
     },
     {
-     "t": 423,
+     "t": 435,
      "text": "År nittonhundrasextiotvå ger Thorp ut en bok om hur man räknar korten, och den säljs i hundratusentals exemplar. Senare slutar han spela och använder matten på börsen i stället. Men en fråga står kvar. Kan man räkna korten, om kortgivaren blandar leken efter varje runda?"
     },
     {
-     "t": 444,
+     "t": 456,
      "text": "Nu är det din tur. Fem kort är kvar i leken, och två av dem är ess. Du får två kort, och korten läggs inte tillbaka. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Hur stor är sannolikheten att minst ett av korten är ett ess? Först: Hur stor är sannolikheten att inget av korten är ett ess? Det behöver du för att ta reda på det. Sen: Räkna ut sannolikheten för minst ett ess."
     }
    ],
@@ -25861,63 +25861,63 @@
      "typ": "matte"
     },
     {
-     "t": 238,
+     "t": 250,
      "rubrik": "Minst ett ess: tre grenar",
      "typ": "matte"
     },
     {
-     "t": 260,
+     "t": 272,
      "rubrik": "Inget ess: 6/10 · 5/9 = 1/3",
      "typ": "matte"
     },
     {
-     "t": 285,
+     "t": 297,
      "rubrik": "Komplementhändelser",
      "typ": "matte"
     },
     {
-     "t": 304,
+     "t": 316,
      "rubrik": "P(minst ett ess) = 1 − 1/3 = 2/3",
      "typ": "matte"
     },
     {
-     "t": 326,
+     "t": 338,
      "rubrik": "Med återläggning: 64 %",
      "typ": "matte"
     },
     {
-     "t": 355,
+     "t": 367,
      "rubrik": "67 % mot 64 %",
      "typ": "matte"
     },
     {
-     "t": 376,
+     "t": 388,
      "rubrik": "Thorp vinner 11 000 dollar",
      "typ": "historia"
     },
     {
-     "t": 393,
+     "t": 406,
      "rubrik": "Kasinona slår tillbaka",
      "typ": "historia"
     },
     {
-     "t": 408,
+     "t": 420,
      "rubrik": "Thorp i lösskägg",
      "typ": "historia"
     },
     {
-     "t": 423,
+     "t": 435,
      "rubrik": "Boken och börsen",
      "typ": "historia"
     },
     {
-     "t": 444,
+     "t": 456,
      "rubrik": "Din tur: fem kort, två ess",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 444,
+    "notisFran": 456,
     "fraga": "5 kort är kvar i leken, och två av dem är ess. Du får två kort, och korten läggs inte tillbaka. Du ska svara på två frågor. Hur stor är sannolikheten att minst ett av korten är ett ess?",
     "slut": [
      "Först: Hur stor är sannolikheten att inget av korten är ett ess? Det behöver du för att ta reda på det.",
@@ -26011,7 +26011,7 @@
     ],
     "ledtrad": {
      "text": "Rita ett träddiagram. Första kortet: 3 av 5 är inte ess. Andra kortet: då är 4 kort kvar, och 2 av dem är inte ess. Multiplicera längs grenen inte ess, inte ess. Minst ett ess är komplementhändelsen, så ta 1 minus det.",
-     "t": 260
+     "t": 272
     },
     "losning": [
      "Första kortet: 5 kort, 3 av dem är inte ess. P = 3/5.",
@@ -26252,298 +26252,308 @@
      "text": "Hur stor är sannolikheten att båda korten är ess?"
     },
     {
-     "s": 211.12,
-     "e": 217.04,
-     "text": "Du följer grenen ess, ess och multiplicerar längs grenen, precis som med oberoende händelser."
+     "s": 211.07,
+     "e": 217.64,
+     "text": "Du följer grenen ess, ess och multiplicerar längs grenen. Varför gånger?"
     },
     {
-     "s": 217.84,
-     "e": 219.86,
+     "s": 218.44,
+     "e": 222.06,
+     "text": "Det första kortet blir ett ess i fyra fall av tio."
+    },
+    {
+     "s": 222.86,
+     "e": 227.76,
+     "text": "Av de gångerna blir det andra kortet också ett ess i tre fall av nio."
+    },
+    {
+     "s": 228.56,
+     "e": 232.55,
+     "text": "Tre niondelar av fyra tiondelar räknar du med gånger."
+    },
+    {
+     "s": 233.35,
+     "e": 236.07,
      "text": "Det kallas multiplikationsprincipen."
     },
     {
-     "s": 220.66,
-     "e": 223.76,
-     "text": "Det enda nya är att den andra sannolikheten har ändrats."
-    },
-    {
-     "s": 224.56,
-     "e": 226.96,
+     "s": 236.66,
+     "e": 239.06,
      "text": "Fyra tiondelar gånger tre niondelar."
     },
     {
-     "s": 227.76,
-     "e": 232.54,
+     "s": 239.86,
+     "e": 244.64,
      "text": "Överst blir fyra gånger tre tolv, och nederst blir tio gånger nio nittio."
     },
     {
-     "s": 233.34,
-     "e": 237.52,
+     "s": 245.44,
+     "e": 249.62,
      "text": "Tolv nittiondelar är ungefär tretton procent, så det händer inte så ofta."
     },
     {
-     "s": 238.62,
-     "e": 241.4,
+     "s": 250.72,
+     "e": 253.5,
      "text": "Nu till Thorps fråga, minst ett ess."
     },
     {
-     "s": 242.2,
-     "e": 246.84,
+     "s": 254.3,
+     "e": 258.94,
      "text": "Det betyder ett ess eller två ess, och i trädet finns det tre sådana grenar."
     },
     {
-     "s": 247.64,
-     "e": 251.78,
+     "s": 259.74,
+     "e": 263.88,
      "text": "Ess och ess, ess och inte ess, och inte ess och ess."
     },
     {
-     "s": 252.58,
-     "e": 254.96,
+     "s": 264.68,
+     "e": 267.06,
      "text": "Du kunde räkna ut alla tre och lägga ihop dem."
     },
     {
-     "s": 256.34,
-     "e": 259.36,
+     "s": 268.44,
+     "e": 271.46,
      "text": "Men det blir mycket att räkna, och det finns ett kortare sätt."
     },
     {
-     "s": 260.46,
-     "e": 264.92,
+     "s": 272.56,
+     "e": 277.02,
      "text": "Bara en gren saknar ess helt, och det är inte ess och inte ess."
     },
     {
-     "s": 265.72,
-     "e": 268.98,
+     "s": 277.82,
+     "e": 281.08,
      "text": "Den grenen är sex tiondelar gånger fem niondelar."
     },
     {
-     "s": 269.78,
-     "e": 275.16,
+     "s": 281.88,
+     "e": 287.26,
      "text": "Sex gånger fem är trettio, och tio gånger nio är nittio, så det blir trettio nittiondelar."
     },
     {
-     "s": 275.96,
-     "e": 279.4,
+     "s": 288.06,
+     "e": 291.5,
      "text": "Trettio går tre gånger i nittio, så det är en tredjedel."
     },
     {
-     "s": 280.2,
-     "e": 284.06,
+     "s": 292.3,
+     "e": 296.16,
      "text": "Sannolikheten att Thorp inte får något ess alls är en tredjedel."
     },
     {
-     "s": 285.16,
-     "e": 289.38,
+     "s": 297.26,
+     "e": 301.48,
      "text": "Antingen får Thorp minst ett ess, eller så får han inget ess alls."
     },
     {
-     "s": 290.18,
-     "e": 291.66,
+     "s": 302.28,
+     "e": 303.76,
      "text": "Något tredje kan inte hända."
     },
     {
-     "s": 292.46,
-     "e": 295.06,
+     "s": 304.56,
+     "e": 307.16,
      "text": "Så de två sannolikheterna är ett tillsammans."
     },
     {
-     "s": 296.14,
-     "e": 299.42,
+     "s": 308.24,
+     "e": 311.52,
      "text": "Två sådana händelser kallas varandras komplementhändelser."
     },
     {
-     "s": 300.22,
-     "e": 303.38,
+     "s": 312.32,
+     "e": 315.48,
      "text": "Inget ess är komplementhändelsen till minst ett ess."
     },
     {
-     "s": 304.48,
-     "e": 305.86,
+     "s": 316.58,
+     "e": 317.96,
      "text": "Det kan du skriva som en regel."
     },
     {
-     "s": 306.66,
-     "e": 311.26,
+     "s": 318.76,
+     "e": 323.36,
      "text": "Pe av minst ett ess är lika med ett minus pe av inget ess."
     },
     {
-     "s": 312.06,
-     "e": 314.18,
+     "s": 324.16,
+     "e": 326.28,
      "text": "Här blir det ett minus en tredjedel."
     },
     {
-     "s": 314.98,
-     "e": 319.52,
+     "s": 327.08,
+     "e": 331.62,
      "text": "Ett är tre tredjedelar, och tar du bort en tredjedel är två tredjedelar kvar."
     },
     {
-     "s": 320.32,
-     "e": 325.02,
+     "s": 332.42,
+     "e": 337.12,
      "text": "Thorp får alltså minst ett ess i två fall av tre, och det är ganska ofta."
     },
     {
-     "s": 326.12,
-     "e": 329.8,
+     "s": 338.22,
+     "e": 341.9,
      "text": "Tänk om kortgivaren i stället lade tillbaka varje kort och blandade igen."
     },
     {
-     "s": 330.6,
-     "e": 334.4,
+     "s": 342.7,
+     "e": 346.5,
      "text": "Det kallas med återläggning, och då är korten oberoende händelser."
     },
     {
-     "s": 335.2,
-     "e": 338.8,
+     "s": 347.3,
+     "e": 350.9,
      "text": "Sannolikheten för inget ess är sex tiondelar båda gångerna."
     },
     {
-     "s": 339.6,
-     "e": 343.38,
+     "s": 351.7,
+     "e": 355.48,
      "text": "Sex tiondelar gånger sex tiondelar är trettiosex hundradelar."
     },
     {
-     "s": 344.18,
-     "e": 347.76,
+     "s": 356.28,
+     "e": 359.86,
      "text": "Minst ett ess blir då ett minus trettiosex hundradelar."
     },
     {
-     "s": 348.56,
-     "e": 352.14,
+     "s": 360.66,
+     "e": 364.24,
      "text": "Ett är hundra hundradelar, så det blir sextiofyra hundradelar,"
     },
     {
-     "s": 352.5,
-     "e": 354.14,
+     "s": 364.6,
+     "e": 366.24,
      "text": "alltså sextiofyra procent."
     },
     {
-     "s": 355.24,
-     "e": 359.3,
+     "s": 367.34,
+     "e": 371.4,
      "text": "Utan återläggning var det två tredjedelar, ungefär sextiosju procent,"
     },
     {
-     "s": 359.56,
-     "e": 361.78,
+     "s": 371.66,
+     "e": 373.88,
      "text": "så det är lite mer. Varför?"
     },
     {
-     "s": 362.58,
-     "e": 367.4,
+     "s": 374.68,
+     "e": 379.5,
      "text": "När ett kort som inte är ess försvinner, blir essen en större del av korten som är kvar."
     },
     {
-     "s": 368.2,
-     "e": 374.28,
+     "s": 380.3,
+     "e": 386.38,
      "text": "Regeln ett minus pe av inget ess fungerar både med beroende och oberoende händelser."
     },
     {
-     "s": 376.78,
-     "e": 381.38,
+     "s": 388.88,
+     "e": 393.48,
      "text": "Thorp spelar på just det här sättet, och han håller räkningen på korten som har kommit."
     },
     {
-     "s": 382.18,
-     "e": 387.78,
+     "s": 394.28,
+     "e": 399.88,
      "text": "När många ess och tior är kvar i leken satsar han mycket, och när de är slut satsar han lite."
     },
     {
-     "s": 388.58,
-     "e": 392.74,
+     "s": 400.68,
+     "e": 404.84,
      "text": "På en enda helg vid sjön Tahoe vinner han elvatusen dollar."
     },
     {
-     "s": 393.96,
-     "e": 399.92,
+     "s": 406.06,
+     "e": 412.02,
      "text": "Men kasinona märker vad han gör, och kortgivarna börjar blanda om leken långt innan korten tar slut."
     },
     {
-     "s": 400.74,
-     "e": 404.34,
+     "s": 412.84,
+     "e": 416.44,
      "text": "Senare spelar många kasinon med flera kortlekar samtidigt."
     },
     {
-     "s": 405.14,
-     "e": 407.56,
+     "s": 417.24,
+     "e": 419.66,
      "text": "Thorp blir igenkänd och får inte spela längre."
     },
     {
-     "s": 408.66,
-     "e": 414.76,
+     "s": 420.76,
+     "e": 426.86,
      "text": "Så han klär ut sig, sätter på sig ett lösskägg och andra glasögon och går tillbaka till spelbordet."
     },
     {
-     "s": 415.58,
-     "e": 420.9,
+     "s": 427.68,
+     "e": 433,
      "text": "Det går bra för Thorp, men kasinot tjänar ändå pengar, eftersom de andra spelarna inte"
     },
     {
-     "s": 420.94,
-     "e": 422.32,
+     "s": 433.04,
+     "e": 434.42,
      "text": "räknar korten som han gör."
     },
     {
-     "s": 423.42,
-     "e": 427.42,
+     "s": 435.52,
+     "e": 439.52,
      "text": "År nittonhundrasextiotvå ger Thorp ut en bok om hur man räknar korten,"
     },
     {
-     "s": 427.84,
-     "e": 430.44,
+     "s": 439.94,
+     "e": 442.54,
      "text": "och den säljs i hundratusentals exemplar."
     },
     {
-     "s": 431.26,
-     "e": 434.7,
+     "s": 443.36,
+     "e": 446.8,
      "text": "Senare slutar han spela och använder matten på börsen i stället."
     },
     {
-     "s": 435.5,
-     "e": 436.98,
+     "s": 447.6,
+     "e": 449.08,
      "text": "Men en fråga står kvar."
     },
     {
-     "s": 437.78,
-     "e": 442.16,
+     "s": 449.88,
+     "e": 454.26,
      "text": "Kan man räkna korten, om kortgivaren blandar leken efter varje runda?"
     },
     {
-     "s": 444.66,
-     "e": 445.76,
+     "s": 456.76,
+     "e": 457.86,
      "text": "Nu är det din tur."
     },
     {
-     "s": 446.56,
-     "e": 449.74,
+     "s": 458.66,
+     "e": 461.84,
      "text": "Fem kort är kvar i leken, och två av dem är ess."
     },
     {
-     "s": 450.54,
-     "e": 453.42,
+     "s": 462.64,
+     "e": 465.52,
      "text": "Du får två kort, och korten läggs inte tillbaka."
     },
     {
-     "s": 454.22,
-     "e": 458.22,
+     "s": 466.32,
+     "e": 470.32,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 459.1,
-     "e": 463.1,
+     "s": 471.2,
+     "e": 475.2,
      "text": "Hur stor är sannolikheten att minst ett av korten är ett ess?"
     },
     {
-     "s": 464.16,
-     "e": 468.7,
+     "s": 476.26,
+     "e": 480.8,
      "text": "Först: Hur stor är sannolikheten att inget av korten är ett ess?"
     },
     {
-     "s": 469.5,
-     "e": 471.02,
+     "s": 481.6,
+     "e": 483.12,
      "text": "Det behöver du för att ta reda på det."
     },
     {
-     "s": 471.88,
-     "e": 475.9,
+     "s": 483.98,
+     "e": 488,
      "text": "Sen: Räkna ut sannolikheten för minst ett ess."
     }
    ]
