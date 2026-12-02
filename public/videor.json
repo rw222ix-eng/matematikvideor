@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-02T23:29:48.699Z",
+ "byggd": "2026-12-02T23:38:12.777Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -61043,7 +61043,7 @@
    "bokkapitel": {
     "Matematik 2c": 2
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2c-02-polynom-v4/ma2c-02-polynom-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2c-02-polynom-v5/ma2c-02-polynom-1080p.mp4",
    "moment": "Polynom",
    "kortnamn": "Polynom",
    "bygger": [
@@ -61069,7 +61069,7 @@
    ],
    "beskrivning": "Sommaren 1822 har Charles Babbage byggt en liten räknemaskin av mässing i sitt hem i London. Den räknar ut värdena av x² + x + 41. Vi tar reda på vilka uttryck maskinen klarar: termer, konstantterm, polynom, gradtal, fullständiga polynom och binom. Sedan multiplicerar vi ut (x + 2)(x − 5) med en rektangel och mallen (a + b)(c + d).",
    "youtube": null,
-   "langd": 366,
+   "langd": 374,
    "omslag": "omslag/ma2c-02-polynom.jpg?v=02cccca0",
    "omslagRen": "omslag/ma2c-02-polynom-ren.jpg?v=18614b6b",
    "omslagStor": null,
@@ -61116,34 +61116,34 @@
     },
     {
      "t": 183,
-     "text": "Det är lättare att förstå med en bild, så tänk dig en rektangel. Den ena sidan är x plus två, och den andra sidan är x plus tre. Arean är sidorna gånger varandra, x plus två gånger x plus tre. Dela nu rektangeln i fyra rutor, så kan vi räkna ut varje ruta för sig."
+     "text": "Det är lättare att förstå med en bild. Men en sida kan inte vara minus fem lång, så vi börjar med ett lättare exempel. Tänk dig en rektangel. Den ena sidan är x plus två, och den andra sidan är x plus tre. Arean är sidorna gånger varandra, x plus två gånger x plus tre. Dela nu rektangeln i fyra rutor, så kan vi räkna ut varje ruta för sig."
     },
     {
-     "t": 203,
+     "t": 210,
      "text": "Hur stor är den stora rutan? Den är x gånger x, alltså x i kvadrat. Rutan bredvid är x gånger tre, så den blir tre x. Rutan under är två gånger x, och det ger två x. Den lilla rutan är två gånger tre, och det är sex. Lägg ihop rutorna, så är hela arean x i kvadrat plus tre x plus två x plus sex. Tre x och två x är fem x, så svaret är x i kvadrat plus fem x plus sex."
     },
     {
-     "t": 237,
+     "t": 244,
      "text": "Ser du vad vi gjorde? Varje term i den ena parentesen gångrade vi med varje term i den andra. Med bokstäver ser samma regel ut så här. Parentesen a plus b, gånger parentesen c plus d, är lika med a c plus a d plus b c plus b d. Fyra rutor ger fyra produkter."
     },
     {
-     "t": 260,
+     "t": 268,
      "text": "Då tar vi Babbages uttryck, x plus två gånger x minus fem, och sätter in det i regeln. Här är a lika med x, b är två, c är x och d är minus fem. Först a c, x gånger x, alltså x i kvadrat. Sen a d, x gånger minus fem, så det blir minus fem x. Sen b c, två gånger x, och det ger två x. Sist b d, två gånger minus fem. Plus gånger minus blir minus, så den sista produkten blir minus tio."
     },
     {
-     "t": 298,
+     "t": 306,
      "text": "Nu lägger vi ihop minus fem x plus två x. Tänk dig att du går fem steg bakåt och sen två steg framåt. Då har du kommit tre steg bakåt, så det blir minus tre x. Svaret är x i kvadrat minus tre x minus tio. Den högsta exponenten är två, så gradtalet är två, och Babbages maskin klarar det."
     },
     {
-     "t": 324,
+     "t": 332,
      "text": "Humphry Davy läser brevet, och året efter får Babbage pengar av staten för att bygga en stor maskin. Han arbetar med den i tio år, men den blir aldrig färdig."
     },
     {
-     "t": 336,
+     "t": 343,
      "text": "Långt senare, år nittonhundranittioett, byggde Science Museum i London en av hans maskiner efter hans egna ritningar. Den räknar rätt, och i dag står den i museet."
     },
     {
-     "t": 349,
+     "t": 357,
      "text": "Nu är det din tur. Uttrycket är x plus fyra, gånger x minus två. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: multiplicera ut och förenkla. Sen: vilken är konstanttermen?"
     }
    ],
@@ -61179,28 +61179,28 @@
      "typ": "matte"
     },
     {
-     "t": 237,
+     "t": 244,
      "rubrik": "Mallen (a + b)(c + d)",
      "typ": "matte"
     },
     {
-     "t": 260,
+     "t": 268,
      "rubrik": "(x + 2)(x − 5) = x² − 3x − 10",
      "typ": "matte"
     },
     {
-     "t": 324,
+     "t": 332,
      "rubrik": "Den stora maskinen",
      "typ": "historia"
     },
     {
-     "t": 349,
+     "t": 357,
      "rubrik": "(x + 4)(x − 2)",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 349,
+    "notisFran": 357,
     "fraga": "Uttrycket är (x + 4)(x − 2). Du ska svara på två frågor.",
     "slut": [
      "Först: multiplicera ut och förenkla.",
@@ -61301,7 +61301,7 @@
     ],
     "ledtrad": {
      "text": "Gör som med (x + 2)(x − 5). Här är a = x, b = 4, c = x och d = −2. Räkna a c, a d, b c och b d, och lägg sedan ihop termerna med x.",
-     "t": 260
+     "t": 268
     },
     "losning": [
      "a = x, b = 4, c = x och d = −2.",
@@ -61526,198 +61526,208 @@
      "text": "Vi måste multiplicera ut det först, och det är det svåraste vi gör i dag."
     },
     {
-     "s": 183.18,
-     "e": 186.58,
-     "text": "Det är lättare att förstå med en bild, så tänk dig en rektangel."
+     "s": 183.13,
+     "e": 185.56,
+     "text": "Det är lättare att förstå med en bild."
     },
     {
-     "s": 187.38,
-     "e": 191.66,
+     "s": 186.36,
+     "e": 191.69,
+     "text": "Men en sida kan inte vara minus fem lång, så vi börjar med ett lättare exempel."
+    },
+    {
+     "s": 192.49,
+     "e": 194.44,
+     "text": "Tänk dig en rektangel."
+    },
+    {
+     "s": 195.03,
+     "e": 199.31,
      "text": "Den ena sidan är x plus två, och den andra sidan är x plus tre."
     },
     {
-     "s": 192.46,
-     "e": 196.8,
+     "s": 200.11,
+     "e": 204.45,
      "text": "Arean är sidorna gånger varandra, x plus två gånger x plus tre."
     },
     {
-     "s": 197.6,
-     "e": 202.16,
+     "s": 205.25,
+     "e": 209.81,
      "text": "Dela nu rektangeln i fyra rutor, så kan vi räkna ut varje ruta för sig."
     },
     {
-     "s": 203.26,
-     "e": 204.92,
+     "s": 210.91,
+     "e": 212.57,
      "text": "Hur stor är den stora rutan?"
     },
     {
-     "s": 205.72,
-     "e": 208.94,
+     "s": 213.37,
+     "e": 216.59,
      "text": "Den är x gånger x, alltså x i kvadrat."
     },
     {
-     "s": 209.74,
-     "e": 213.26,
+     "s": 217.39,
+     "e": 220.91,
      "text": "Rutan bredvid är x gånger tre, så den blir tre x."
     },
     {
-     "s": 214.06,
-     "e": 217.56,
+     "s": 221.71,
+     "e": 225.21,
      "text": "Rutan under är två gånger x, och det ger två x."
     },
     {
-     "s": 218.36,
-     "e": 221.56,
+     "s": 226.01,
+     "e": 229.21,
      "text": "Den lilla rutan är två gånger tre, och det är sex."
     },
     {
-     "s": 222.54,
-     "e": 228.86,
+     "s": 230.19,
+     "e": 236.51,
      "text": "Lägg ihop rutorna, så är hela arean x i kvadrat plus tre x plus två x plus sex."
     },
     {
-     "s": 229.7,
-     "e": 236.16,
+     "s": 237.35,
+     "e": 243.81,
      "text": "Tre x och två x är fem x, så svaret är x i kvadrat plus fem x plus sex."
     },
     {
-     "s": 237.26,
-     "e": 238.26,
+     "s": 244.91,
+     "e": 245.91,
      "text": "Ser du vad vi gjorde?"
     },
     {
-     "s": 238.88,
-     "e": 243.22,
+     "s": 246.53,
+     "e": 250.87,
      "text": "Varje term i den ena parentesen gångrade vi med varje term i den andra."
     },
     {
-     "s": 244.02,
-     "e": 246.34,
+     "s": 251.67,
+     "e": 253.99,
      "text": "Med bokstäver ser samma regel ut så här."
     },
     {
-     "s": 247.14,
-     "e": 256.28,
+     "s": 254.79,
+     "e": 263.93,
      "text": "Parentesen a plus b, gånger parentesen c plus d, är lika med a c plus a d plus b c plus b d."
     },
     {
-     "s": 257.16,
-     "e": 259.4,
+     "s": 264.81,
+     "e": 267.05,
      "text": "Fyra rutor ger fyra produkter."
     },
     {
-     "s": 260.5,
-     "e": 266.04,
+     "s": 268.15,
+     "e": 273.69,
      "text": "Då tar vi Babbages uttryck, x plus två gånger x minus fem, och sätter in det i regeln."
     },
     {
-     "s": 266.84,
-     "e": 273.14,
+     "s": 274.49,
+     "e": 280.79,
      "text": "Här är a lika med x, b är två, c är x och d är minus fem."
     },
     {
-     "s": 273.94,
-     "e": 278.18,
+     "s": 281.59,
+     "e": 285.83,
      "text": "Först a c, x gånger x, alltså x i kvadrat."
     },
     {
-     "s": 278.98,
-     "e": 283.86,
+     "s": 286.63,
+     "e": 291.51,
      "text": "Sen a d, x gånger minus fem, så det blir minus fem x."
     },
     {
-     "s": 284.66,
-     "e": 288.74,
+     "s": 292.31,
+     "e": 296.39,
      "text": "Sen b c, två gånger x, och det ger två x."
     },
     {
-     "s": 289.54,
-     "e": 292.56,
+     "s": 297.19,
+     "e": 300.21,
      "text": "Sist b d, två gånger minus fem."
     },
     {
-     "s": 293.36,
-     "e": 297.72,
+     "s": 301.01,
+     "e": 305.37,
      "text": "Plus gånger minus blir minus, så den sista produkten blir minus tio."
     },
     {
-     "s": 298.82,
-     "e": 301.78,
+     "s": 306.47,
+     "e": 309.43,
      "text": "Nu lägger vi ihop minus fem x plus två x."
     },
     {
-     "s": 302.58,
-     "e": 306.24,
+     "s": 310.23,
+     "e": 313.89,
      "text": "Tänk dig att du går fem steg bakåt och sen två steg framåt."
     },
     {
-     "s": 307.04,
-     "e": 311.02,
+     "s": 314.69,
+     "e": 318.67,
      "text": "Då har du kommit tre steg bakåt, så det blir minus tre x."
     },
     {
-     "s": 311.88,
-     "e": 315.88,
+     "s": 319.53,
+     "e": 323.53,
      "text": "Svaret är x i kvadrat minus tre x minus tio."
     },
     {
-     "s": 316.68,
-     "e": 322.34,
+     "s": 324.33,
+     "e": 329.99,
      "text": "Den högsta exponenten är två, så gradtalet är två, och Babbages maskin klarar det."
     },
     {
-     "s": 324.84,
-     "e": 329.72,
+     "s": 332.49,
+     "e": 337.37,
      "text": "Humphry Davy läser brevet, och året efter får Babbage pengar av staten för att bygga"
     },
     {
-     "s": 329.78,
-     "e": 330.8,
+     "s": 337.43,
+     "e": 338.45,
      "text": "en stor maskin."
     },
     {
-     "s": 331.6,
-     "e": 335,
+     "s": 339.25,
+     "e": 342.65,
      "text": "Han arbetar med den i tio år, men den blir aldrig färdig."
     },
     {
-     "s": 336.1,
-     "e": 341.94,
+     "s": 343.75,
+     "e": 349.59,
      "text": "Långt senare, år nittonhundranittioett, byggde Science Museum i London en av hans maskiner"
     },
     {
-     "s": 342.02,
-     "e": 343.36,
+     "s": 349.67,
+     "e": 351.01,
      "text": "efter hans egna ritningar."
     },
     {
-     "s": 344.16,
-     "e": 346.9,
+     "s": 351.81,
+     "e": 354.55,
      "text": "Den räknar rätt, och i dag står den i museet."
     },
     {
-     "s": 349.4,
-     "e": 350.4,
+     "s": 357.05,
+     "e": 358.05,
      "text": "Nu är det din tur."
     },
     {
-     "s": 351.1,
-     "e": 354.38,
+     "s": 358.75,
+     "e": 362.03,
      "text": "Uttrycket är x plus fyra, gånger x minus två."
     },
     {
-     "s": 355.18,
-     "e": 358.92,
+     "s": 362.83,
+     "e": 366.57,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 359.72,
-     "e": 362.14,
+     "s": 367.37,
+     "e": 369.79,
      "text": "Först: multiplicera ut och förenkla."
     },
     {
-     "s": 362.94,
-     "e": 365.3,
+     "s": 370.59,
+     "e": 372.95,
      "text": "Sen: vilken är konstanttermen?"
     }
    ]
