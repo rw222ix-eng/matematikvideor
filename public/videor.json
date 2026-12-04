@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-04T21:44:06.575Z",
+ "byggd": "2026-12-04T21:54:57.967Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -3491,7 +3491,7 @@
    "bokkapitel": {
     "Matematik 1c": 2
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k2-02-formler-och-modeller-v15/ma1c-k2-02-formler-och-modeller-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k2-02-formler-och-modeller-v16/ma1c-k2-02-formler-och-modeller-1080p.mp4",
    "moment": "Sätta in i formler och lösa ut en variabel",
    "kortnamn": "Lösa ut en variabel",
    "bygger": [
@@ -3511,7 +3511,7 @@
    ],
    "beskrivning": "Kung Alfred i södra England på 880-talet hade inga klockor. Han lät göra sex ljus med tolv streck på varje, och de räckte ett helt dygn. Ur hans tal ställer vi upp formeln L = 12 − 3t och förklarar beroende och oberoende variabel. Vi sätter in i formeln, löser ekvationen 3 = 12 − 3t med balansmetoden och löser ut t ur formeln. Sedan jämför vi två modeller, ett ljus i stilla luft och ett i blåst, och ser varför modellen bara gäller när 0 ≤ t ≤ 4.",
    "youtube": null,
-   "langd": 713,
+   "langd": 605,
    "omslag": "omslag/ma1c-k2-02-formler-och-modeller.jpg?v=5ec9bc95",
    "omslagRen": "omslag/ma1c-k2-02-formler-och-modeller-ren.jpg?v=07f4512f",
    "omslagStor": null,
@@ -3538,110 +3538,98 @@
     },
     {
      "t": 82,
-     "text": "Vi börjar med det Alfred vet. Sex ljus räcker i tjugofyra timmar, men hur länge räcker då ett ljus? Ljusen är ju lika långa och lika tjocka, så de brinner lika länge. Därför delar vi de tjugofyra timmarna lika mellan de sex ljusen. Tjugofyra delat med sex är fyra, för sex gånger fyra är tjugofyra. Ett ljus räcker i fyra timmar."
+     "text": "Vi börjar med det Alfred vet. Sex ljus räcker i tjugofyra timmar, men hur länge räcker då ett ljus? Vi delar de tjugofyra timmarna lika mellan de sex ljusen. Tjugofyra delat med sex är fyra, för sex gånger fyra är tjugofyra. Ett ljus räcker i fyra timmar."
     },
     {
-     "t": 107,
-     "text": "Nu tittar vi på bara ett ljus. Det har tolv streck och brinner i fyra timmar. Hur många streck brinner ner varje timme? Strecken har lika långt mellanrum, så varje timme brinner lika många streck. Därför delar vi tolv streck på fyra timmar. Tolv delat med fyra är tre, för tre gånger fyra är tolv. Så ljuset brinner ner tre streck varje timme."
+     "t": 103,
+     "text": "Nu tittar vi på bara ett ljus. Det har tolv streck och brinner i fyra timmar. Hur många streck brinner ner varje timme? Vi delar tolv streck på fyra timmar. Tolv delat med fyra är tre, för tre gånger fyra är tolv. Så ljuset brinner ner tre streck varje timme."
     },
     {
-     "t": 134,
+     "t": 125,
      "text": "Men prästen ser ju strecken som är kvar, inte strecken som har brunnit. Därför gör vi en tabell över strecken som är kvar, timme för timme. När ljuset tänds är alla tolv streck kvar. Efter en timme har tre streck brunnit ner. Då är tolv minus tre kvar, och det blir nio."
     },
     {
-     "t": 154,
+     "t": 145,
      "text": "Efter två timmar har tre streck brunnit, och sen tre till. Det är tre gånger två, alltså sex streck. Så då är tolv minus sex kvar, och det blir sex."
     },
     {
-     "t": 167,
+     "t": 157,
      "text": "Varje rad följer samma mönster. Vi börjar på tolv, och sen drar vi bort tre för varje timme. Den regeln skriver vi nu med bokstäver, så att den gäller för alla tider. Antalet timmar kallar vi t, och antalet streck som är kvar kallar vi L. Då blir regeln L är lika med tolv minus tre t. Tre t betyder tre gånger t. Det är strecken som har brunnit ner efter t timmar."
     },
     {
-     "t": 195,
+     "t": 186,
      "text": "En regel med bokstäver kallas en formel. Du stoppar in en tid i formeln, och ut kommer hur många streck som är kvar. Bokstäverna t och L kan stå för olika tal, och därför kallas de variabler."
     },
     {
-     "t": 210,
-     "text": "Talet tolv ändras inte, för tolv är strecken när ljuset tänds. Men minus tre t ändras med tiden, eftersom tre streck till försvinner varje timme."
+     "t": 200,
+     "text": "Hur många streck är kvar efter fyra timmar? Då byter vi ut t mot fyra, och det kallas att sätta in. Nu står det tolv minus tre gånger fyra. Kom ihåg att gånger räknas före minus. Tre gånger fyra är tolv, så det blir tolv minus tolv, alltså noll. Inga streck är kvar."
     },
     {
      "t": 222,
-     "text": "Men det är lätt att skriva plus här i stället för minus. Då blir formeln L är lika med tolv plus tre t. Vi provar den med en timme och får tolv plus tre, och det är femton. Men ljuset har ju bara tolv streck, och det blir kortare för varje timme. Därför ska det stå minus."
+     "text": "Antalet streck som är kvar beror på hur länge ljuset har brunnit. Därför kallas L den beroende variabeln. Men tiden kan vi välja själva, så t kallas den oberoende variabeln."
     },
     {
-     "t": 243,
-     "text": "Hur många streck är kvar efter fyra timmar? Då byter vi ut t mot fyra, och det kallas att sätta in. Nu står det tolv minus tre gånger fyra. Kom ihåg att gånger räknas före minus. Tre gånger fyra är tolv, så det blir tolv minus tolv, alltså noll. Inga streck är kvar. Det stämmer, för ett ljus räcker ju i fyra timmar."
+     "t": 235,
+     "text": "Nu kan vi svara på prästens fråga. Tre streck är kvar på hans ljus. Hur länge har ljuset brunnit? Tänk först på själva ljuset. Tolv streck fanns från början och tre är kvar, så nio streck har brunnit ner. Varje timme brinner tre streck. Nio streck tar alltså tre timmar."
     },
     {
-     "t": 269,
-     "text": "Antalet streck som är kvar beror på hur länge ljuset har brunnit. Därför kallas L den beroende variabeln. Men tiden kan vi välja själva, så t kallas den oberoende variabeln. Nyss valde vi till exempel fyra timmar, och sen gav formeln oss strecken som var kvar."
+     "t": 260,
+     "text": "Med ljuset gick det lätt, för talen gick jämnt upp. Men när talen inte går jämnt upp, är strecken svåra att räkna i huvudet. Formeln fungerar alltid, så vi gör samma sak med formeln också. Tre streck är kvar, så vi sätter in tre i stället för L. Då står det tre är lika med tolv minus tre t. Nu vet vi inte vad t är. En likhet med ett okänt tal kallas en ekvation."
     },
     {
      "t": 288,
-     "text": "Nu kan vi svara på prästens fråga. Tre streck är kvar på hans ljus. Hur länge har ljuset brunnit? Tänk först på själva ljuset, där tolv streck fanns från början och tre är kvar. Så tolv minus tre, alltså nio streck, har brunnit ner. Varje timme brinner tre streck. Hur många gånger tre blir nio? Tre gånger, för tre gånger tre är nio. Så ljuset har brunnit i tre timmar."
-    },
-    {
-     "t": 319,
-     "text": "Med ljuset gick det lätt, för talen gick jämnt upp. Men när talen inte går jämnt upp, är strecken svåra att räkna i huvudet. Formeln fungerar alltid, så vi gör samma sak med formeln också. Tre streck är kvar, så L är tre, och vi sätter in tre i stället för L. Då står det tre är lika med tolv minus tre t. Nu vet vi inte vad t är. En likhet med ett okänt tal kallas en ekvation."
-    },
-    {
-     "t": 349,
-     "text": "Formeln och ekvationen är lätta att blanda ihop. I formeln kan t vara vilken tid som helst, och L blir olika för olika tider. I ekvationen har vi satt in att L är tre. Där passar bara en enda tid, och den ska vi hitta."
-    },
-    {
-     "t": 366,
      "text": "Vi löser ekvationen med balansmetoden. Tänk dig att en ekvation är som en våg som väger jämnt. Likhetstecknet är mitten, och det som står på varje sida kallas ett led. Gör vi något med det ena ledet, måste vi göra samma sak med det andra. Annars tippar vågen."
     },
     {
-     "t": 385,
-     "text": "Vi vill ha t ensamt, för det är t vi letar efter. Men nu har tre t ett minus framför sig. Därför samlar vi tre t till vänster, där det får plus framför sig. Till höger står tolv minus tre t. Hur blir vi av med minus tre t? Vi lägger till tre t. Minus tre t plus tre t är noll, precis som när du tar bort tre och lägger tillbaka tre. Och vi lägger till tre t i båda leden, så att vågen inte tippar. Då står det tre plus tre t är lika med tolv."
+     "t": 308,
+     "text": "Vi vill ha t ensamt, för det är t vi letar efter. Men nu har tre t ett minus framför sig. Därför samlar vi tre t till vänster, där det får plus framför sig. Till höger står tolv minus tre t. Hur blir vi av med minus tre t? Vi lägger till tre t. Minus tre t plus tre t är noll. Och vi lägger till tre t i båda leden, så att vågen inte tippar. Då står det tre plus tre t är lika med tolv."
     },
     {
-     "t": 422,
-     "text": "Till vänster står tre plus tre t. Vi vill bara ha kvar tre t, så vi drar bort tre från båda leden. Tolv minus tre är nio, så då står det tre t är lika med nio. Tre t är tre gånger t, och gånger tre tar vi bort genom att dela med tre. Så vi delar båda leden med tre. Nio delat med tre är tre, så t är lika med tre. Ljuset har brunnit i tre timmar. Samma svar som när vi tänkte med ljuset."
+     "t": 342,
+     "text": "Till vänster står tre plus tre t. Vi vill bara ha kvar tre t, så vi drar bort tre från båda leden. Tolv minus tre är nio, så då står det tre t är lika med nio. Gånger tre tar vi bort genom att dela båda leden med tre. Nio delat med tre är tre, så t är lika med tre. Ljuset har brunnit i tre timmar. Samma svar som när vi tänkte med ljuset."
     },
     {
-     "t": 454,
-     "text": "Men prästen vill inte lösa en ny ekvation varje gång han tittar på ljuset. Det skulle ta lång tid. Finns det ett enklare sätt? Jo, vi skriver om formeln så att t står ensamt, och det kallas att lösa ut t. Vi gör samma tre steg som nyss. Men nu står L där talet tre stod."
+     "t": 370,
+     "text": "Men prästen vill inte lösa en ny ekvation varje gång han tittar på ljuset. Finns det ett enklare sätt? Jo, vi skriver om formeln så att t står ensamt, och det kallas att lösa ut t. Vi gör samma tre steg som nyss. Men nu står L där talet tre stod."
     },
     {
-     "t": 475,
+     "t": 389,
      "text": "Först lägger vi till tre t i båda leden. Då står det L plus tre t är lika med tolv. Sen drar vi bort L från båda leden, och då står det tre t är lika med tolv minus L. Till sist delar vi båda leden med tre. Då står det t är lika med tolv minus L, delat med tre."
     },
     {
-     "t": 496,
-     "text": "Vad betyder den formeln i bilden? Tolv minus L är strecken som har brunnit ner. Varje timme brinner tre streck, så strecken delat med tre blir timmarna. Vi provar formeln när nio streck är kvar. Tolv minus nio är tre, och tre delat med tre är ett, alltså en timme. I tabellen var det nio streck kvar efter en timme. Det stämmer."
+     "t": 410,
+     "text": "Vad betyder den formeln i bilden? Tolv minus L är strecken som har brunnit ner. Varje timme brinner tre streck, så strecken delat med tre blir timmarna."
     },
     {
-     "t": 523,
+     "t": 423,
      "text": "Men ljusen brann inte alltid lika fort. Vinden blåste in genom kyrkornas dörrar och fönster, och genom tältet när Alfred reste. I blåsten brann ljusen ut för tidigt."
     },
     {
-     "t": 536,
+     "t": 436,
      "text": "Säg att ett ljus i blåsten brinner ner fyra streck varje timme. Då drar vi bort fyra för varje timme i stället för tre. Formeln blir L är lika med tolv minus fyra t. Nu har du två formler, en för stilla luft och en för blåst. En formel som beskriver något i verkligheten kallas en modell."
     },
     {
-     "t": 558,
+     "t": 458,
      "text": "Hur stor skillnad gör blåsten? Vi jämför modellerna efter två timmar, så vi sätter in två i båda. Hur många streck är kvar i stilla luft? Tolv minus tre gånger två är tolv minus sex, alltså sex. Och i blåsten? Tolv minus fyra gånger två är tolv minus åtta. Där blir det fyra. Prästen ser bara fyra streck kvar, och då tror han att det har gått mer än två timmar. Ljuset i blåsten visar fel tid."
     },
     {
-     "t": 589,
-     "text": "En modell gäller inte heller för alla tider. Hur många streck är kvar efter fem timmar? Vi sätter in fem timmar i Alfreds formel och får tolv minus tre gånger fem. Tre gånger fem är femton, så det blir tolv minus femton. Tänk dig att du har tolv streck och ska ta bort femton. Efter tolv är strecken slut, och tre fattas. Svaret blir minus tre. Men ett ljus kan inte ha minus tre streck kvar. Ett svar som inte kan stämma i verkligheten kallas orimligt."
+     "t": 488,
+     "text": "En modell gäller inte heller för alla tider. Hur många streck är kvar efter fem timmar? Vi sätter in fem timmar i Alfreds formel och får tolv minus tre gånger fem. Tre gånger fem är femton, så det blir tolv minus femton. Svaret blir minus tre. Men ett ljus kan inte ha minus tre streck kvar. Ett svar som inte kan stämma i verkligheten kallas orimligt."
     },
     {
-     "t": 625,
+     "t": 517,
      "text": "När gäller formeln då? Från att ljuset tänds tills det har brunnit ner, alltså från noll timmar till fyra timmar. Tänk dig timmarna på en tallinje, där formeln gäller på biten mellan noll och fyra. Noll och fyra får också vara med. Med tecken skriver vi noll är mindre än eller lika med t, som är mindre än eller lika med fyra."
     },
     {
-     "t": 652,
+     "t": 544,
      "text": "Alfred ville att ljusen skulle följa modellen, och därför lät han bygga en lykta av trä och oxhorn. Hantverkarna slipade hornet så tunt att ljuset lyste igenom, nästan som genom glas. Inne i lyktan brann ljusen i jämn takt, även när det blåste."
     },
     {
-     "t": 670,
+     "t": 563,
      "text": "Vi vet om ljusen och lyktan från en munk som hette Asser. Han levde hos Alfred och skrev en bok om kungens liv år åttahundranittiotre. I dag kallas kungen Alfred den store."
     },
     {
-     "t": 685,
+     "t": 577,
      "text": "Nu är det din tur. Ett ljus har tio streck, och det brinner ner två streck varje timme. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Hur länge har ljuset brunnit när fyra streck är kvar? Först: Skriv en formel för hur många streck L som är kvar efter t timmar. Sen: Använd formeln och räkna ut hur länge ljuset har brunnit."
     }
    ],
@@ -3667,83 +3655,68 @@
      "typ": "matte"
     },
     {
-     "t": 134,
+     "t": 125,
      "rubrik": "Tabellen",
      "typ": "matte"
     },
     {
-     "t": 167,
+     "t": 157,
      "rubrik": "Formeln L = 12 − 3t",
      "typ": "matte"
     },
     {
-     "t": 210,
-     "rubrik": "Det som ändras",
-     "typ": "matte"
-    },
-    {
-     "t": 222,
-     "rubrik": "Plus eller minus?",
-     "typ": "matte"
-    },
-    {
-     "t": 243,
+     "t": 200,
      "rubrik": "Sätta in i formeln",
      "typ": "matte"
     },
     {
-     "t": 269,
+     "t": 222,
      "rubrik": "Beroende och oberoende variabel",
      "typ": "matte"
     },
     {
-     "t": 288,
+     "t": 235,
      "rubrik": "Ekvationen 3 = 12 − 3t",
      "typ": "matte"
     },
     {
-     "t": 349,
-     "rubrik": "Formel eller ekvation?",
-     "typ": "matte"
-    },
-    {
-     "t": 366,
+     "t": 288,
      "rubrik": "Balansmetoden",
      "typ": "matte"
     },
     {
-     "t": 454,
+     "t": 370,
      "rubrik": "Lösa ut t",
      "typ": "matte"
     },
     {
-     "t": 523,
+     "t": 423,
      "rubrik": "Blåsten",
      "typ": "historia"
     },
     {
-     "t": 536,
+     "t": 436,
      "rubrik": "Två modeller",
      "typ": "matte"
     },
     {
-     "t": 589,
+     "t": 488,
      "rubrik": "Rimlighet: 0 ≤ t ≤ 4",
      "typ": "matte"
     },
     {
-     "t": 652,
+     "t": 544,
      "rubrik": "Lyktan av horn",
      "typ": "historia"
     },
     {
-     "t": 685,
+     "t": 577,
      "rubrik": "Din tur: tio streck",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 685,
+    "notisFran": 577,
     "fraga": "Ett ljus har 10 streck, och det brinner ner 2 streck varje timme. Du ska svara på två frågor. Hur länge har ljuset brunnit när 4 streck är kvar?",
     "slut": [
      "Först: Skriv en formel för hur många streck L som är kvar efter t timmar.",
@@ -3816,7 +3789,7 @@
     ],
     "ledtrad": {
      "text": "Börja på strecken när ljuset tänds och dra bort 2 för varje timme. Sätt sedan in L = 4 och lös ekvationen med balansmetoden.",
-     "t": 184
+     "t": 174
     },
     "losning": [
      "När ljuset tänds är 10 streck kvar, och varje timme brinner 2 streck ner.",
@@ -3929,753 +3902,633 @@
      "text": "Sex ljus räcker i tjugofyra timmar, men hur länge räcker då ett ljus?"
     },
     {
-     "s": 90.1,
-     "e": 94.14,
-     "text": "Ljusen är ju lika långa och lika tjocka, så de brinner lika länge."
+     "s": 90.05,
+     "e": 94.21,
+     "text": "Vi delar de tjugofyra timmarna lika mellan de sex ljusen."
     },
     {
-     "s": 94.94,
-     "e": 98.78,
-     "text": "Därför delar vi de tjugofyra timmarna lika mellan de sex ljusen."
-    },
-    {
-     "s": 99.58,
-     "e": 104,
+     "s": 94.88,
+     "e": 99.3,
      "text": "Tjugofyra delat med sex är fyra, för sex gånger fyra är tjugofyra."
     },
     {
-     "s": 104.8,
-     "e": 106.88,
+     "s": 100.1,
+     "e": 102.18,
      "text": "Ett ljus räcker i fyra timmar."
     },
     {
-     "s": 107.98,
-     "e": 109.66,
+     "s": 103.28,
+     "e": 104.96,
      "text": "Nu tittar vi på bara ett ljus."
     },
     {
-     "s": 110.46,
-     "e": 113.34,
+     "s": 105.76,
+     "e": 108.64,
      "text": "Det har tolv streck och brinner i fyra timmar."
     },
     {
-     "s": 114.14,
-     "e": 116.22,
+     "s": 109.44,
+     "e": 111.52,
      "text": "Hur många streck brinner ner varje timme?"
     },
     {
-     "s": 117.34,
-     "e": 121.9,
-     "text": "Strecken har lika långt mellanrum, så varje timme brinner lika många streck."
+     "s": 112.59,
+     "e": 115.79,
+     "text": "Vi delar tolv streck på fyra timmar."
     },
     {
-     "s": 122.7,
-     "e": 125.4,
-     "text": "Därför delar vi tolv streck på fyra timmar."
-    },
-    {
-     "s": 126.2,
-     "e": 130.14,
+     "s": 116.47,
+     "e": 120.41,
      "text": "Tolv delat med fyra är tre, för tre gånger fyra är tolv."
     },
     {
-     "s": 130.94,
-     "e": 133.78,
+     "s": 121.21,
+     "e": 124.05,
      "text": "Så ljuset brinner ner tre streck varje timme."
     },
     {
-     "s": 134.88,
-     "e": 138.64,
+     "s": 125.15,
+     "e": 128.91,
      "text": "Men prästen ser ju strecken som är kvar, inte strecken som har brunnit."
     },
     {
-     "s": 139.44,
-     "e": 143.08,
+     "s": 129.71,
+     "e": 133.35,
      "text": "Därför gör vi en tabell över strecken som är kvar, timme för timme."
     },
     {
-     "s": 143.88,
-     "e": 146.58,
+     "s": 134.15,
+     "e": 136.85,
      "text": "När ljuset tänds är alla tolv streck kvar."
     },
     {
-     "s": 147.38,
-     "e": 149.9,
+     "s": 137.65,
+     "e": 140.17,
      "text": "Efter en timme har tre streck brunnit ner."
     },
     {
-     "s": 150.7,
-     "e": 153.84,
+     "s": 140.97,
+     "e": 144.11,
      "text": "Då är tolv minus tre kvar, och det blir nio."
     },
     {
-     "s": 154.94,
-     "e": 158.48,
+     "s": 145.21,
+     "e": 148.75,
      "text": "Efter två timmar har tre streck brunnit, och sen tre till."
     },
     {
-     "s": 159.28,
-     "e": 162,
+     "s": 149.55,
+     "e": 152.27,
      "text": "Det är tre gånger två, alltså sex streck."
     },
     {
-     "s": 162.8,
-     "e": 165.92,
+     "s": 153.07,
+     "e": 156.19,
      "text": "Så då är tolv minus sex kvar, och det blir sex."
     },
     {
-     "s": 167.02,
-     "e": 169,
+     "s": 157.29,
+     "e": 159.27,
      "text": "Varje rad följer samma mönster."
     },
     {
-     "s": 169.8,
-     "e": 173.32,
+     "s": 160.07,
+     "e": 163.59,
      "text": "Vi börjar på tolv, och sen drar vi bort tre för varje timme."
     },
     {
-     "s": 174.12,
-     "e": 177.86,
+     "s": 164.39,
+     "e": 168.13,
      "text": "Den regeln skriver vi nu med bokstäver, så att den gäller för alla tider."
     },
     {
-     "s": 178.7,
-     "e": 183.2,
+     "s": 168.97,
+     "e": 173.47,
      "text": "Antalet timmar kallar vi t, och antalet streck som är kvar kallar vi L."
     },
     {
-     "s": 184,
-     "e": 188.08,
+     "s": 174.27,
+     "e": 178.35,
      "text": "Då blir regeln L är lika med tolv minus tre t."
     },
     {
-     "s": 188.88,
-     "e": 191.2,
+     "s": 179.15,
+     "e": 181.47,
      "text": "Tre t betyder tre gånger t."
     },
     {
-     "s": 192,
-     "e": 194.8,
+     "s": 182.27,
+     "e": 185.07,
      "text": "Det är strecken som har brunnit ner efter t timmar."
     },
     {
-     "s": 195.9,
-     "e": 198.44,
+     "s": 186.17,
+     "e": 188.71,
      "text": "En regel med bokstäver kallas en formel."
     },
     {
-     "s": 199.24,
-     "e": 203.3,
+     "s": 189.51,
+     "e": 193.57,
      "text": "Du stoppar in en tid i formeln, och ut kommer hur många streck som är kvar."
     },
     {
-     "s": 204.22,
-     "e": 209.18,
+     "s": 194.49,
+     "e": 199.45,
      "text": "Bokstäverna t och L kan stå för olika tal, och därför kallas de variabler."
     },
     {
-     "s": 210.28,
-     "e": 214.46,
-     "text": "Talet tolv ändras inte, för tolv är strecken när ljuset tänds."
-    },
-    {
-     "s": 215.26,
-     "e": 221.26,
-     "text": "Men minus tre t ändras med tiden, eftersom tre streck till försvinner varje timme."
-    },
-    {
-     "s": 222.44,
-     "e": 225.1,
-     "text": "Men det är lätt att skriva plus här i stället för minus."
-    },
-    {
-     "s": 225.9,
-     "e": 229.58,
-     "text": "Då blir formeln L är lika med tolv plus tre t."
-    },
-    {
-     "s": 230.42,
-     "e": 235.22,
-     "text": "Vi provar den med en timme och får tolv plus tre, och det är femton."
-    },
-    {
-     "s": 236.02,
-     "e": 239.96,
-     "text": "Men ljuset har ju bara tolv streck, och det blir kortare för varje timme."
-    },
-    {
-     "s": 240.76,
-     "e": 242.24,
-     "text": "Därför ska det stå minus."
-    },
-    {
-     "s": 243.34,
-     "e": 245.6,
+     "s": 200.54,
+     "e": 202.8,
      "text": "Hur många streck är kvar efter fyra timmar?"
     },
     {
-     "s": 246.4,
-     "e": 250.04,
+     "s": 203.6,
+     "e": 207.24,
      "text": "Då byter vi ut t mot fyra, och det kallas att sätta in."
     },
     {
-     "s": 250.84,
-     "e": 253.7,
+     "s": 208.04,
+     "e": 210.9,
      "text": "Nu står det tolv minus tre gånger fyra."
     },
     {
-     "s": 254.5,
-     "e": 257.18,
+     "s": 211.7,
+     "e": 214.38,
      "text": "Kom ihåg att gånger räknas före minus."
     },
     {
-     "s": 258,
-     "e": 262.78,
+     "s": 215.2,
+     "e": 219.98,
      "text": "Tre gånger fyra är tolv, så det blir tolv minus tolv, alltså noll."
     },
     {
-     "s": 263.58,
-     "e": 264.62,
+     "s": 220.78,
+     "e": 221.82,
      "text": "Inga streck är kvar."
     },
     {
-     "s": 265.42,
-     "e": 268.58,
-     "text": "Det stämmer, för ett ljus räcker ju i fyra timmar."
-    },
-    {
-     "s": 269.68,
-     "e": 273.14,
+     "s": 222.92,
+     "e": 226.38,
      "text": "Antalet streck som är kvar beror på hur länge ljuset har brunnit."
     },
     {
-     "s": 273.94,
-     "e": 276.46,
+     "s": 227.18,
+     "e": 229.7,
      "text": "Därför kallas L den beroende variabeln."
     },
     {
-     "s": 277.26,
-     "e": 281.5,
+     "s": 230.5,
+     "e": 234.74,
      "text": "Men tiden kan vi välja själva, så t kallas den oberoende variabeln."
     },
     {
-     "s": 282.36,
-     "e": 287.22,
-     "text": "Nyss valde vi till exempel fyra timmar, och sen gav formeln oss strecken som var kvar."
-    },
-    {
-     "s": 288.32,
-     "e": 290.2,
+     "s": 235.84,
+     "e": 237.72,
      "text": "Nu kan vi svara på prästens fråga."
     },
     {
-     "s": 291,
-     "e": 292.92,
+     "s": 238.52,
+     "e": 240.44,
      "text": "Tre streck är kvar på hans ljus."
     },
     {
-     "s": 293.72,
-     "e": 295.24,
+     "s": 241.24,
+     "e": 242.76,
      "text": "Hur länge har ljuset brunnit?"
     },
     {
-     "s": 296.18,
-     "e": 301.08,
-     "text": "Tänk först på själva ljuset, där tolv streck fanns från början och tre är kvar."
+     "s": 243.65,
+     "e": 246.13,
+     "text": "Tänk först på själva ljuset."
     },
     {
-     "s": 301.88,
-     "e": 305.7,
-     "text": "Så tolv minus tre, alltså nio streck, har brunnit ner."
+     "s": 246.93,
+     "e": 252.53,
+     "text": "Tolv streck fanns från början och tre är kvar, så nio streck har brunnit ner."
     },
     {
-     "s": 306.6,
-     "e": 308.72,
+     "s": 253.33,
+     "e": 255.85,
      "text": "Varje timme brinner tre streck."
     },
     {
-     "s": 309.52,
-     "e": 311.46,
-     "text": "Hur många gånger tre blir nio?"
+     "s": 256.65,
+     "e": 259.29,
+     "text": "Nio streck tar alltså tre timmar."
     },
     {
-     "s": 312.56,
-     "e": 315.18,
-     "text": "Tre gånger, för tre gånger tre är nio."
-    },
-    {
-     "s": 315.98,
-     "e": 318.1,
-     "text": "Så ljuset har brunnit i tre timmar."
-    },
-    {
-     "s": 319.2,
-     "e": 322.12,
+     "s": 260.27,
+     "e": 263.19,
      "text": "Med ljuset gick det lätt, för talen gick jämnt upp."
     },
     {
-     "s": 322.92,
-     "e": 326.88,
+     "s": 263.99,
+     "e": 267.95,
      "text": "Men när talen inte går jämnt upp, är strecken svåra att räkna i huvudet."
     },
     {
-     "s": 327.68,
-     "e": 331.56,
+     "s": 268.75,
+     "e": 272.63,
      "text": "Formeln fungerar alltid, så vi gör samma sak med formeln också."
     },
     {
-     "s": 332.36,
-     "e": 337.08,
-     "text": "Tre streck är kvar, så L är tre, och vi sätter in tre i stället för L."
+     "s": 273.38,
+     "e": 277.14,
+     "text": "Tre streck är kvar, så vi sätter in tre i stället för L."
     },
     {
-     "s": 337.88,
-     "e": 341.68,
+     "s": 277.82,
+     "e": 281.62,
      "text": "Då står det tre är lika med tolv minus tre t."
     },
     {
-     "s": 342.48,
-     "e": 343.9,
+     "s": 282.42,
+     "e": 283.84,
      "text": "Nu vet vi inte vad t är."
     },
     {
-     "s": 344.7,
-     "e": 347.9,
+     "s": 284.64,
+     "e": 287.84,
      "text": "En likhet med ett okänt tal kallas en ekvation."
     },
     {
-     "s": 349.12,
-     "e": 351.72,
-     "text": "Formeln och ekvationen är lätta att blanda ihop."
-    },
-    {
-     "s": 352.52,
-     "e": 357.98,
-     "text": "I formeln kan t vara vilken tid som helst, och L blir olika för olika tider."
-    },
-    {
-     "s": 358.78,
-     "e": 361.42,
-     "text": "I ekvationen har vi satt in att L är tre."
-    },
-    {
-     "s": 362.22,
-     "e": 365.42,
-     "text": "Där passar bara en enda tid, och den ska vi hitta."
-    },
-    {
-     "s": 366.52,
-     "e": 368.92,
+     "s": 288.94,
+     "e": 291.34,
      "text": "Vi löser ekvationen med balansmetoden."
     },
     {
-     "s": 369.72,
-     "e": 373.08,
+     "s": 292.14,
+     "e": 295.5,
      "text": "Tänk dig att en ekvation är som en våg som väger jämnt."
     },
     {
-     "s": 373.88,
-     "e": 378.32,
+     "s": 296.3,
+     "e": 300.74,
      "text": "Likhetstecknet är mitten, och det som står på varje sida kallas ett led."
     },
     {
-     "s": 379.12,
-     "e": 382.86,
+     "s": 301.54,
+     "e": 305.28,
      "text": "Gör vi något med det ena ledet, måste vi göra samma sak med det andra."
     },
     {
-     "s": 383.66,
-     "e": 384.66,
+     "s": 306.08,
+     "e": 307.08,
      "text": "Annars tippar vågen."
     },
     {
-     "s": 385.69,
-     "e": 389.65,
+     "s": 308.11,
+     "e": 312.07,
      "text": "Vi vill ha t ensamt, för det är t vi letar efter."
     },
     {
-     "s": 390.45,
-     "e": 392.93,
+     "s": 312.87,
+     "e": 315.35,
      "text": "Men nu har tre t ett minus framför sig."
     },
     {
-     "s": 393.73,
-     "e": 397.81,
+     "s": 316.15,
+     "e": 320.23,
      "text": "Därför samlar vi tre t till vänster, där det får plus framför sig."
     },
     {
-     "s": 398.61,
-     "e": 401.25,
+     "s": 321.03,
+     "e": 323.67,
      "text": "Till höger står tolv minus tre t."
     },
     {
-     "s": 402.05,
-     "e": 404.17,
+     "s": 324.47,
+     "e": 326.59,
      "text": "Hur blir vi av med minus tre t?"
     },
     {
-     "s": 404.97,
-     "e": 406.25,
+     "s": 327.39,
+     "e": 328.67,
      "text": "Vi lägger till tre t."
     },
     {
-     "s": 407.05,
-     "e": 412.97,
-     "text": "Minus tre t plus tre t är noll, precis som när du tar bort tre och lägger tillbaka tre."
+     "s": 329.42,
+     "e": 332.7,
+     "text": "Minus tre t plus tre t är noll."
     },
     {
-     "s": 413.77,
-     "e": 417.61,
+     "s": 333.38,
+     "e": 337.22,
      "text": "Och vi lägger till tre t i båda leden, så att vågen inte tippar."
     },
     {
-     "s": 418.41,
-     "e": 421.93,
+     "s": 338.02,
+     "e": 341.54,
      "text": "Då står det tre plus tre t är lika med tolv."
     },
     {
-     "s": 422.9,
-     "e": 425.5,
+     "s": 342.51,
+     "e": 345.11,
      "text": "Till vänster står tre plus tre t."
     },
     {
-     "s": 426.3,
-     "e": 429.98,
+     "s": 345.91,
+     "e": 349.59,
      "text": "Vi vill bara ha kvar tre t, så vi drar bort tre från båda leden."
     },
     {
-     "s": 430.78,
-     "e": 435.08,
+     "s": 350.39,
+     "e": 354.69,
      "text": "Tolv minus tre är nio, så då står det tre t är lika med nio."
     },
     {
-     "s": 435.88,
-     "e": 440.54,
-     "text": "Tre t är tre gånger t, och gånger tre tar vi bort genom att dela med tre."
+     "s": 355.44,
+     "e": 359.12,
+     "text": "Gånger tre tar vi bort genom att dela båda leden med tre."
     },
     {
-     "s": 441.34,
-     "e": 443.2,
-     "text": "Så vi delar båda leden med tre."
-    },
-    {
-     "s": 444,
-     "e": 447.48,
+     "s": 359.79,
+     "e": 363.27,
      "text": "Nio delat med tre är tre, så t är lika med tre."
     },
     {
-     "s": 448.28,
-     "e": 450.32,
+     "s": 364.07,
+     "e": 366.11,
      "text": "Ljuset har brunnit i tre timmar."
     },
     {
-     "s": 451.34,
-     "e": 453.36,
+     "s": 367.13,
+     "e": 369.15,
      "text": "Samma svar som när vi tänkte med ljuset."
     },
     {
-     "s": 454.46,
-     "e": 458.52,
+     "s": 370.25,
+     "e": 374.31,
      "text": "Men prästen vill inte lösa en ny ekvation varje gång han tittar på ljuset."
     },
     {
-     "s": 459.34,
-     "e": 460.56,
-     "text": "Det skulle ta lång tid."
-    },
-    {
-     "s": 461.36,
-     "e": 462.6,
+     "s": 375.11,
+     "e": 376.35,
      "text": "Finns det ett enklare sätt?"
     },
     {
-     "s": 463.4,
-     "e": 468.6,
+     "s": 377.15,
+     "e": 382.35,
      "text": "Jo, vi skriver om formeln så att t står ensamt, och det kallas att lösa ut t."
     },
     {
-     "s": 469.4,
-     "e": 471.24,
+     "s": 383.15,
+     "e": 384.99,
      "text": "Vi gör samma tre steg som nyss."
     },
     {
-     "s": 472.04,
-     "e": 474.26,
+     "s": 385.79,
+     "e": 388.01,
      "text": "Men nu står L där talet tre stod."
     },
     {
-     "s": 475.36,
-     "e": 477.8,
+     "s": 389.11,
+     "e": 391.55,
      "text": "Först lägger vi till tre t i båda leden."
     },
     {
-     "s": 478.6,
-     "e": 481.68,
+     "s": 392.35,
+     "e": 395.43,
      "text": "Då står det L plus tre t är lika med tolv."
     },
     {
-     "s": 482.48,
-     "e": 487.92,
+     "s": 396.23,
+     "e": 401.67,
      "text": "Sen drar vi bort L från båda leden, och då står det tre t är lika med tolv minus L."
     },
     {
-     "s": 488.72,
-     "e": 490.7,
+     "s": 402.47,
+     "e": 404.45,
      "text": "Till sist delar vi båda leden med tre."
     },
     {
-     "s": 491.5,
-     "e": 495.24,
+     "s": 405.25,
+     "e": 408.99,
      "text": "Då står det t är lika med tolv minus L, delat med tre."
     },
     {
-     "s": 496.34,
-     "e": 498.02,
+     "s": 410.09,
+     "e": 411.77,
      "text": "Vad betyder den formeln i bilden?"
     },
     {
-     "s": 498.82,
-     "e": 501.46,
+     "s": 412.57,
+     "e": 415.21,
      "text": "Tolv minus L är strecken som har brunnit ner."
     },
     {
-     "s": 502.26,
-     "e": 506.82,
+     "s": 416.01,
+     "e": 420.57,
      "text": "Varje timme brinner tre streck, så strecken delat med tre blir timmarna."
     },
     {
-     "s": 507.62,
-     "e": 509.82,
-     "text": "Vi provar formeln när nio streck är kvar."
-    },
-    {
-     "s": 510.62,
-     "e": 515.62,
-     "text": "Tolv minus nio är tre, och tre delat med tre är ett, alltså en timme."
-    },
-    {
-     "s": 516.42,
-     "e": 520.66,
-     "text": "I tabellen var det nio streck kvar efter en timme. Det stämmer."
-    },
-    {
-     "s": 523.16,
-     "e": 525.36,
+     "s": 423.07,
+     "e": 425.27,
      "text": "Men ljusen brann inte alltid lika fort."
     },
     {
-     "s": 526.16,
-     "e": 531.12,
+     "s": 426.07,
+     "e": 431.03,
      "text": "Vinden blåste in genom kyrkornas dörrar och fönster, och genom tältet när Alfred reste."
     },
     {
-     "s": 531.96,
-     "e": 534.06,
+     "s": 431.87,
+     "e": 433.97,
      "text": "I blåsten brann ljusen ut för tidigt."
     },
     {
-     "s": 536.56,
-     "e": 540.16,
+     "s": 436.47,
+     "e": 440.07,
      "text": "Säg att ett ljus i blåsten brinner ner fyra streck varje timme."
     },
     {
-     "s": 540.96,
-     "e": 543.72,
+     "s": 440.87,
+     "e": 443.63,
      "text": "Då drar vi bort fyra för varje timme i stället för tre."
     },
     {
-     "s": 544.52,
-     "e": 548.16,
+     "s": 444.43,
+     "e": 448.07,
      "text": "Formeln blir L är lika med tolv minus fyra t."
     },
     {
-     "s": 548.96,
-     "e": 552.86,
+     "s": 448.87,
+     "e": 452.77,
      "text": "Nu har du två formler, en för stilla luft och en för blåst."
     },
     {
-     "s": 553.66,
-     "e": 557.04,
+     "s": 453.57,
+     "e": 456.95,
      "text": "En formel som beskriver något i verkligheten kallas en modell."
     },
     {
-     "s": 558.14,
-     "e": 559.9,
+     "s": 458.05,
+     "e": 459.81,
      "text": "Hur stor skillnad gör blåsten?"
     },
     {
-     "s": 560.7,
-     "e": 564.72,
+     "s": 460.61,
+     "e": 464.63,
      "text": "Vi jämför modellerna efter två timmar, så vi sätter in två i båda."
     },
     {
-     "s": 565.52,
-     "e": 567.48,
+     "s": 465.43,
+     "e": 467.39,
      "text": "Hur många streck är kvar i stilla luft?"
     },
     {
-     "s": 568.28,
-     "e": 572.4,
+     "s": 468.19,
+     "e": 472.31,
      "text": "Tolv minus tre gånger två är tolv minus sex, alltså sex."
     },
     {
-     "s": 573.2,
-     "e": 574.2,
+     "s": 473.11,
+     "e": 474.11,
      "text": "Och i blåsten?"
     },
     {
-     "s": 574.68,
-     "e": 577.76,
+     "s": 474.59,
+     "e": 477.67,
      "text": "Tolv minus fyra gånger två är tolv minus åtta."
     },
     {
-     "s": 578.56,
-     "e": 579.56,
+     "s": 478.47,
+     "e": 479.47,
      "text": "Där blir det fyra."
     },
     {
-     "s": 580.28,
-     "e": 584.84,
+     "s": 480.19,
+     "e": 484.75,
      "text": "Prästen ser bara fyra streck kvar, och då tror han att det har gått mer än två timmar."
     },
     {
-     "s": 585.64,
-     "e": 587.9,
+     "s": 485.55,
+     "e": 487.81,
      "text": "Ljuset i blåsten visar fel tid."
     },
     {
-     "s": 589,
-     "e": 591.72,
+     "s": 488.91,
+     "e": 491.63,
      "text": "En modell gäller inte heller för alla tider."
     },
     {
-     "s": 592.52,
-     "e": 594.82,
+     "s": 492.43,
+     "e": 494.73,
      "text": "Hur många streck är kvar efter fem timmar?"
     },
     {
-     "s": 595.62,
-     "e": 600.9,
+     "s": 495.53,
+     "e": 500.81,
      "text": "Vi sätter in fem timmar i Alfreds formel och får tolv minus tre gånger fem."
     },
     {
-     "s": 601.7,
-     "e": 605.7,
+     "s": 501.61,
+     "e": 505.61,
      "text": "Tre gånger fem är femton, så det blir tolv minus femton."
     },
     {
-     "s": 606.5,
-     "e": 609.54,
-     "text": "Tänk dig att du har tolv streck och ska ta bort femton."
-    },
-    {
-     "s": 610.34,
-     "e": 613.32,
-     "text": "Efter tolv är strecken slut, och tre fattas."
-    },
-    {
-     "s": 614.12,
-     "e": 615.82,
+     "s": 506.41,
+     "e": 508.11,
      "text": "Svaret blir minus tre."
     },
     {
-     "s": 616.62,
-     "e": 619.78,
+     "s": 508.91,
+     "e": 512.07,
      "text": "Men ett ljus kan inte ha minus tre streck kvar."
     },
     {
-     "s": 620.58,
-     "e": 624.32,
+     "s": 512.87,
+     "e": 516.61,
      "text": "Ett svar som inte kan stämma i verkligheten kallas orimligt."
     },
     {
-     "s": 625.42,
-     "e": 626.62,
+     "s": 517.71,
+     "e": 518.91,
      "text": "När gäller formeln då?"
     },
     {
-     "s": 627.42,
-     "e": 633.06,
+     "s": 519.71,
+     "e": 525.35,
      "text": "Från att ljuset tänds tills det har brunnit ner, alltså från noll timmar till fyra timmar."
     },
     {
-     "s": 633.86,
-     "e": 638.94,
+     "s": 526.15,
+     "e": 531.23,
      "text": "Tänk dig timmarna på en tallinje, där formeln gäller på biten mellan noll och fyra."
     },
     {
-     "s": 639.74,
-     "e": 641.52,
+     "s": 532.03,
+     "e": 533.81,
      "text": "Noll och fyra får också vara med."
     },
     {
-     "s": 642.32,
-     "e": 649.5,
+     "s": 534.61,
+     "e": 541.79,
      "text": "Med tecken skriver vi noll är mindre än eller lika med t, som är mindre än eller lika med fyra."
     },
     {
-     "s": 652,
-     "e": 658.16,
+     "s": 544.29,
+     "e": 550.45,
      "text": "Alfred ville att ljusen skulle följa modellen, och därför lät han bygga en lykta av trä och oxhorn."
     },
     {
-     "s": 658.96,
-     "e": 663.02,
+     "s": 551.25,
+     "e": 555.31,
      "text": "Hantverkarna slipade hornet så tunt att ljuset lyste igenom,"
     },
     {
-     "s": 663.36,
-     "e": 664.7,
+     "s": 555.65,
+     "e": 556.99,
      "text": "nästan som genom glas."
     },
     {
-     "s": 665.5,
-     "e": 669.64,
+     "s": 557.79,
+     "e": 561.93,
      "text": "Inne i lyktan brann ljusen i jämn takt, även när det blåste."
     },
     {
-     "s": 670.74,
-     "e": 674.14,
+     "s": 563.03,
+     "e": 566.43,
      "text": "Vi vet om ljusen och lyktan från en munk som hette Asser."
     },
     {
-     "s": 674.94,
-     "e": 679.7,
+     "s": 567.23,
+     "e": 571.99,
      "text": "Han levde hos Alfred och skrev en bok om kungens liv år åttahundranittiotre."
     },
     {
-     "s": 680.5,
-     "e": 683.1,
+     "s": 572.79,
+     "e": 575.39,
      "text": "I dag kallas kungen Alfred den store."
     },
     {
-     "s": 685.6,
-     "e": 686.6,
+     "s": 577.89,
+     "e": 578.89,
      "text": "Nu är det din tur."
     },
     {
-     "s": 687.24,
-     "e": 691.68,
+     "s": 579.53,
+     "e": 583.97,
      "text": "Ett ljus har tio streck, och det brinner ner två streck varje timme."
     },
     {
-     "s": 692.48,
-     "e": 696.56,
+     "s": 584.77,
+     "e": 588.85,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 697.36,
-     "e": 700.6,
+     "s": 589.65,
+     "e": 592.89,
      "text": "Hur länge har ljuset brunnit när fyra streck är kvar?"
     },
     {
-     "s": 701.4,
-     "e": 706.84,
+     "s": 593.69,
+     "e": 599.13,
      "text": "Först: Skriv en formel för hur många streck L som är kvar efter t timmar."
     },
     {
-     "s": 707.64,
-     "e": 711.64,
+     "s": 599.93,
+     "e": 603.93,
      "text": "Sen: Använd formeln och räkna ut hur länge ljuset har brunnit."
     }
    ]
