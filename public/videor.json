@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-05T10:38:32.347Z",
+ "byggd": "2026-12-05T11:28:00.558Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -16271,7 +16271,7 @@
    "bokkapitel": {
     "Matematik 1c": 6
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k6-02-berakna-sidor-v21/ma1c-k6-02-berakna-sidor-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k6-02-berakna-sidor-v22/ma1c-k6-02-berakna-sidor-1080p.mp4",
    "moment": "Beräkna sidor i en triangel då vinkeln är känd",
    "kortnamn": "Beräkna sidor",
    "bygger": [
@@ -16289,7 +16289,7 @@
    ],
    "beskrivning": "Vintern 1849 står lantmätaren James Nicolson på slätten i norra Indien och ser en hög bergstopp i Nepal, dit han inte får gå. Med en vinkel och ett avstånd räknar vi ut hur högt berget är: vi namnger sidorna i en rätvinklig triangel, väljer rätt kvot bland sinus, cosinus och tangens och tar hänsyn till jordens rundning.",
    "youtube": null,
-   "langd": 772,
+   "langd": 689,
    "omslag": "omslag/ma1c-k6-02-berakna-sidor.jpg?v=2a01fd29",
    "omslagRen": "omslag/ma1c-k6-02-berakna-sidor-ren.jpg?v=bbe6332f",
    "omslagStor": null,
@@ -16320,130 +16320,126 @@
     },
     {
      "t": 115,
-     "text": "Nu har vi en triangel, och sträckorna är triangelns sidor. Hörnet rakt under toppen är en rät vinkel, alltså nittio grader. En triangel med en rät vinkel kallas rätvinklig."
+     "text": "Nu har vi en triangel, och sträckorna är triangelns sidor. Hörnet rakt under toppen är en rät vinkel, alltså nittio grader."
     },
     {
-     "t": 128,
+     "t": 124,
      "text": "Vad vet vi? Sträckan längs marken är hundrasjuttiofyra kilometer. Vinkeln vid teodoliten är två komma två grader. Och vad söker vi? Höjden, alltså sidan rakt upp till toppen. Höjden kallar vi x."
     },
     {
-     "t": 145,
+     "t": 141,
      "text": "Men hur ska vi få fram höjden? Tänk dig att du går längs marken, rakt under siktlinjen. Du går en kilometer framåt. Hur högt ovanför dig är siktlinjen då? Den höjden säger hur brant siktlinjen är. Och hur brant den är beror bara på vinkeln."
     },
     {
-     "t": 165,
+     "t": 161,
      "text": "Räknaren vet hur mycket uppåt det blir för varje steg framåt, för varje vinkel. Det talet heter tangens. Kolla först att det står DEG högst upp i rutan, för DEG betyder att räknaren räknar i grader. Står det något annat, trycker du på mode, väljer DEGREE och trycker på enter."
     },
     {
-     "t": 187,
+     "t": 183,
      "text": "Tryck på tangensknappen, skriv två komma två, stäng parentesen och tryck på enter. Räknaren visar ungefär noll komma noll tre åtta fyra. För varje kilometer framåt går siktlinjen alltså upp noll komma noll tre åtta fyra kilometer. Nästan platt."
     },
     {
-     "t": 207,
+     "t": 203,
      "text": "Hur många kilometer framåt är det till berget? Hundrasjuttiofyra, och varje kilometer ger lika mycket uppåt. Så vi tar hundrasjuttiofyra gånger noll komma noll tre åtta fyra. Det är svårt i huvudet, så det gör vi på räknaren. Det blir ungefär sex komma sju. Vid berget går siktlinjen precis vid toppen. Så toppen ligger ungefär sex komma sju kilometer högre än teodoliten."
     },
     {
-     "t": 235,
+     "t": 231,
      "text": "På formelbladet står samma sak fast med andra ord. Där finns en mall för alla sidor, också den sneda. Men först får sidorna namn. De två sidorna som möts i det räta hörnet kallas kateter. Den längsta sidan är siktlinjen. Den ligger mitt emot det räta hörnet, och den kallas hypotenusa."
     },
     {
-     "t": 257,
+     "t": 253,
      "text": "Kateterna får också namn efter vinkeln vid teodoliten. Höjden ligger mitt emot vinkeln, så höjden kallas motstående katet. Sträckan längs marken ligger vid vinkeln, så sträckan kallas närliggande katet."
     },
     {
-     "t": 273,
+     "t": 269,
      "text": "På formelbladet står en triangel, och där har sidorna bokstäver i stället för namn. Vinkeln heter v. Sidan a står mitt emot v, så den är motstående katet. Sidan b går ut från v, och den är närliggande katet. Sidan c är den sneda sidan, hypotenusan."
     },
     {
-     "t": 294,
-     "text": "Bredvid triangeln står tre formler. I var och en delar man en sida med en annan. Ett tal delat med ett annat kallas en kvot. De två första formlerna tar vi när vi behöver dem."
+     "t": 290,
+     "text": "Bredvid triangeln står tre formler. I var och en delar man en sida med en annan. Ett tal delat med ett annat kallas en kvot."
     },
     {
-     "t": 308,
+     "t": 301,
      "text": "Den tredje formeln är tangens v, och den är a delat med b. Det betyder motstående katet delat med närliggande katet, alltså uppåt delat med framåt. Det är ju precis det vi räknade ut med räknaren, ser du?"
     },
     {
-     "t": 324,
+     "t": 317,
      "text": "Nicolsons triangel läser vi av på samma sätt, och vi börjar i vinkeln vid teodoliten. Höjden x står mitt emot vinkeln, så a är x. Sträckan längs marken går ut från vinkeln, så b är hundrasjuttiofyra. Vilken formel har både a och b?"
     },
     {
-     "t": 343,
-     "text": "Det har tangens, för tangens v är a delat med b. Vi skriver först formeln precis som den står på formelbladet. Tangens v är lika med a delat med b. Sen skriver vi formeln igen och sätter in talen på samma ställen. Vinkeln v är två komma två grader, a är x, och b är hundrasjuttiofyra. Så tangens två komma två grader är lika med x delat med hundrasjuttiofyra."
+     "t": 336,
+     "text": "Det har tangens. Vi skriver först formeln precis som den står på formelbladet. Tangens v är lika med a delat med b. Sen skriver vi formeln igen och sätter in talen på samma ställen. Vinkeln v är två komma två grader, a är x, och b är hundrasjuttiofyra. Så tangens två komma två grader är lika med x delat med hundrasjuttiofyra."
     },
     {
-     "t": 373,
-     "text": "Vi vill ha x ensamt. Men just nu delas x med hundrasjuttiofyra. Delat med tar vi bort genom att ta gånger samma tal. Så vi tar gånger hundrasjuttiofyra, och vi gör det i båda leden, alltså på båda sidorna av likhetstecknet. Då gäller likheten fortfarande. Delat med hundrasjuttiofyra och gånger hundrasjuttiofyra tar ut varandra, som tio steg fram och tio steg tillbaka. Kvar blir x. Då är x lika med hundrasjuttiofyra gånger tangens två komma två grader. Samma svar som förut."
+     "t": 363,
+     "text": "Vi vill ha x ensamt. Men just nu delas x med hundrasjuttiofyra. Delat med tar vi bort genom att ta gånger samma tal. Så vi tar gånger hundrasjuttiofyra, och vi gör det i båda leden, alltså på båda sidorna av likhetstecknet. Då gäller likheten fortfarande. Kvar blir x. Då är x lika med hundrasjuttiofyra gånger tangens två komma två grader. Samma svar som förut."
     },
     {
-     "t": 411,
+     "t": 393,
      "text": "Men sex komma sju kilometer är inte hela berget. Vi får inte glömma att jorden är rund. Tänk på ett skepp som seglar bort över havet. Först försvinner skrovet, alltså själva båten. Sist försvinner masten, den höga stången som seglet sitter på."
     },
     {
-     "t": 430,
+     "t": 412,
      "text": "Skeppet försvinner så för att havet buktar, som ytan på en stor boll. Skrovet hamnar bakom bulan först. Likadant är det med berget. Nicolson står så långt bort att bergets nedersta del är gömd bakom jordens rundning."
     },
     {
-     "t": 447,
-     "text": "Hur stor är den gömda delen? Lantmätarna räknade ut den ur jordens storlek, och den är ungefär två komma ett kilometer. Den delen hör också till berget, så vi lägger till den. Sex komma sju plus två komma ett tar vi i två steg. Sex plus två är åtta. Sju tiondelar plus en tiondel är åtta tiondelar. Så det blir åtta komma åtta, och berget är ungefär åtta komma åtta kilometer högt."
+     "t": 429,
+     "text": "Hur stor är den gömda delen? Lantmätarna räknade ut den ur jordens storlek, och den är ungefär två komma ett kilometer. Den delen hör också till berget, så vi lägger till den. Sex komma sju plus två komma ett blir åtta komma åtta. Berget är alltså ungefär åtta komma åtta kilometer högt."
     },
     {
-     "t": 477,
+     "t": 452,
      "text": "Formelbladet har tre formler, och hittills har vi bara använt tangens. Så vi tar en uppgift till med bärarna. Tänk dig att vägen till nästa mätplats går uppför en lång backe. Den är trehundra meter lång och lutar tjugofem grader. Bärarna bär teodoliten hela vägen upp. Hur mycket högre kommer de?"
     },
     {
-     "t": 500,
-     "text": "Backen är den lutande sidan och den längsta, så backen är hypotenusan. Höjden visar vi med en sträcka rakt upp. Den sträckan ligger mitt emot vinkeln, så den är motstående katet. Höjden kallar vi x."
+     "t": 474,
+     "text": "Backen är den lutande sidan och den längsta, så backen är hypotenusan. Höjden visar vi med en sträcka rakt upp. Höjden kallar vi x."
     },
     {
-     "t": 516,
-     "text": "Tänk dig att bärarna går en meter längs backen. Hur mycket högre kommer de då? Det talet heter sinus. Tangens räknade uppåt för varje steg längs marken. Sinus räknar uppåt för varje meter längs backen, alltså längs hypotenusan."
+     "t": 486,
+     "text": "Tänk dig att bärarna går en meter längs backen. Hur mycket högre kommer de då? Det talet heter sinus."
     },
     {
-     "t": 535,
+     "t": 495,
      "text": "Vilken kvot ska vi välja? Vi läser av sidorna från vinkeln. Höjden rakt upp står mitt emot vinkeln, så a är x. Backen är hypotenusan, så c är trehundra. Vilken formel har både a och c?"
     },
     {
-     "t": 553,
+     "t": 512,
      "text": "På formelbladet står sinus v är a delat med c. Där finns både a och c, så vi väljer sinus."
     },
     {
-     "t": 562,
-     "text": "Hur mycket blir det ungefär? Räknaren säger att sinus tjugofem grader är ungefär noll komma fyrtiotvå. Varje meter längs backen ger alltså lite mindre än en halv meter uppåt. Hälften av trehundra är hundrafemtio. Då ger hela backen lite mindre än hundrafemtio meter uppåt. Det är vår gissning, och nu räknar vi med formeln. Sinus v är lika med a delat med c."
+     "t": 522,
+     "text": "Räknaren säger att sinus tjugofem grader är ungefär noll komma fyrtiotvå. Varje meter längs backen ger alltså lite mindre än en halv meter uppåt. Nu räknar vi med formeln. Sinus v är lika med a delat med c."
     },
     {
-     "t": 591,
+     "t": 539,
      "text": "Sen sätter vi in talen, och här är v tjugofem grader, a är x och c är trehundra. Så sinus tjugofem grader är lika med x delat med trehundra. Även här delas x, så vi gångrar båda leden med trehundra. Då är x lika med trehundra gånger sinus tjugofem grader."
     },
     {
-     "t": 613,
-     "text": "Vi skriver trehundra gånger sinus tjugofem på räknaren, och det blir ungefär hundratjugosju. Bärarna kommer alltså ungefär hundratjugosju meter högre upp. Det är lite mindre än hundrafemtio. Precis som vi gissade."
+     "t": 560,
+     "text": "Vi skriver trehundra gånger sinus tjugofem på räknaren, och det blir ungefär hundratjugosju. Bärarna kommer alltså ungefär hundratjugosju meter högre upp."
     },
     {
-     "t": 629,
+     "t": 571,
      "text": "Nu vet vi hur högt bärarna kommer. Men hur långt framåt kommer de? Sträckan framåt kallar vi y. Den går ut från vinkeln, så b är y. Och c är trehundra, som förut. Vilken formel har både b och c?"
     },
     {
-     "t": 646,
+     "t": 588,
      "text": "På formelbladet står cosinus v är b delat med c, och där finns både b och c. Cosinus säger hur långt framåt det blir för varje meter längs hypotenusan."
     },
     {
-     "t": 659,
+     "t": 601,
      "text": "Formeln säger att cosinus v är lika med b delat med c. Sen sätter vi in talen, och här är v tjugofem grader, b är y och c är trehundra. Så cosinus tjugofem grader är lika med y delat med trehundra. Nu delas y med trehundra, så vi tar gånger trehundra i båda leden. Då är y lika med trehundra gånger cosinus tjugofem grader."
     },
     {
-     "t": 685,
+     "t": 628,
      "text": "Räknaren ger ungefär tvåhundrasjuttiotvå meter. Det är lite kortare än backen. Så måste det vara, för hypotenusan är alltid den längsta sidan."
     },
     {
-     "t": 697,
-     "text": "Varför tog vi då inte sinus för Nicolsons berg? Säg att en elev räknar hundrasjuttiofyra gånger sinus två komma två. Går det? Nej, för hundrasjuttiofyra kilometer går längs marken. Den sträckan är närliggande katet. Sinus behöver hypotenusan, alltså siktlinjen, och siktlinjen vet vi inte. Därför tog vi tangens."
-    },
-    {
-     "t": 724,
+     "t": 641,
      "text": "Nicolsons mätningar räknades igenom i flera år, och år artonhundrafemtiosex kom beskedet. Toppen var det högsta berget man kände till, och den fick namnet Mount Everest. På den tiden räknade man fram åttatusen åttahundrafyrtio meter. I dag mäts berget med satelliter till åttatusen åttahundrafyrtionio meter. Det är bara nio meter mer."
     },
     {
-     "t": 751,
+     "t": 668,
      "text": "Nu är det din tur, med två frågor i Din tur-rutan längre ner på sidan. Du står tio kilometer från ett berg och ser toppen tjugo grader upp. Hur högt är berget? Först: Vilken kvot ska du använda för att ta reda på det? Sen: Räkna ut hur högt berget är."
     }
    ],
@@ -16459,43 +16455,43 @@
      "typ": "matte"
     },
     {
-     "t": 145,
+     "t": 141,
      "rubrik": "Höjden med tangens",
      "typ": "matte"
     },
     {
-     "t": 235,
+     "t": 231,
      "rubrik": "Sidornas namn",
      "typ": "matte"
     },
     {
-     "t": 273,
+     "t": 269,
      "rubrik": "Sinus, cosinus och tangens",
      "typ": "matte"
     },
     {
-     "t": 411,
+     "t": 393,
      "rubrik": "Skeppet och jordens rundning",
      "typ": "matte"
     },
     {
-     "t": 477,
+     "t": 452,
      "rubrik": "Övning: bärarna i backen",
      "typ": "matte"
     },
     {
-     "t": 724,
+     "t": 641,
      "rubrik": "Mount Everest i dag",
      "typ": "historia"
     },
     {
-     "t": 751,
+     "t": 668,
      "rubrik": "Din tur",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 724,
+    "notisFran": 641,
     "fraga": "Du står 10 kilometer från ett berg och ser toppen 20 grader upp. Hur högt är berget? Du ska svara på två frågor.",
     "slut": [
      "Först: Vilken kvot ska du använda för att ta reda på det?",
@@ -16709,8 +16705,8 @@
     ],
     "ledtrad": {
      "text": "Välj den kvot där både det du vet och det du söker finns med. Du vet närliggande katet, 10 km, och söker motstående katet, höjden. Båda finns i tangens.",
-     "t": 535,
-     "till": 631
+     "t": 495,
+     "till": 574
     },
     "losning": [
      "Avståndet 10 km ligger vid vinkeln, så det är närliggande katet. Höjden x ligger mitt emot, så den är motstående katet.",
@@ -16861,773 +16857,673 @@
      "text": "Hörnet rakt under toppen är en rät vinkel, alltså nittio grader."
     },
     {
-     "s": 124.56,
-     "e": 127.74,
-     "text": "En triangel med en rät vinkel kallas rätvinklig."
-    },
-    {
-     "s": 128.84,
-     "e": 133.06,
+     "s": 124.86,
+     "e": 129.08,
      "text": "Vad vet vi? Sträckan längs marken är hundrasjuttiofyra kilometer."
     },
     {
-     "s": 133.86,
-     "e": 136.82,
+     "s": 129.88,
+     "e": 132.84,
      "text": "Vinkeln vid teodoliten är två komma två grader."
     },
     {
-     "s": 137.62,
-     "e": 138.62,
+     "s": 133.64,
+     "e": 134.64,
      "text": "Och vad söker vi?"
     },
     {
-     "s": 139.48,
-     "e": 142.28,
+     "s": 135.5,
+     "e": 138.3,
      "text": "Höjden, alltså sidan rakt upp till toppen."
     },
     {
-     "s": 143.08,
-     "e": 144.4,
+     "s": 139.1,
+     "e": 140.42,
      "text": "Höjden kallar vi x."
     },
     {
-     "s": 145.5,
-     "e": 147.12,
+     "s": 141.52,
+     "e": 143.14,
      "text": "Men hur ska vi få fram höjden?"
     },
     {
-     "s": 148.2,
-     "e": 151.62,
+     "s": 144.22,
+     "e": 147.64,
      "text": "Tänk dig att du går längs marken, rakt under siktlinjen."
     },
     {
-     "s": 152.42,
-     "e": 154.12,
+     "s": 148.44,
+     "e": 150.14,
      "text": "Du går en kilometer framåt."
     },
     {
-     "s": 154.92,
-     "e": 157.42,
+     "s": 150.94,
+     "e": 153.44,
      "text": "Hur högt ovanför dig är siktlinjen då?"
     },
     {
-     "s": 158.22,
-     "e": 160.78,
+     "s": 154.24,
+     "e": 156.8,
      "text": "Den höjden säger hur brant siktlinjen är."
     },
     {
-     "s": 161.58,
-     "e": 164.06,
+     "s": 157.6,
+     "e": 160.08,
      "text": "Och hur brant den är beror bara på vinkeln."
     },
     {
-     "s": 165.16,
-     "e": 168.72,
+     "s": 161.18,
+     "e": 164.74,
      "text": "Räknaren vet hur mycket uppåt det blir för varje steg framåt,"
     },
     {
-     "s": 168.94,
-     "e": 169.98,
+     "s": 164.96,
+     "e": 166,
      "text": "för varje vinkel."
     },
     {
-     "s": 170.78,
-     "e": 172.54,
+     "s": 166.8,
+     "e": 168.56,
      "text": "Det talet heter tangens."
     },
     {
-     "s": 173.66,
-     "e": 180.94,
+     "s": 169.68,
+     "e": 176.96,
      "text": "Kolla först att det står DEG högst upp i rutan, för DEG betyder att räknaren räknar i grader."
     },
     {
-     "s": 181.74,
-     "e": 186.4,
+     "s": 177.76,
+     "e": 182.42,
      "text": "Står det något annat, trycker du på mode, väljer DEGREE och trycker på enter."
     },
     {
-     "s": 187.5,
-     "e": 192.98,
+     "s": 183.52,
+     "e": 189,
      "text": "Tryck på tangensknappen, skriv två komma två, stäng parentesen och tryck på enter."
     },
     {
-     "s": 193.78,
-     "e": 197.58,
+     "s": 189.8,
+     "e": 193.6,
      "text": "Räknaren visar ungefär noll komma noll tre åtta fyra."
     },
     {
-     "s": 198.38,
-     "e": 206,
+     "s": 194.4,
+     "e": 202.02,
      "text": "För varje kilometer framåt går siktlinjen alltså upp noll komma noll tre åtta fyra kilometer. Nästan platt."
     },
     {
-     "s": 207.1,
-     "e": 209.46,
+     "s": 203.12,
+     "e": 205.48,
      "text": "Hur många kilometer framåt är det till berget?"
     },
     {
-     "s": 210.26,
-     "e": 214.2,
+     "s": 206.28,
+     "e": 210.22,
      "text": "Hundrasjuttiofyra, och varje kilometer ger lika mycket uppåt."
     },
     {
-     "s": 215,
-     "e": 219.1,
+     "s": 211.02,
+     "e": 215.12,
      "text": "Så vi tar hundrasjuttiofyra gånger noll komma noll tre åtta fyra."
     },
     {
-     "s": 219.9,
-     "e": 222.48,
+     "s": 215.92,
+     "e": 218.5,
      "text": "Det är svårt i huvudet, så det gör vi på räknaren."
     },
     {
-     "s": 223.28,
-     "e": 225.12,
+     "s": 219.3,
+     "e": 221.14,
      "text": "Det blir ungefär sex komma sju."
     },
     {
-     "s": 225.92,
-     "e": 228.72,
+     "s": 221.94,
+     "e": 224.74,
      "text": "Vid berget går siktlinjen precis vid toppen."
     },
     {
-     "s": 229.52,
-     "e": 234.08,
+     "s": 225.54,
+     "e": 230.1,
      "text": "Så toppen ligger ungefär sex komma sju kilometer högre än teodoliten."
     },
     {
-     "s": 235.18,
-     "e": 238.24,
+     "s": 231.2,
+     "e": 234.26,
      "text": "På formelbladet står samma sak fast med andra ord."
     },
     {
-     "s": 239.04,
-     "e": 242.02,
+     "s": 235.06,
+     "e": 238.04,
      "text": "Där finns en mall för alla sidor, också den sneda."
     },
     {
-     "s": 242.82,
-     "e": 244.4,
+     "s": 238.84,
+     "e": 240.42,
      "text": "Men först får sidorna namn."
     },
     {
-     "s": 245.2,
-     "e": 248.88,
+     "s": 241.22,
+     "e": 244.9,
      "text": "De två sidorna som möts i det räta hörnet kallas kateter."
     },
     {
-     "s": 249.7,
-     "e": 251.64,
+     "s": 245.72,
+     "e": 247.66,
      "text": "Den längsta sidan är siktlinjen."
     },
     {
-     "s": 252.44,
-     "e": 256.44,
+     "s": 248.46,
+     "e": 252.46,
      "text": "Den ligger mitt emot det räta hörnet, och den kallas hypotenusa."
     },
     {
-     "s": 257.54,
-     "e": 260.84,
+     "s": 253.56,
+     "e": 256.86,
      "text": "Kateterna får också namn efter vinkeln vid teodoliten."
     },
     {
-     "s": 261.64,
-     "e": 266.26,
+     "s": 257.66,
+     "e": 262.28,
      "text": "Höjden ligger mitt emot vinkeln, så höjden kallas motstående katet."
     },
     {
-     "s": 267.06,
-     "e": 272.22,
+     "s": 263.08,
+     "e": 268.24,
      "text": "Sträckan längs marken ligger vid vinkeln, så sträckan kallas närliggande katet."
     },
     {
-     "s": 273.32,
-     "e": 278.1,
+     "s": 269.34,
+     "e": 274.12,
      "text": "På formelbladet står en triangel, och där har sidorna bokstäver i stället för namn."
     },
     {
-     "s": 278.9,
-     "e": 280.22,
+     "s": 274.92,
+     "e": 276.24,
      "text": "Vinkeln heter v."
     },
     {
-     "s": 281.02,
-     "e": 285.04,
+     "s": 277.04,
+     "e": 281.06,
      "text": "Sidan a står mitt emot v, så den är motstående katet."
     },
     {
-     "s": 285.84,
-     "e": 289.88,
+     "s": 281.86,
+     "e": 285.9,
      "text": "Sidan b går ut från v, och den är närliggande katet."
     },
     {
-     "s": 290.68,
-     "e": 293.82,
+     "s": 286.7,
+     "e": 289.84,
      "text": "Sidan c är den sneda sidan, hypotenusan."
     },
     {
-     "s": 294.92,
-     "e": 296.98,
+     "s": 290.94,
+     "e": 293,
      "text": "Bredvid triangeln står tre formler."
     },
     {
-     "s": 297.78,
-     "e": 300.3,
+     "s": 293.8,
+     "e": 296.32,
      "text": "I var och en delar man en sida med en annan."
     },
     {
-     "s": 301.1,
-     "e": 303.94,
+     "s": 297.12,
+     "e": 299.96,
      "text": "Ett tal delat med ett annat kallas en kvot."
     },
     {
-     "s": 304.8,
-     "e": 307.14,
-     "text": "De två första formlerna tar vi när vi behöver dem."
-    },
-    {
-     "s": 308.24,
-     "e": 313.06,
+     "s": 301.06,
+     "e": 305.88,
      "text": "Den tredje formeln är tangens v, och den är a delat med b."
     },
     {
-     "s": 313.86,
-     "e": 320.52,
+     "s": 306.68,
+     "e": 313.34,
      "text": "Det betyder motstående katet delat med närliggande katet, alltså uppåt delat med framåt."
     },
     {
-     "s": 321.32,
-     "e": 323.86,
+     "s": 314.14,
+     "e": 316.68,
      "text": "Det är ju precis det vi räknade ut med räknaren, ser du?"
     },
     {
-     "s": 324.96,
-     "e": 329.92,
+     "s": 317.78,
+     "e": 322.74,
      "text": "Nicolsons triangel läser vi av på samma sätt, och vi börjar i vinkeln vid teodoliten."
     },
     {
-     "s": 330.72,
-     "e": 334.48,
+     "s": 323.54,
+     "e": 327.3,
      "text": "Höjden x står mitt emot vinkeln, så a är x."
     },
     {
-     "s": 335.28,
-     "e": 339.64,
+     "s": 328.1,
+     "e": 332.46,
      "text": "Sträckan längs marken går ut från vinkeln, så b är hundrasjuttiofyra."
     },
     {
-     "s": 340.44,
-     "e": 342.56,
+     "s": 333.26,
+     "e": 335.38,
      "text": "Vilken formel har både a och b?"
     },
     {
-     "s": 343.66,
-     "e": 347.7,
-     "text": "Det har tangens, för tangens v är a delat med b."
+     "s": 336.43,
+     "e": 337.95,
+     "text": "Det har tangens."
     },
     {
-     "s": 348.5,
-     "e": 351.76,
+     "s": 338.63,
+     "e": 341.89,
      "text": "Vi skriver först formeln precis som den står på formelbladet."
     },
     {
-     "s": 352.56,
-     "e": 355.52,
+     "s": 342.69,
+     "e": 345.65,
      "text": "Tangens v är lika med a delat med b."
     },
     {
-     "s": 356.32,
-     "e": 360.08,
+     "s": 346.45,
+     "e": 350.21,
      "text": "Sen skriver vi formeln igen och sätter in talen på samma ställen."
     },
     {
-     "s": 360.88,
-     "e": 366.62,
+     "s": 351.01,
+     "e": 356.75,
      "text": "Vinkeln v är två komma två grader, a är x, och b är hundrasjuttiofyra."
     },
     {
-     "s": 367.42,
-     "e": 372.48,
+     "s": 357.55,
+     "e": 362.61,
      "text": "Så tangens två komma två grader är lika med x delat med hundrasjuttiofyra."
     },
     {
-     "s": 373.58,
-     "e": 375.3,
+     "s": 363.71,
+     "e": 365.43,
      "text": "Vi vill ha x ensamt."
     },
     {
-     "s": 376.1,
-     "e": 378.64,
+     "s": 366.23,
+     "e": 368.77,
      "text": "Men just nu delas x med hundrasjuttiofyra."
     },
     {
-     "s": 379.44,
-     "e": 382.68,
+     "s": 369.57,
+     "e": 372.81,
      "text": "Delat med tar vi bort genom att ta gånger samma tal."
     },
     {
-     "s": 383.48,
-     "e": 387.58,
+     "s": 373.61,
+     "e": 377.71,
      "text": "Så vi tar gånger hundrasjuttiofyra, och vi gör det i båda leden,"
     },
     {
-     "s": 388.04,
-     "e": 390.46,
+     "s": 378.17,
+     "e": 380.59,
      "text": "alltså på båda sidorna av likhetstecknet."
     },
     {
-     "s": 391.26,
-     "e": 392.92,
+     "s": 381.39,
+     "e": 383.05,
      "text": "Då gäller likheten fortfarande."
     },
     {
-     "s": 393.72,
-     "e": 397.92,
-     "text": "Delat med hundrasjuttiofyra och gånger hundrasjuttiofyra tar ut varandra,"
-    },
-    {
-     "s": 398.32,
-     "e": 400.94,
-     "text": "som tio steg fram och tio steg tillbaka."
-    },
-    {
-     "s": 401.74,
-     "e": 402.92,
+     "s": 383.85,
+     "e": 385.03,
      "text": "Kvar blir x."
     },
     {
-     "s": 403.72,
-     "e": 408.46,
+     "s": 385.83,
+     "e": 390.57,
      "text": "Då är x lika med hundrasjuttiofyra gånger tangens två komma två grader."
     },
     {
-     "s": 409.26,
-     "e": 410.42,
+     "s": 391.37,
+     "e": 392.53,
      "text": "Samma svar som förut."
     },
     {
-     "s": 411.52,
-     "e": 414.82,
+     "s": 393.63,
+     "e": 396.93,
      "text": "Men sex komma sju kilometer är inte hela berget."
     },
     {
-     "s": 415.62,
-     "e": 417.6,
+     "s": 397.73,
+     "e": 399.71,
      "text": "Vi får inte glömma att jorden är rund."
     },
     {
-     "s": 418.4,
-     "e": 420.82,
+     "s": 400.51,
+     "e": 402.93,
      "text": "Tänk på ett skepp som seglar bort över havet."
     },
     {
-     "s": 421.62,
-     "e": 424.5,
+     "s": 403.73,
+     "e": 406.61,
      "text": "Först försvinner skrovet, alltså själva båten."
     },
     {
-     "s": 425.3,
-     "e": 429.06,
+     "s": 407.41,
+     "e": 411.17,
      "text": "Sist försvinner masten, den höga stången som seglet sitter på."
     },
     {
-     "s": 430.16,
-     "e": 434.56,
+     "s": 412.27,
+     "e": 416.67,
      "text": "Skeppet försvinner så för att havet buktar, som ytan på en stor boll."
     },
     {
-     "s": 435.36,
-     "e": 437.68,
+     "s": 417.47,
+     "e": 419.79,
      "text": "Skrovet hamnar bakom bulan först."
     },
     {
-     "s": 438.48,
-     "e": 439.88,
+     "s": 420.59,
+     "e": 421.99,
      "text": "Likadant är det med berget."
     },
     {
-     "s": 440.68,
-     "e": 446.5,
+     "s": 422.79,
+     "e": 428.61,
      "text": "Nicolson står så långt bort att bergets nedersta del är gömd bakom jordens rundning."
     },
     {
-     "s": 447.6,
-     "e": 449.36,
+     "s": 429.71,
+     "e": 431.47,
      "text": "Hur stor är den gömda delen?"
     },
     {
-     "s": 450.16,
-     "e": 455.44,
+     "s": 432.27,
+     "e": 437.55,
      "text": "Lantmätarna räknade ut den ur jordens storlek, och den är ungefär två komma ett kilometer."
     },
     {
-     "s": 456.24,
-     "e": 459.06,
+     "s": 438.35,
+     "e": 441.17,
      "text": "Den delen hör också till berget, så vi lägger till den."
     },
     {
-     "s": 459.86,
-     "e": 463.3,
-     "text": "Sex komma sju plus två komma ett tar vi i två steg."
+     "s": 441.92,
+     "e": 446.4,
+     "text": "Sex komma sju plus två komma ett blir åtta komma åtta."
     },
     {
-     "s": 464.1,
-     "e": 465.8,
-     "text": "Sex plus två är åtta."
+     "s": 447.2,
+     "e": 451.24,
+     "text": "Berget är alltså ungefär åtta komma åtta kilometer högt."
     },
     {
-     "s": 466.6,
-     "e": 470.24,
-     "text": "Sju tiondelar plus en tiondel är åtta tiondelar."
-    },
-    {
-     "s": 471.04,
-     "e": 476.4,
-     "text": "Så det blir åtta komma åtta, och berget är ungefär åtta komma åtta kilometer högt."
-    },
-    {
-     "s": 477.5,
-     "e": 481.92,
+     "s": 452.21,
+     "e": 456.63,
      "text": "Formelbladet har tre formler, och hittills har vi bara använt tangens."
     },
     {
-     "s": 482.72,
-     "e": 484.6,
+     "s": 457.43,
+     "e": 459.31,
      "text": "Så vi tar en uppgift till med bärarna."
     },
     {
-     "s": 485.4,
-     "e": 489.24,
+     "s": 460.11,
+     "e": 463.95,
      "text": "Tänk dig att vägen till nästa mätplats går uppför en lång backe."
     },
     {
-     "s": 490.04,
-     "e": 493.16,
+     "s": 464.75,
+     "e": 467.87,
      "text": "Den är trehundra meter lång och lutar tjugofem grader."
     },
     {
-     "s": 493.96,
-     "e": 496.74,
+     "s": 468.67,
+     "e": 471.45,
      "text": "Bärarna bär teodoliten hela vägen upp."
     },
     {
-     "s": 497.54,
-     "e": 498.9,
+     "s": 472.25,
+     "e": 473.61,
      "text": "Hur mycket högre kommer de?"
     },
     {
-     "s": 500,
-     "e": 505.16,
+     "s": 474.71,
+     "e": 479.87,
      "text": "Backen är den lutande sidan och den längsta, så backen är hypotenusan."
     },
     {
-     "s": 505.96,
-     "e": 508.36,
+     "s": 480.67,
+     "e": 483.07,
      "text": "Höjden visar vi med en sträcka rakt upp."
     },
     {
-     "s": 509.16,
-     "e": 513.3,
-     "text": "Den sträckan ligger mitt emot vinkeln, så den är motstående katet."
-    },
-    {
-     "s": 514.1,
-     "e": 515.46,
+     "s": 483.87,
+     "e": 485.23,
      "text": "Höjden kallar vi x."
     },
     {
-     "s": 516.56,
-     "e": 519.52,
+     "s": 486.33,
+     "e": 489.29,
      "text": "Tänk dig att bärarna går en meter längs backen."
     },
     {
-     "s": 520.32,
-     "e": 521.74,
+     "s": 490.09,
+     "e": 491.51,
      "text": "Hur mycket högre kommer de då?"
     },
     {
-     "s": 522.54,
-     "e": 524.28,
+     "s": 492.31,
+     "e": 494.05,
      "text": "Det talet heter sinus."
     },
     {
-     "s": 525.08,
-     "e": 528.48,
-     "text": "Tangens räknade uppåt för varje steg längs marken."
-    },
-    {
-     "s": 529.28,
-     "e": 534.62,
-     "text": "Sinus räknar uppåt för varje meter längs backen, alltså längs hypotenusan."
-    },
-    {
-     "s": 535.72,
-     "e": 537.06,
+     "s": 495.15,
+     "e": 496.49,
      "text": "Vilken kvot ska vi välja?"
     },
     {
-     "s": 537.86,
-     "e": 539.98,
+     "s": 497.29,
+     "e": 499.41,
      "text": "Vi läser av sidorna från vinkeln."
     },
     {
-     "s": 540.78,
-     "e": 544.98,
+     "s": 500.21,
+     "e": 504.41,
      "text": "Höjden rakt upp står mitt emot vinkeln, så a är x."
     },
     {
-     "s": 545.78,
-     "e": 549.28,
+     "s": 505.21,
+     "e": 508.71,
      "text": "Backen är hypotenusan, så c är trehundra."
     },
     {
-     "s": 550.08,
-     "e": 552.34,
+     "s": 509.51,
+     "e": 511.77,
      "text": "Vilken formel har både a och c?"
     },
     {
-     "s": 553.44,
-     "e": 557.4,
+     "s": 512.87,
+     "e": 516.83,
      "text": "På formelbladet står sinus v är a delat med c."
     },
     {
-     "s": 558.2,
-     "e": 561.5,
+     "s": 517.63,
+     "e": 520.93,
      "text": "Där finns både a och c, så vi väljer sinus."
     },
     {
-     "s": 562.6,
-     "e": 563.8,
-     "text": "Hur mycket blir det ungefär?"
-    },
-    {
-     "s": 564.6,
-     "e": 569.38,
+     "s": 522.03,
+     "e": 526.81,
      "text": "Räknaren säger att sinus tjugofem grader är ungefär noll komma fyrtiotvå."
     },
     {
-     "s": 570.18,
-     "e": 575,
+     "s": 527.61,
+     "e": 532.43,
      "text": "Varje meter längs backen ger alltså lite mindre än en halv meter uppåt."
     },
     {
-     "s": 575.8,
-     "e": 578.2,
-     "text": "Hälften av trehundra är hundrafemtio."
+     "s": 533.18,
+     "e": 534.78,
+     "text": "Nu räknar vi med formeln."
     },
     {
-     "s": 579,
-     "e": 583.14,
-     "text": "Då ger hela backen lite mindre än hundrafemtio meter uppåt."
-    },
-    {
-     "s": 584.32,
-     "e": 587.2,
-     "text": "Det är vår gissning, och nu räknar vi med formeln."
-    },
-    {
-     "s": 588,
-     "e": 590.6,
+     "s": 535.46,
+     "e": 538.06,
      "text": "Sinus v är lika med a delat med c."
     },
     {
-     "s": 591.7,
-     "e": 597.92,
+     "s": 539.16,
+     "e": 545.38,
      "text": "Sen sätter vi in talen, och här är v tjugofem grader, a är x och c är trehundra."
     },
     {
-     "s": 598.72,
-     "e": 602.92,
+     "s": 546.18,
+     "e": 550.38,
      "text": "Så sinus tjugofem grader är lika med x delat med trehundra."
     },
     {
-     "s": 603.72,
-     "e": 607.4,
+     "s": 551.18,
+     "e": 554.86,
      "text": "Även här delas x, så vi gångrar båda leden med trehundra."
     },
     {
-     "s": 608.2,
-     "e": 612.2,
+     "s": 555.66,
+     "e": 559.66,
      "text": "Då är x lika med trehundra gånger sinus tjugofem grader."
     },
     {
-     "s": 613.3,
-     "e": 618.5,
+     "s": 560.76,
+     "e": 565.96,
      "text": "Vi skriver trehundra gånger sinus tjugofem på räknaren, och det blir ungefär hundratjugosju."
     },
     {
-     "s": 619.3,
-     "e": 623.2,
+     "s": 566.76,
+     "e": 570.66,
      "text": "Bärarna kommer alltså ungefär hundratjugosju meter högre upp."
     },
     {
-     "s": 624,
-     "e": 625.92,
-     "text": "Det är lite mindre än hundrafemtio."
-    },
-    {
-     "s": 626.92,
-     "e": 628.28,
-     "text": "Precis som vi gissade."
-    },
-    {
-     "s": 629.38,
-     "e": 631.14,
+     "s": 571.76,
+     "e": 573.52,
      "text": "Nu vet vi hur högt bärarna kommer."
     },
     {
-     "s": 631.94,
-     "e": 633.44,
+     "s": 574.32,
+     "e": 575.82,
      "text": "Men hur långt framåt kommer de?"
     },
     {
-     "s": 634.24,
-     "e": 635.94,
+     "s": 576.62,
+     "e": 578.32,
      "text": "Sträckan framåt kallar vi y."
     },
     {
-     "s": 636.74,
-     "e": 639.38,
+     "s": 579.12,
+     "e": 581.76,
      "text": "Den går ut från vinkeln, så b är y."
     },
     {
-     "s": 640.18,
-     "e": 642.2,
+     "s": 582.56,
+     "e": 584.58,
      "text": "Och c är trehundra, som förut."
     },
     {
-     "s": 643,
-     "e": 645,
+     "s": 585.38,
+     "e": 587.38,
      "text": "Vilken formel har både b och c?"
     },
     {
-     "s": 646.1,
-     "e": 652.42,
+     "s": 588.48,
+     "e": 594.8,
      "text": "På formelbladet står cosinus v är b delat med c, och där finns både b och c."
     },
     {
-     "s": 653.22,
-     "e": 657.92,
+     "s": 595.6,
+     "e": 600.3,
      "text": "Cosinus säger hur långt framåt det blir för varje meter längs hypotenusan."
     },
     {
-     "s": 659.02,
-     "e": 662.9,
+     "s": 601.4,
+     "e": 605.28,
      "text": "Formeln säger att cosinus v är lika med b delat med c."
     },
     {
-     "s": 663.7,
-     "e": 669.66,
+     "s": 606.08,
+     "e": 612.04,
      "text": "Sen sätter vi in talen, och här är v tjugofem grader, b är y och c är trehundra."
     },
     {
-     "s": 670.46,
-     "e": 674.64,
+     "s": 612.84,
+     "e": 617.02,
      "text": "Så cosinus tjugofem grader är lika med y delat med trehundra."
     },
     {
-     "s": 675.44,
-     "e": 679.94,
+     "s": 617.82,
+     "e": 622.32,
      "text": "Nu delas y med trehundra, så vi tar gånger trehundra i båda leden."
     },
     {
-     "s": 680.74,
-     "e": 684.82,
+     "s": 623.12,
+     "e": 627.2,
      "text": "Då är y lika med trehundra gånger cosinus tjugofem grader."
     },
     {
-     "s": 685.92,
-     "e": 689.12,
+     "s": 628.3,
+     "e": 631.5,
      "text": "Räknaren ger ungefär tvåhundrasjuttiotvå meter."
     },
     {
-     "s": 689.92,
-     "e": 691.64,
+     "s": 632.3,
+     "e": 634.02,
      "text": "Det är lite kortare än backen."
     },
     {
-     "s": 692.44,
-     "e": 696.32,
+     "s": 634.82,
+     "e": 638.7,
      "text": "Så måste det vara, för hypotenusan är alltid den längsta sidan."
     },
     {
-     "s": 697.42,
-     "e": 699.98,
-     "text": "Varför tog vi då inte sinus för Nicolsons berg?"
-    },
-    {
-     "s": 700.78,
-     "e": 706.04,
-     "text": "Säg att en elev räknar hundrasjuttiofyra gånger sinus två komma två. Går det?"
-    },
-    {
-     "s": 707.26,
-     "e": 710.74,
-     "text": "Nej, för hundrasjuttiofyra kilometer går längs marken."
-    },
-    {
-     "s": 711.54,
-     "e": 713.64,
-     "text": "Den sträckan är närliggande katet."
-    },
-    {
-     "s": 714.44,
-     "e": 719.34,
-     "text": "Sinus behöver hypotenusan, alltså siktlinjen, och siktlinjen vet vi inte."
-    },
-    {
-     "s": 720.14,
-     "e": 721.62,
-     "text": "Därför tog vi tangens."
-    },
-    {
-     "s": 724.12,
-     "e": 730.06,
+     "s": 641.2,
+     "e": 647.14,
      "text": "Nicolsons mätningar räknades igenom i flera år, och år artonhundrafemtiosex kom beskedet."
     },
     {
-     "s": 730.86,
-     "e": 735.82,
+     "s": 647.94,
+     "e": 652.9,
      "text": "Toppen var det högsta berget man kände till, och den fick namnet Mount Everest."
     },
     {
-     "s": 736.62,
-     "e": 740.8,
+     "s": 653.7,
+     "e": 657.88,
      "text": "På den tiden räknade man fram åttatusen åttahundrafyrtio meter."
     },
     {
-     "s": 741.6,
-     "e": 746.62,
+     "s": 658.68,
+     "e": 663.7,
      "text": "I dag mäts berget med satelliter till åttatusen åttahundrafyrtionio meter."
     },
     {
-     "s": 747.66,
-     "e": 749.24,
+     "s": 664.74,
+     "e": 666.32,
      "text": "Det är bara nio meter mer."
     },
     {
-     "s": 751.74,
-     "e": 756.06,
+     "s": 668.82,
+     "e": 673.14,
      "text": "Nu är det din tur, med två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 756.86,
-     "e": 761.16,
+     "s": 673.94,
+     "e": 678.24,
      "text": "Du står tio kilometer från ett berg och ser toppen tjugo grader upp."
     },
     {
-     "s": 761.96,
-     "e": 763.22,
+     "s": 679.04,
+     "e": 680.3,
      "text": "Hur högt är berget?"
     },
     {
-     "s": 764.02,
-     "e": 767.16,
+     "s": 681.1,
+     "e": 684.24,
      "text": "Först: Vilken kvot ska du använda för att ta reda på det?"
     },
     {
-     "s": 767.96,
-     "e": 770.46,
+     "s": 685.04,
+     "e": 687.54,
      "text": "Sen: Räkna ut hur högt berget är."
     }
    ]
