@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-05T19:21:10.780Z",
+ "byggd": "2026-12-05T23:28:42.520Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -47051,7 +47051,7 @@
     "Matematik 2a": 2,
     "Matematik 2c": 1
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-08-substitution-och-addition-v10/ma2a-08-substitution-och-addition-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-08-substitution-och-addition-v11/ma2a-08-substitution-och-addition-1080p.mp4",
    "moment": "Lösa ekvationssystem algebraiskt med substitutionsmetoden och additionsmetoden",
    "kortnamn": "Ekvationssystem algebraiskt",
    "bygger": [
@@ -47079,121 +47079,121 @@
    ],
    "beskrivning": "År 1845 studerar Gustav Kirchhoff i Königsberg och kommer fram till två regler för hur strömmen delar sig i ett nät av trådar. Reglerna ger ett ekvationssystem, och vi löser det exakt på två sätt: med substitutionsmetoden och med additionsmetoden.",
    "youtube": "1pLy1yXJ-DU",
-   "langd": 530,
+   "langd": 500,
    "omslag": "omslag/ma2a-08-substitution-och-addition.jpg?v=15908962",
    "omslagRen": "omslag/ma2a-08-substitution-och-addition-ren.jpg?v=02ab44d7",
    "omslagStor": null,
    "repliker": [
     {
      "t": 9,
-     "text": "Vi är i staden Königsberg vid Östersjön, vintern artonhundrafyrtiofem. I dag heter staden Kaliningrad och hör till Ryssland. Här studerar Gustav Kirchhoff matematik och fysik vid universitetet. Han är tjugoett år gammal."
+     "text": "Vi är i staden Königsberg vid Östersjön, vintern artonhundrafyrtiofem. Här studerar Gustav Kirchhoff matematik och fysik vid universitetet. Han är tjugoett år gammal."
     },
     {
-     "t": 25,
+     "t": 21,
      "text": "Kirchhoffs lärare heter Franz Neumann och är professor i fysik. Neumann träffar en liten grupp studenter och ger dem svåra uppgifter att lösa, och en av uppgifterna handlar om elektrisk ström i trådar."
     },
     {
-     "t": 38,
+     "t": 35,
      "text": "Hur strömmen går i en enda tråd vet man redan, för det visade Georg Ohm arton år tidigare. Men när en tråd delar sig i flera trådar blir det svårare. Många trådar som sitter ihop kallas ett nät. Hur mycket ström går i varje tråd i ett nät? Ingen har ett sätt att räkna ut det för vilket nät som helst."
     },
     {
-     "t": 60,
+     "t": 56,
      "text": "Kirchhoff sitter vid sitt skrivbord och ritar nät efter nät, och till slut hittar han två regler som gäller i alla nät. Med reglerna blir varje nät några ekvationer, som ska gälla på samma gång. Men hur löser man sådana ekvationer exakt?"
     },
     {
-     "t": 78,
+     "t": 75,
      "text": "Vi tar det enklaste nätet. Vid punkten A delar sig tråden i två trådar, en tjock och en tunn. I punkten B går de ihop igen. Strömmen mäter vi i ampere, och fem ampere kommer in till punkten A."
     },
     {
-     "t": 94,
+     "t": 90,
      "text": "Den tunna tråden är svårare för strömmen att ta sig igenom. Då säger man att den har större resistans, och resistansen mäts i ohm. Den tjocka tråden har två ohm, och den tunna har tre ohm. Hur mycket ström går i varje tråd? Det vet vi inte än. Så strömmen i den tjocka tråden kallar vi x, och strömmen i den tunna kallar vi y."
     },
     {
-     "t": 118,
+     "t": 114,
      "text": "Kirchhoffs första regel säger att ström inte försvinner på vägen. Det som kommer in i punkten A måste gå ut igen. Fem ampere kommer in, och x och y går ut. Alltså är X plus Y lika med fem."
     },
     {
-     "t": 134,
+     "t": 130,
      "text": "Den andra regeln handlar om det som driver strömmen genom tråden. Det kallas spänning, och den mäts i volt. Ohm hade visat att spänningen är resistansen gånger strömmen. Så i den tjocka tråden är spänningen två gånger x, alltså två X. I den tunna tråden är den tre Y."
     },
     {
-     "t": 154,
+     "t": 150,
      "text": "Båda trådarna går ju från punkten A till punkten B. Då säger Kirchhoffs andra regel att spänningen är lika stor i båda trådarna. Så två X är lika med tre Y."
     },
     {
-     "t": 167,
+     "t": 163,
      "text": "Nu har du två ekvationer, och båda ska gälla på samma gång. Vi skriver dem under varandra, med en klammer framför. Det kallas ett ekvationssystem. Att lösa systemet betyder att hitta ett x och ett y som passar i båda ekvationerna."
     },
     {
-     "t": 184,
-     "text": "Du kan rita ekvationerna som två räta linjer och läsa av var linjerna möts. Men grafen ger sällan ett exakt svar, så vi räknar i stället. Hur gör vi, när det finns två tal som vi inte vet? Sådana tal kallas obekanta. Vi blir av med den ena, och då har vi en ekvation med bara en obekant. Den kan vi lösa."
+     "t": 181,
+     "text": "Hur gör vi, när det finns två tal som vi inte vet? Sådana tal kallas obekanta. Vi blir av med den ena, och då har vi en ekvation med bara en obekant. Den kan vi lösa."
     },
     {
-     "t": 208,
+     "t": 194,
      "text": "Titta på den första ekvationen, X plus Y är lika med fem. Där kan vi få y ensamt. Vi drar bort x på båda sidor om likhetstecknet, så att det fortfarande är lika mycket på båda sidor. X minus x är noll, så kvar står Y är lika med fem minus X. Sidorna om likhetstecknet kallas leden."
     },
     {
-     "t": 231,
+     "t": 217,
      "text": "Y och fem minus X är samma sak. Så du kan byta ut y i den andra ekvationen mot fem minus X. Hela fem minus X ska multipliceras med tre, så vi sätter det inom en parentes. Då står det två X är lika med tre gånger parentesen fem minus X. Nu finns bara x kvar."
     },
     {
-     "t": 252,
+     "t": 238,
      "text": "Först multiplicerar du in trean i parentesen. Tre gånger fem är femton, och tre gånger minus X är minus tre X. Då har du två X är lika med femton minus tre X."
     },
     {
-     "t": 267,
+     "t": 253,
      "text": "Nu vill du ha alla x på samma sida. Så du lägger till tre X i båda leden, för minus tre X plus tre X är noll. Två X plus tre X blir fem X, så fem X är lika med femton. Hur mycket är då ett x? Vi delar båda leden med fem. Femton delat med fem är tre, så x är lika med tre."
     },
     {
-     "t": 291,
-     "text": "Men vi får inte glömma y. Vi hade Y är lika med fem minus X, och x är tre. Fem minus tre är två, så y är två. Passar det i den andra ekvationen också? Två gånger tre är sex, och tre gånger två är också sex. Båda leden blir sex."
+     "t": 277,
+     "text": "Men vi får inte glömma y. Vi hade Y är lika med fem minus X, och x är tre. Fem minus tre är två, så y är två. Passar det i den andra ekvationen också? Två gånger tre är sex, och tre gånger två är också sex."
     },
     {
-     "t": 311,
+     "t": 295,
      "text": "Vad betyder då svaret för Kirchhoffs nät? Tre ampere går i den tjocka tråden, och två ampere i den tunna. Mest ström tar den lätta vägen. Och sexan är spänningen, sex volt i båda trådarna."
     },
     {
-     "t": 327,
+     "t": 311,
      "text": "Det vi just gjorde kallas substitutionsmetoden. Att substituera betyder att ersätta. Vi ersatte y med fem minus X, så att bara en obekant fanns kvar."
     },
     {
-     "t": 339,
+     "t": 323,
      "text": "Men Kirchhoffs nät kunde ha många trådar. Då blir det många obekanta att byta ut. Det finns ett annat sätt som ofta går snabbare. Vi tar samma två ekvationer och lägger ihop dem."
     },
     {
-     "t": 352,
+     "t": 336,
      "text": "Först skriver vi om den andra ekvationen, så att x och y står i samma led. Dra bort tre Y från båda leden. Då står det två X minus tre Y är lika med noll."
     },
     {
-     "t": 365,
+     "t": 349,
      "text": "Vi vill lägga ihop ekvationerna, led för led, så att Y försvinner. Det får vi göra, för X plus Y är ju lika mycket som fem. Lägger du till X plus Y i det ena ledet och fem i det andra, lägger du till lika mycket på båda sidor."
     },
     {
-     "t": 382,
-     "text": "Men vad händer om vi lägger ihop dem som de står nu? Plus Y och minus tre Y blir minus två Y. Y försvinner inte, och det är ju y vi vill bli av med. Om det stod plus tre Y i den första ekvationen, skulle plus tre Y och minus tre Y bli noll."
+     "t": 366,
+     "text": "Men vad händer om vi lägger ihop dem som de står nu? Plus Y och minus tre Y blir minus två Y. Y försvinner inte. Om det stod plus tre Y i den första ekvationen, skulle plus tre Y och minus tre Y bli noll."
     },
     {
-     "t": 401,
-     "text": "Därför multiplicerar vi den första ekvationen med tre. Tre gånger X plus Y blir tre X plus tre Y, och tre gånger fem blir femton. Femman är lätt att glömma. Men båda leden ska multipliceras, annars är de inte lika längre."
+     "t": 383,
+     "text": "Därför multiplicerar vi den första ekvationen med tre. Tre gånger X plus Y blir tre X plus tre Y, och tre gånger fem blir femton."
     },
     {
-     "t": 418,
-     "text": "Nu lägger vi ihop. Tre X plus två X är fem X. Plus tre Y och minus tre Y är noll, så y försvinner. Femton plus noll är femton. Kvar står fem X är lika med femton, samma ekvation som förut. Så x är tre och y är två igen."
+     "t": 394,
+     "text": "Nu lägger vi ihop. Tre X plus två X är fem X. Plus tre Y och minus tre Y är noll, så y försvinner. Kvar står fem X är lika med femton, samma ekvation som förut. Så x är tre och y är två igen."
     },
     {
-     "t": 440,
-     "text": "Det här kallas additionsmetoden, för vi adderar ekvationerna. Båda metoderna ger samma svar. Så hur väljer du? Står en obekant nästan ensam, som y i X plus Y är lika med fem, passar substitutionsmetoden. Står samma obekant med motsatta tal, som tre Y och minus tre Y, passar additionsmetoden."
+     "t": 412,
+     "text": "Det här kallas additionsmetoden, för vi adderar ekvationerna. Så hur väljer du? Står en obekant nästan ensam, som y i X plus Y är lika med fem, passar substitutionsmetoden. Står samma obekant med motsatta tal, som tre Y och minus tre Y, passar additionsmetoden."
     },
     {
-     "t": 466,
+     "t": 436,
      "text": "Kirchhoffs två regler trycktes samma år, artonhundrafyrtiofem. Två år senare skrev han hur man löser ekvationerna för vilket nät som helst, hur stort det än är. Samma år blev han klar med sina studier och flyttade till Berlin."
     },
     {
-     "t": 482,
+     "t": 452,
      "text": "Kirchhoff blev sedan professor i fysik, och hans två regler kallas i dag Kirchhoffs lagar. Elektriker och ingenjörer räknar med dem när de bygger allt från elen i ett hus till kretsarna i en mobiltelefon."
     },
     {
-     "t": 497,
+     "t": 467,
      "text": "Nu är det din tur. I ett annat nät kommer sex ampere in till en punkt, och där delar sig strömmen i två trådar. Den ena tråden har resistansen ett ohm, och den andra har två ohm. Strömmen i tråden med ett ohm kallar vi x, och strömmen i tråden med två ohm kallar vi y. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: Hur många ampere går i tråden med ett ohm? Sen: Hur många ampere går i tråden med två ohm?"
     }
    ],
@@ -47204,32 +47204,32 @@
      "typ": "historia"
     },
     {
-     "t": 78,
+     "t": 75,
      "rubrik": "Två regler, två ekvationer",
      "typ": "matte"
     },
     {
-     "t": 184,
+     "t": 181,
      "rubrik": "Substitutionsmetoden",
      "typ": "matte"
     },
     {
-     "t": 311,
+     "t": 295,
      "rubrik": "Svaret i nätet",
      "typ": "matte"
     },
     {
-     "t": 339,
+     "t": 323,
      "rubrik": "Additionsmetoden",
      "typ": "matte"
     },
     {
-     "t": 466,
+     "t": 436,
      "rubrik": "Kirchhoffs lagar",
      "typ": "historia"
     },
     {
-     "t": 497,
+     "t": 467,
      "rubrik": "Strömmen i ett annat nät",
      "typ": "uppgift"
     }
@@ -47238,7 +47238,7 @@
     "geogebra": {
      "text": "Kontrollera svaret grafiskt här i GeoGebra: skriv x + y = 6 och x = 2y. Klicka på en av linjerna och sedan på den grå punkten där de möts. x är strömmen i tråden med 1 ohm och y strömmen i tråden med 2 ohm."
     },
-    "notisFran": 497,
+    "notisFran": 467,
     "fraga": "I ett annat nät kommer 6 ampere in till en punkt, och där delar sig strömmen i två trådar. Den ena tråden har resistansen 1 ohm, och den andra har 2 ohm. Strömmen i tråden med 1 ohm kallar vi x, och strömmen i tråden med 2 ohm kallar vi y. Du ska svara på två frågor.",
     "passFraga": "I ett elektriskt nät kommer 6 ampere in till en punkt, och där delar sig strömmen i två trådar. Den ena tråden har resistansen 1 ohm, och den andra har 2 ohm. Strömmen i tråden med 1 ohm kallar vi x, och strömmen i tråden med 2 ohm kallar vi y. Du ska svara på två frågor.",
     "slut": [
@@ -47315,7 +47315,7 @@
     ],
     "ledtrad": {
      "text": "Första regeln: x + y = 6. Andra regeln: spänningen är lika i båda trådarna, 1 · x = 2 · y. Lös ut y = 6 − x ur den första och sätt in i den andra.",
-     "t": 118
+     "t": 114
     },
     "losning": [
      "Första regeln: strömmen som kommer in går ut, så x + y = 6.",
@@ -47333,622 +47333,582 @@
     },
     {
      "s": 14.92,
-     "e": 17.72,
-     "text": "I dag heter staden Kaliningrad och hör till Ryssland."
-    },
-    {
-     "s": 18.52,
-     "e": 22.46,
+     "e": 18.86,
      "text": "Här studerar Gustav Kirchhoff matematik och fysik vid universitetet."
     },
     {
-     "s": 23.26,
-     "e": 24.46,
+     "s": 19.66,
+     "e": 20.86,
      "text": "Han är tjugoett år gammal."
     },
     {
-     "s": 25.56,
-     "e": 29.36,
+     "s": 21.96,
+     "e": 25.76,
      "text": "Kirchhoffs lärare heter Franz Neumann och är professor i fysik."
     },
     {
-     "s": 30.16,
-     "e": 34.06,
+     "s": 26.56,
+     "e": 30.46,
      "text": "Neumann träffar en liten grupp studenter och ger dem svåra uppgifter att lösa,"
     },
     {
-     "s": 34.48,
-     "e": 37.78,
+     "s": 30.88,
+     "e": 34.18,
      "text": "och en av uppgifterna handlar om elektrisk ström i trådar."
     },
     {
-     "s": 38.88,
-     "e": 44.36,
+     "s": 35.28,
+     "e": 40.76,
      "text": "Hur strömmen går i en enda tråd vet man redan, för det visade Georg Ohm arton år tidigare."
     },
     {
-     "s": 45.16,
-     "e": 48.5,
+     "s": 41.56,
+     "e": 44.9,
      "text": "Men när en tråd delar sig i flera trådar blir det svårare."
     },
     {
-     "s": 49.3,
-     "e": 51.92,
+     "s": 45.7,
+     "e": 48.32,
      "text": "Många trådar som sitter ihop kallas ett nät."
     },
     {
-     "s": 52.72,
-     "e": 55.36,
+     "s": 49.12,
+     "e": 51.76,
      "text": "Hur mycket ström går i varje tråd i ett nät?"
     },
     {
-     "s": 56.16,
-     "e": 59.08,
+     "s": 52.56,
+     "e": 55.48,
      "text": "Ingen har ett sätt att räkna ut det för vilket nät som helst."
     },
     {
-     "s": 60.18,
-     "e": 63.58,
+     "s": 56.58,
+     "e": 59.98,
      "text": "Kirchhoff sitter vid sitt skrivbord och ritar nät efter nät,"
     },
     {
-     "s": 63.96,
-     "e": 67.16,
+     "s": 60.36,
+     "e": 63.56,
      "text": "och till slut hittar han två regler som gäller i alla nät."
     },
     {
-     "s": 67.96,
-     "e": 72.16,
+     "s": 64.36,
+     "e": 68.56,
      "text": "Med reglerna blir varje nät några ekvationer, som ska gälla på samma gång."
     },
     {
-     "s": 73.76,
-     "e": 76.2,
+     "s": 70.16,
+     "e": 72.6,
      "text": "Men hur löser man sådana ekvationer exakt?"
     },
     {
-     "s": 78.7,
-     "e": 80.04,
+     "s": 75.1,
+     "e": 76.44,
      "text": "Vi tar det enklaste nätet."
     },
     {
-     "s": 80.84,
-     "e": 85.54,
+     "s": 77.24,
+     "e": 81.94,
      "text": "Vid punkten A delar sig tråden i två trådar, en tjock och en tunn."
     },
     {
-     "s": 86.34,
-     "e": 88.14,
+     "s": 82.74,
+     "e": 84.54,
      "text": "I punkten B går de ihop igen."
     },
     {
-     "s": 88.94,
-     "e": 93.08,
+     "s": 85.34,
+     "e": 89.48,
      "text": "Strömmen mäter vi i ampere, och fem ampere kommer in till punkten A."
     },
     {
-     "s": 94.18,
-     "e": 97.26,
+     "s": 90.58,
+     "e": 93.66,
      "text": "Den tunna tråden är svårare för strömmen att ta sig igenom."
     },
     {
-     "s": 98.06,
-     "e": 102.44,
+     "s": 94.46,
+     "e": 98.84,
      "text": "Då säger man att den har större resistans, och resistansen mäts i ohm."
     },
     {
-     "s": 103.24,
-     "e": 106.9,
+     "s": 99.64,
+     "e": 103.3,
      "text": "Den tjocka tråden har två ohm, och den tunna har tre ohm."
     },
     {
-     "s": 108.22,
-     "e": 110.18,
+     "s": 104.62,
+     "e": 106.58,
      "text": "Hur mycket ström går i varje tråd?"
     },
     {
-     "s": 110.98,
-     "e": 111.98,
+     "s": 107.38,
+     "e": 108.38,
      "text": "Det vet vi inte än."
     },
     {
-     "s": 112.64,
-     "e": 117.38,
+     "s": 109.04,
+     "e": 113.78,
      "text": "Så strömmen i den tjocka tråden kallar vi x, och strömmen i den tunna kallar vi y."
     },
     {
-     "s": 118.48,
-     "e": 122.26,
+     "s": 114.88,
+     "e": 118.66,
      "text": "Kirchhoffs första regel säger att ström inte försvinner på vägen."
     },
     {
-     "s": 123.06,
-     "e": 125.78,
+     "s": 119.46,
+     "e": 122.18,
      "text": "Det som kommer in i punkten A måste gå ut igen."
     },
     {
-     "s": 126.58,
-     "e": 129.66,
+     "s": 122.98,
+     "e": 126.06,
      "text": "Fem ampere kommer in, och x och y går ut."
     },
     {
-     "s": 130.46,
-     "e": 133,
+     "s": 126.86,
+     "e": 129.4,
      "text": "Alltså är X plus Y lika med fem."
     },
     {
-     "s": 134.1,
-     "e": 137.38,
+     "s": 130.5,
+     "e": 133.78,
      "text": "Den andra regeln handlar om det som driver strömmen genom tråden."
     },
     {
-     "s": 138.18,
-     "e": 140.74,
+     "s": 134.58,
+     "e": 137.14,
      "text": "Det kallas spänning, och den mäts i volt."
     },
     {
-     "s": 141.54,
-     "e": 145.54,
+     "s": 137.94,
+     "e": 141.94,
      "text": "Ohm hade visat att spänningen är resistansen gånger strömmen."
     },
     {
-     "s": 146.34,
-     "e": 150.62,
+     "s": 142.74,
+     "e": 147.02,
      "text": "Så i den tjocka tråden är spänningen två gånger x, alltså två X."
     },
     {
-     "s": 151.42,
-     "e": 153.46,
+     "s": 147.82,
+     "e": 149.86,
      "text": "I den tunna tråden är den tre Y."
     },
     {
-     "s": 154.56,
-     "e": 157.66,
+     "s": 150.96,
+     "e": 154.06,
      "text": "Båda trådarna går ju från punkten A till punkten B."
     },
     {
-     "s": 158.46,
-     "e": 163,
+     "s": 154.86,
+     "e": 159.4,
      "text": "Då säger Kirchhoffs andra regel att spänningen är lika stor i båda trådarna."
     },
     {
-     "s": 163.8,
-     "e": 166.08,
+     "s": 160.2,
+     "e": 162.48,
      "text": "Så två X är lika med tre Y."
     },
     {
-     "s": 167.18,
-     "e": 170.72,
+     "s": 163.58,
+     "e": 167.12,
      "text": "Nu har du två ekvationer, och båda ska gälla på samma gång."
     },
     {
-     "s": 171.52,
-     "e": 174.28,
+     "s": 167.92,
+     "e": 170.68,
      "text": "Vi skriver dem under varandra, med en klammer framför."
     },
     {
-     "s": 175.08,
-     "e": 176.8,
+     "s": 171.48,
+     "e": 173.2,
      "text": "Det kallas ett ekvationssystem."
     },
     {
-     "s": 177.6,
-     "e": 182.9,
+     "s": 174,
+     "e": 179.3,
      "text": "Att lösa systemet betyder att hitta ett x och ett y som passar i båda ekvationerna."
     },
     {
-     "s": 184,
-     "e": 188.54,
-     "text": "Du kan rita ekvationerna som två räta linjer och läsa av var linjerna möts."
-    },
-    {
-     "s": 189.34,
-     "e": 193.04,
-     "text": "Men grafen ger sällan ett exakt svar, så vi räknar i stället."
-    },
-    {
-     "s": 194.78,
-     "e": 198.28,
+     "s": 181.03,
+     "e": 184.53,
      "text": "Hur gör vi, när det finns två tal som vi inte vet?"
     },
     {
-     "s": 199.08,
-     "e": 200.9,
+     "s": 185.33,
+     "e": 187.15,
      "text": "Sådana tal kallas obekanta."
     },
     {
-     "s": 201.7,
-     "e": 205.64,
+     "s": 187.95,
+     "e": 191.89,
      "text": "Vi blir av med den ena, och då har vi en ekvation med bara en obekant."
     },
     {
-     "s": 206.44,
-     "e": 207.44,
+     "s": 192.69,
+     "e": 193.69,
      "text": "Den kan vi lösa."
     },
     {
-     "s": 208.5,
-     "e": 212.1,
+     "s": 194.75,
+     "e": 198.35,
      "text": "Titta på den första ekvationen, X plus Y är lika med fem."
     },
     {
-     "s": 212.9,
-     "e": 214.62,
+     "s": 199.15,
+     "e": 200.87,
      "text": "Där kan vi få y ensamt."
     },
     {
-     "s": 215.42,
-     "e": 220.16,
+     "s": 201.67,
+     "e": 206.41,
      "text": "Vi drar bort x på båda sidor om likhetstecknet, så att det fortfarande är lika mycket"
     },
     {
-     "s": 220.2,
-     "e": 221.2,
+     "s": 206.45,
+     "e": 207.45,
      "text": "på båda sidor."
     },
     {
-     "s": 221.86,
-     "e": 226.74,
+     "s": 208.11,
+     "e": 212.99,
      "text": "X minus x är noll, så kvar står Y är lika med fem minus X."
     },
     {
-     "s": 227.9,
-     "e": 230.3,
+     "s": 214.15,
+     "e": 216.55,
      "text": "Sidorna om likhetstecknet kallas leden."
     },
     {
-     "s": 231.4,
-     "e": 233.46,
+     "s": 217.65,
+     "e": 219.71,
      "text": "Y och fem minus X är samma sak."
     },
     {
-     "s": 234.26,
-     "e": 238.1,
+     "s": 220.51,
+     "e": 224.35,
      "text": "Så du kan byta ut y i den andra ekvationen mot fem minus X."
     },
     {
-     "s": 238.9,
-     "e": 243.62,
+     "s": 225.15,
+     "e": 229.87,
      "text": "Hela fem minus X ska multipliceras med tre, så vi sätter det inom en parentes."
     },
     {
-     "s": 244.42,
-     "e": 249.48,
+     "s": 230.67,
+     "e": 235.73,
      "text": "Då står det två X är lika med tre gånger parentesen fem minus X."
     },
     {
-     "s": 250.28,
-     "e": 251.64,
+     "s": 236.53,
+     "e": 237.89,
      "text": "Nu finns bara x kvar."
     },
     {
-     "s": 252.74,
-     "e": 255.44,
+     "s": 238.99,
+     "e": 241.69,
      "text": "Först multiplicerar du in trean i parentesen."
     },
     {
-     "s": 256.24,
-     "e": 261.2,
+     "s": 242.49,
+     "e": 247.45,
      "text": "Tre gånger fem är femton, och tre gånger minus X är minus tre X."
     },
     {
-     "s": 262,
-     "e": 265.98,
+     "s": 248.25,
+     "e": 252.23,
      "text": "Då har du två X är lika med femton minus tre X."
     },
     {
-     "s": 267.08,
-     "e": 269.24,
+     "s": 253.33,
+     "e": 255.49,
      "text": "Nu vill du ha alla x på samma sida."
     },
     {
-     "s": 270.04,
-     "e": 275.44,
+     "s": 256.29,
+     "e": 261.69,
      "text": "Så du lägger till tre X i båda leden, för minus tre X plus tre X är noll."
     },
     {
-     "s": 276.24,
-     "e": 281.06,
+     "s": 262.49,
+     "e": 267.31,
      "text": "Två X plus tre X blir fem X, så fem X är lika med femton."
     },
     {
-     "s": 281.86,
-     "e": 283.34,
+     "s": 268.11,
+     "e": 269.59,
      "text": "Hur mycket är då ett x?"
     },
     {
-     "s": 284.24,
-     "e": 286,
+     "s": 270.49,
+     "e": 272.25,
      "text": "Vi delar båda leden med fem."
     },
     {
-     "s": 286.8,
-     "e": 290.42,
+     "s": 273.05,
+     "e": 276.67,
      "text": "Femton delat med fem är tre, så x är lika med tre."
     },
     {
-     "s": 291.52,
-     "e": 292.82,
+     "s": 277.77,
+     "e": 279.07,
      "text": "Men vi får inte glömma y."
     },
     {
-     "s": 293.62,
-     "e": 297.76,
+     "s": 279.87,
+     "e": 284.01,
      "text": "Vi hade Y är lika med fem minus X, och x är tre."
     },
     {
-     "s": 298.56,
-     "e": 301.46,
+     "s": 284.81,
+     "e": 287.71,
      "text": "Fem minus tre är två, så y är två."
     },
     {
-     "s": 302.26,
-     "e": 304.1,
+     "s": 288.51,
+     "e": 290.35,
      "text": "Passar det i den andra ekvationen också?"
     },
     {
-     "s": 304.9,
-     "e": 308.62,
+     "s": 291.15,
+     "e": 294.87,
      "text": "Två gånger tre är sex, och tre gånger två är också sex."
     },
     {
-     "s": 309.42,
-     "e": 310.84,
-     "text": "Båda leden blir sex."
-    },
-    {
-     "s": 311.94,
-     "e": 314.18,
+     "s": 295.95,
+     "e": 298.19,
      "text": "Vad betyder då svaret för Kirchhoffs nät?"
     },
     {
-     "s": 314.98,
-     "e": 318.98,
+     "s": 298.99,
+     "e": 302.99,
      "text": "Tre ampere går i den tjocka tråden, och två ampere i den tunna."
     },
     {
-     "s": 319.78,
-     "e": 321.66,
+     "s": 303.79,
+     "e": 305.67,
      "text": "Mest ström tar den lätta vägen."
     },
     {
-     "s": 322.46,
-     "e": 326.12,
+     "s": 306.47,
+     "e": 310.13,
      "text": "Och sexan är spänningen, sex volt i båda trådarna."
     },
     {
-     "s": 327.22,
-     "e": 330.08,
+     "s": 311.23,
+     "e": 314.09,
      "text": "Det vi just gjorde kallas substitutionsmetoden."
     },
     {
-     "s": 330.88,
-     "e": 333.28,
+     "s": 314.89,
+     "e": 317.29,
      "text": "Att substituera betyder att ersätta."
     },
     {
-     "s": 334.08,
-     "e": 338.7,
+     "s": 318.09,
+     "e": 322.71,
      "text": "Vi ersatte y med fem minus X, så att bara en obekant fanns kvar."
     },
     {
-     "s": 339.8,
-     "e": 342.2,
+     "s": 323.81,
+     "e": 326.21,
      "text": "Men Kirchhoffs nät kunde ha många trådar."
     },
     {
-     "s": 343,
-     "e": 345.2,
+     "s": 327.01,
+     "e": 329.21,
      "text": "Då blir det många obekanta att byta ut."
     },
     {
-     "s": 346,
-     "e": 348.26,
+     "s": 330.01,
+     "e": 332.27,
      "text": "Det finns ett annat sätt som ofta går snabbare."
     },
     {
-     "s": 349.06,
-     "e": 351.82,
+     "s": 333.07,
+     "e": 335.83,
      "text": "Vi tar samma två ekvationer och lägger ihop dem."
     },
     {
-     "s": 352.92,
-     "e": 357.26,
+     "s": 336.93,
+     "e": 341.27,
      "text": "Först skriver vi om den andra ekvationen, så att x och y står i samma led."
     },
     {
-     "s": 358.06,
-     "e": 360.2,
+     "s": 342.07,
+     "e": 344.21,
      "text": "Dra bort tre Y från båda leden."
     },
     {
-     "s": 361,
-     "e": 364.54,
+     "s": 345.01,
+     "e": 348.55,
      "text": "Då står det två X minus tre Y är lika med noll."
     },
     {
-     "s": 365.59,
-     "e": 370.07,
+     "s": 349.6,
+     "e": 354.08,
      "text": "Vi vill lägga ihop ekvationerna, led för led, så att Y försvinner."
     },
     {
-     "s": 370.75,
-     "e": 374.25,
+     "s": 354.76,
+     "e": 358.26,
      "text": "Det får vi göra, för X plus Y är ju lika mycket som fem."
     },
     {
-     "s": 375.05,
-     "e": 378.93,
+     "s": 359.06,
+     "e": 362.94,
      "text": "Lägger du till X plus Y i det ena ledet och fem i det andra,"
     },
     {
-     "s": 379.23,
-     "e": 381.53,
+     "s": 363.24,
+     "e": 365.54,
      "text": "lägger du till lika mycket på båda sidor."
     },
     {
-     "s": 382.63,
-     "e": 385.23,
+     "s": 366.64,
+     "e": 369.24,
      "text": "Men vad händer om vi lägger ihop dem som de står nu?"
     },
     {
-     "s": 386.03,
-     "e": 389.57,
+     "s": 370.04,
+     "e": 373.58,
      "text": "Plus Y och minus tre Y blir minus två Y."
     },
     {
-     "s": 390.37,
-     "e": 393.51,
-     "text": "Y försvinner inte, och det är ju y vi vill bli av med."
+     "s": 374.33,
+     "e": 375.77,
+     "text": "Y försvinner inte."
     },
     {
-     "s": 394.31,
-     "e": 400.51,
+     "s": 376.45,
+     "e": 382.65,
      "text": "Om det stod plus tre Y i den första ekvationen, skulle plus tre Y och minus tre Y bli noll."
     },
     {
-     "s": 401.61,
-     "e": 404.45,
+     "s": 383.75,
+     "e": 386.59,
      "text": "Därför multiplicerar vi den första ekvationen med tre."
     },
     {
-     "s": 405.25,
-     "e": 411.25,
+     "s": 387.39,
+     "e": 393.39,
      "text": "Tre gånger X plus Y blir tre X plus tre Y, och tre gånger fem blir femton."
     },
     {
-     "s": 412.29,
-     "e": 413.37,
-     "text": "Femman är lätt att glömma."
-    },
-    {
-     "s": 414.17,
-     "e": 417.89,
-     "text": "Men båda leden ska multipliceras, annars är de inte lika längre."
-    },
-    {
-     "s": 418.99,
-     "e": 419.99,
+     "s": 394.49,
+     "e": 395.49,
      "text": "Nu lägger vi ihop."
     },
     {
-     "s": 420.55,
-     "e": 423.07,
+     "s": 396.05,
+     "e": 398.57,
      "text": "Tre X plus två X är fem X."
     },
     {
-     "s": 423.87,
-     "e": 427.91,
+     "s": 399.37,
+     "e": 403.41,
      "text": "Plus tre Y och minus tre Y är noll, så y försvinner."
     },
     {
-     "s": 428.71,
-     "e": 430.67,
-     "text": "Femton plus noll är femton."
-    },
-    {
-     "s": 431.47,
-     "e": 435.91,
+     "s": 404.21,
+     "e": 408.65,
      "text": "Kvar står fem X är lika med femton, samma ekvation som förut."
     },
     {
-     "s": 436.71,
-     "e": 439.05,
+     "s": 409.45,
+     "e": 411.79,
      "text": "Så x är tre och y är två igen."
     },
     {
-     "s": 440.15,
-     "e": 443.89,
+     "s": 412.89,
+     "e": 416.63,
      "text": "Det här kallas additionsmetoden, för vi adderar ekvationerna."
     },
     {
-     "s": 444.69,
-     "e": 446.47,
-     "text": "Båda metoderna ger samma svar."
-    },
-    {
-     "s": 447.97,
-     "e": 449.13,
+     "s": 418.13,
+     "e": 419.29,
      "text": "Så hur väljer du?"
     },
     {
-     "s": 449.93,
-     "e": 456.81,
+     "s": 420.09,
+     "e": 426.97,
      "text": "Står en obekant nästan ensam, som y i X plus Y är lika med fem, passar substitutionsmetoden."
     },
     {
-     "s": 457.61,
-     "e": 464.05,
+     "s": 427.77,
+     "e": 434.21,
      "text": "Står samma obekant med motsatta tal, som tre Y och minus tre Y, passar additionsmetoden."
     },
     {
-     "s": 466.55,
-     "e": 470.39,
+     "s": 436.71,
+     "e": 440.55,
      "text": "Kirchhoffs två regler trycktes samma år, artonhundrafyrtiofem."
     },
     {
-     "s": 471.19,
-     "e": 475.57,
+     "s": 441.35,
+     "e": 445.73,
      "text": "Två år senare skrev han hur man löser ekvationerna för vilket nät som helst,"
     },
     {
-     "s": 475.79,
-     "e": 476.99,
+     "s": 445.95,
+     "e": 447.15,
      "text": "hur stort det än är."
     },
     {
-     "s": 477.79,
-     "e": 480.91,
+     "s": 447.95,
+     "e": 451.07,
      "text": "Samma år blev han klar med sina studier och flyttade till Berlin."
     },
     {
-     "s": 482.01,
-     "e": 487.55,
+     "s": 452.17,
+     "e": 457.71,
      "text": "Kirchhoff blev sedan professor i fysik, och hans två regler kallas i dag Kirchhoffs lagar."
     },
     {
-     "s": 488.35,
-     "e": 492.99,
+     "s": 458.51,
+     "e": 463.15,
      "text": "Elektriker och ingenjörer räknar med dem när de bygger allt från elen i ett hus till"
     },
     {
-     "s": 493.05,
-     "e": 494.65,
+     "s": 463.21,
+     "e": 464.81,
      "text": "kretsarna i en mobiltelefon."
     },
     {
-     "s": 497.15,
-     "e": 498.15,
+     "s": 467.31,
+     "e": 468.31,
      "text": "Nu är det din tur."
     },
     {
-     "s": 498.71,
-     "e": 504.43,
+     "s": 468.87,
+     "e": 474.59,
      "text": "I ett annat nät kommer sex ampere in till en punkt, och där delar sig strömmen i två trådar."
     },
     {
-     "s": 505.23,
-     "e": 509.59,
+     "s": 475.39,
+     "e": 479.75,
      "text": "Den ena tråden har resistansen ett ohm, och den andra har två ohm."
     },
     {
-     "s": 510.39,
-     "e": 515.97,
+     "s": 480.55,
+     "e": 486.13,
      "text": "Strömmen i tråden med ett ohm kallar vi x, och strömmen i tråden med två ohm kallar vi y."
     },
     {
-     "s": 516.77,
-     "e": 520.49,
+     "s": 486.93,
+     "e": 490.65,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 521.29,
-     "e": 524.61,
+     "s": 491.45,
+     "e": 494.77,
      "text": "Först: Hur många ampere går i tråden med ett ohm?"
     },
     {
-     "s": 525.41,
-     "e": 528.59,
+     "s": 495.57,
+     "e": 498.75,
      "text": "Sen: Hur många ampere går i tråden med två ohm?"
     }
    ]
