@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-05T05:09:13.213Z",
+ "byggd": "2026-12-05T05:51:05.078Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -19638,7 +19638,7 @@
    "bokkapitel": {
     "Matematik 1c": 3
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k3-03-sannolikhet-i-flera-steg-v11/ma1c-k3-03-sannolikhet-i-flera-steg-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma1c-k3-03-sannolikhet-i-flera-steg-v12/ma1c-k3-03-sannolikhet-i-flera-steg-1080p.mp4",
    "moment": "Sannolikhet i flera steg",
    "kortnamn": "Sannolikhet i flera steg",
    "bygger": [],
@@ -19661,7 +19661,7 @@
    ],
    "beskrivning": "Våren 1856 börjar munken Gregor Mendel korsa ärtplantor i klostrets trädgård i Brno. Han räknar 8 023 ärtor, och ungefär var fjärde blir grön. Varför? Vi går från slumpförsök, utfall och händelse till sannolikheten som gynnsamma delat med möjliga utfall, ritar Mendels anlag i en tabell och sedan i ett träddiagram, multiplicerar längs en gren (½ · ½ = ¼), adderar mellan grenar och räknar med två egenskaper samtidigt: gul och rund, ¾ · ¾ = 9/16.",
    "youtube": "lPJrOLJV0kY",
-   "langd": 628,
+   "langd": 593,
    "omslag": "omslag/ma1c-k3-03-sannolikhet-i-flera-steg.jpg?v=f261c724",
    "omslagRen": "omslag/ma1c-k3-03-sannolikhet-i-flera-steg-ren.jpg?v=da140af6",
    "omslagStor": null,
@@ -19696,74 +19696,70 @@
     },
     {
      "t": 154,
-     "text": "Det kan du räkna ungefär i huvudet. Tvåtusenett är nästan tvåtusen, och åttatusentjugotre är nästan åttatusen. Åttatusen är fyra gånger tvåtusen, så tvåtusen delat med åttatusen blir en fjärdedel. Det är noll komma tjugofem, eller tjugofem procent. Att ärtan blir grön kallas en händelse, och sannolikheten för den händelsen är ungefär en fjärdedel."
+     "text": "Det kan du räkna ungefär i huvudet. Tvåtusenett är nästan tvåtusen, och åttatusentjugotre är nästan åttatusen. Åttatusen är fyra gånger tvåtusen, så tvåtusen delat med åttatusen blir en fjärdedel. Att ärtan blir grön kallas en händelse, och sannolikheten för den händelsen är ungefär en fjärdedel."
     },
     {
-     "t": 181,
+     "t": 177,
      "text": "Men varför blir det så? Mendel tänker sig att varje ärta har två anlag för färgen. Ett anlag är som en liten instruktion om vilken färg ärtan ska få. Ett anlag är antingen gult eller grönt, och gult vinner. Så en ärta som har ett gult anlag eller två blir gul. Bara en ärta med två gröna anlag blir grön."
     },
     {
-     "t": 205,
+     "t": 201,
      "text": "De gula ärtorna i första försöket fick ett gult anlag från den gula plantan och ett grönt från pollenet. Men det gröna anlaget syntes inte, för gult vinner. När plantorna från de ärtorna gör nya ärtor, ger pollenet ett av sina två anlag och blomman ett av sina två. Vilket det blir avgör slumpen, och båda är lika troliga."
     },
     {
-     "t": 228,
+     "t": 224,
      "text": "Varje ny ärta är alltså ett slumpförsök i två steg. Först ger pollenet ett anlag, och sen ger blomman ett. Det kan vi rita som en tabell, med pollenets anlag överst, gult eller grönt, och blommans anlag till vänster. I varje ruta står vad ärtan får. Det blir fyra rutor, gult och gult, gult och grönt, grönt och gult, och grönt och grönt."
     },
     {
-     "t": 254,
+     "t": 250,
      "text": "De fyra rutorna är lika troliga, så nu har vi fyra möjliga utfall. Ärtan blir grön bara i en ruta, grönt och grönt. Det är ett gynnsamt utfall av fyra möjliga, så sannolikheten för grön är en fjärdedel. I tre rutor blir ärtan gul, så sannolikheten för gul är tre fjärdedelar. Det är därför ungefär var fjärde ärta blir grön."
     },
     {
-     "t": 279,
+     "t": 275,
      "text": "Tabellen fungerar när försöket har två steg och alla rutor är lika troliga. Ett träddiagram fungerar med fler steg också, så vi ritar samma försök som ett träd. Från en punkt går två grenar för pollenet, gult och grönt, och på varje gren skriver vi sannolikheten, en halv. Från varje gren går sen två nya grenar för blomman, också med en halv på varje."
     },
     {
-     "t": 304,
+     "t": 300,
      "text": "Hur stor är sannolikheten att vi går längs grenen grönt och sen grönt igen? Pollenet ger grönt i hälften av fallen. Av de fallen ger blomman grönt i hälften. Och hälften av en halv är en fjärdedel. Så vi multiplicerar sannolikheterna, en halv gånger en halv. Överst blir ett gånger ett lika med ett, och nederst blir två gånger två lika med fyra. En fjärdedel, samma svar som i tabellen. Att man multiplicerar längs en gren kallas multiplikationsprincipen."
     },
     {
-     "t": 339,
-     "text": "Men varför får vi multiplicera så? Blomman bryr sig ju inte om vilket anlag pollenet gav. I andra steget är sannolikheten därför en halv, vad som än hände i första steget. Sådana händelser kallas oberoende. Det är som när du singlar slant två gånger, för myntet minns inte det första kastet."
+     "t": 335,
+     "text": "Blomman bryr sig ju inte om vilket anlag pollenet gav. I andra steget är sannolikheten därför en halv, vad som än hände i första steget. Sådana händelser kallas oberoende. Det är som när du singlar slant två gånger, för myntet minns inte det första kastet."
     },
     {
-     "t": 360,
+     "t": 353,
      "text": "Hur stor är då sannolikheten för en gul ärta? I trädet ger tre grenar en gul ärta, gult och gult, gult och grönt, och grönt och gult. Varje gren har sannolikheten en fjärdedel, och de grenarna adderar vi. En fjärdedel plus en fjärdedel plus en fjärdedel är tre fjärdedelar. Det kallas additionsprincipen."
     },
     {
-     "t": 385,
-     "text": "Multiplicera och addera är lätta att blanda ihop, men tänk på trädet. Längs en gren, när först det ena händer och sen det andra, multiplicerar du. Mellan olika grenar som ger samma händelse adderar du."
+     "t": 378,
+     "text": "Längs en gren, när först det ena händer och sen det andra, multiplicerar du. Mellan olika grenar som ger samma händelse adderar du."
     },
     {
-     "t": 400,
+     "t": 388,
      "text": "Passar det här med Mendels egna ärtor? Om tre fjärdedelar av ärtorna blir gula, hur många av de åttatusentjugotre blir då troligen gula? Räkna med åttatusen, för det är lättare. En fjärdedel av åttatusen är tvåtusen, och tre fjärdedelar är tre gånger så mycket, alltså sextusen. Mendel fick sextusentjugotvå. Bara tjugotvå ifrån, av över åttatusen."
     },
     {
-     "t": 427,
+     "t": 415,
      "text": "Nu tar vi två egenskaper samtidigt, precis som Mendel gjorde. En ärta kan också vara rund eller skrynklig, och där vinner rund på samma sätt som gult vinner för färgen. Sannolikheten för rund är därför tre fjärdedelar, och för skrynklig en fjärdedel. Färgen och formen avgörs var för sig, så de är oberoende."
     },
     {
-     "t": 448,
-     "text": "Hur stor är sannolikheten att en ärta blir både gul och rund? Nu är grenarna olika troliga, så vi tar trädet. Första steget är färgen, gul tre fjärdedelar och grön en fjärdedel. Andra steget är formen, rund tre fjärdedelar och skrynklig en fjärdedel. Gul och rund är en gren, så du multiplicerar tre fjärdedelar gånger tre fjärdedelar. Överst blir tre gånger tre lika med nio, och nederst blir fyra gånger fyra lika med sexton. Nio sextondelar."
+     "t": 436,
+     "text": "Hur stor är sannolikheten att en ärta blir både gul och rund? Nu är grenarna olika troliga, så vi tar trädet. Första steget är färgen, och andra steget är formen. Gul och rund är en gren, så du multiplicerar tre fjärdedelar gånger tre fjärdedelar. Överst blir tre gånger tre lika med nio, och nederst blir fyra gånger fyra lika med sexton. Nio sextondelar."
     },
     {
-     "t": 483,
+     "t": 464,
      "text": "Grön och skrynklig är också en gren, och en fjärdedel gånger en fjärdedel är en sextondel. När Mendel tog färg och form samtidigt räknade han femhundrafemtiosex ärtor i allt, men vi räknar med femhundrasextio, för det är lättare. En sextondel av femhundrasextio är trettiofem, för sexton gånger trettiofem är femhundrasextio. Så ungefär trettiofem ärtor borde bli gröna och skrynkliga, och Mendel fick trettiotvå. Nio sextondelar av femhundrasextio är nio gånger trettiofem, alltså trehundrafemton. Och Mendel fick precis trehundrafemton gula och runda ärtor."
     },
     {
-     "t": 525,
-     "text": "Mendel provade också med tre egenskaper samtidigt, och då får trädet tre steg. Det blir åtta grenar längst ut, men principen är densamma. Du multiplicerar längs grenen, med tre sannolikheter i stället för två."
-    },
-    {
-     "t": 543,
+     "t": 508,
      "text": "I februari och mars artonhundrasextiofem berättar Mendel om sina ärtor för en förening av naturforskare i Brno, på två möten. Han visar sina tal och förklarar dem med sannolikhet. Året efter trycks hans text. Men nästan ingen förstår vad han har hittat, och i trettiofem år är det nästan ingen som läser den."
     },
     {
-     "t": 564,
+     "t": 530,
      "text": "År artonhundrasextioåtta väljs Mendel till abbot, alltså chef för hela klostret, och då får han allt mindre tid för ärtorna. Han dör artonhundraåttiofyra. År nittonhundra hittar tre forskare i olika länder hans text, var för sig, och då förstår de att Mendel hade räknat rätt. I dag kallas han genetikens fader, och genetik är läran om hur egenskaper ärvs."
     },
     {
-     "t": 591,
+     "t": 557,
      "text": "Nu är det din tur. En ärta blir gul med sannolikheten tre fjärdedelar och grön med sannolikheten en fjärdedel. Den blir rund med sannolikheten tre fjärdedelar och skrynklig med sannolikheten en fjärdedel. Färgen och formen avgörs var för sig. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: Hur stor är sannolikheten att en ärta blir grön och rund? Sen: Mendel har hundrasextio ärtor. Hur många av dem blir troligen gröna och runda?"
     }
    ],
@@ -19809,88 +19805,83 @@
      "typ": "matte"
     },
     {
-     "t": 181,
+     "t": 177,
      "rubrik": "Två anlag, gult vinner",
      "typ": "matte"
     },
     {
-     "t": 228,
+     "t": 224,
      "rubrik": "Tabellen med fyra rutor",
      "typ": "matte"
     },
     {
-     "t": 254,
+     "t": 250,
      "rubrik": "Svaret: grön 1/4, gul 3/4",
      "typ": "matte"
     },
     {
-     "t": 279,
+     "t": 275,
      "rubrik": "Träddiagram",
      "typ": "matte"
     },
     {
-     "t": 304,
+     "t": 300,
      "rubrik": "Multiplikationsprincipen: 1/2 · 1/2 = 1/4",
      "typ": "matte"
     },
     {
-     "t": 339,
+     "t": 335,
      "rubrik": "Oberoende händelser",
      "typ": "matte"
     },
     {
-     "t": 360,
+     "t": 353,
      "rubrik": "Additionsprincipen",
      "typ": "matte"
     },
     {
-     "t": 385,
+     "t": 378,
      "rubrik": "Multiplicera eller addera?",
      "typ": "matte"
     },
     {
-     "t": 400,
+     "t": 388,
      "rubrik": "3/4 av 8 000 ärtor",
      "typ": "matte"
     },
     {
-     "t": 427,
+     "t": 415,
      "rubrik": "Färg och form",
      "typ": "matte"
     },
     {
-     "t": 448,
+     "t": 436,
      "rubrik": "Gul och rund: 3/4 · 3/4 = 9/16",
      "typ": "matte"
     },
     {
-     "t": 489,
+     "t": 471,
      "rubrik": "Mendels 315 gula och runda",
      "typ": "matte"
     },
     {
-     "t": 525,
-     "rubrik": "Tre egenskaper, åtta grenar",
-     "typ": "matte"
-    },
-    {
-     "t": 543,
+     "t": 508,
      "rubrik": "Mendel berättar i Brno",
      "typ": "historia"
     },
     {
-     "t": 564,
+     "t": 530,
      "rubrik": "Genetikens fader",
      "typ": "historia"
     },
     {
-     "t": 591,
+     "t": 557,
      "rubrik": "Din tur: grön och rund",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 591,
+    "notisFran": 557,
     "fraga": "En ärta blir gul med sannolikheten 3/4 och grön med sannolikheten 1/4. Den blir rund med sannolikheten 3/4 och skrynklig med sannolikheten 1/4. Färgen och formen avgörs var för sig. Du ska svara på två frågor.",
     "slut": [
      "Först: Hur stor är sannolikheten att en ärta blir grön och rund?",
@@ -19993,7 +19984,7 @@
     ],
     "ledtrad": {
      "text": "Grön och rund är en gren i trädet: först färgen, grön 1/4, sen formen, rund 3/4. Multiplicera sannolikheterna längs grenen. Ta sedan sannolikheten gånger 160.",
-     "t": 468
+     "t": 449
     },
     "losning": [
      "Grön och rund är en gren: först grön, 1/4, sen rund, 3/4.",
@@ -20185,497 +20176,462 @@
     },
     {
      "s": 169.9,
-     "e": 173.14,
-     "text": "Det är noll komma tjugofem, eller tjugofem procent."
-    },
-    {
-     "s": 173.94,
-     "e": 180.16,
+     "e": 176.12,
      "text": "Att ärtan blir grön kallas en händelse, och sannolikheten för den händelsen är ungefär en fjärdedel."
     },
     {
-     "s": 181.26,
-     "e": 182.52,
+     "s": 177.22,
+     "e": 178.48,
      "text": "Men varför blir det så?"
     },
     {
-     "s": 183.32,
-     "e": 187.06,
+     "s": 179.28,
+     "e": 183.02,
      "text": "Mendel tänker sig att varje ärta har två anlag för färgen."
     },
     {
-     "s": 187.86,
-     "e": 191.74,
+     "s": 183.82,
+     "e": 187.7,
      "text": "Ett anlag är som en liten instruktion om vilken färg ärtan ska få."
     },
     {
-     "s": 192.54,
-     "e": 196.22,
+     "s": 188.5,
+     "e": 192.18,
      "text": "Ett anlag är antingen gult eller grönt, och gult vinner."
     },
     {
-     "s": 197.02,
-     "e": 200.5,
+     "s": 192.98,
+     "e": 196.46,
      "text": "Så en ärta som har ett gult anlag eller två blir gul."
     },
     {
-     "s": 201.3,
-     "e": 204.38,
+     "s": 197.26,
+     "e": 200.34,
      "text": "Bara en ärta med två gröna anlag blir grön."
     },
     {
-     "s": 205.48,
-     "e": 211.44,
+     "s": 201.44,
+     "e": 207.4,
      "text": "De gula ärtorna i första försöket fick ett gult anlag från den gula plantan och ett grönt från pollenet."
     },
     {
-     "s": 212.24,
-     "e": 215.5,
+     "s": 208.2,
+     "e": 211.46,
      "text": "Men det gröna anlaget syntes inte, för gult vinner."
     },
     {
-     "s": 216.3,
-     "e": 221.94,
+     "s": 212.26,
+     "e": 217.9,
      "text": "När plantorna från de ärtorna gör nya ärtor, ger pollenet ett av sina två anlag och blomman"
     },
     {
-     "s": 222.02,
-     "e": 223.02,
+     "s": 217.98,
+     "e": 218.98,
      "text": "ett av sina två."
     },
     {
-     "s": 223.76,
-     "e": 227.24,
+     "s": 219.72,
+     "e": 223.2,
      "text": "Vilket det blir avgör slumpen, och båda är lika troliga."
     },
     {
-     "s": 228.34,
-     "e": 231.76,
+     "s": 224.3,
+     "e": 227.72,
      "text": "Varje ny ärta är alltså ett slumpförsök i två steg."
     },
     {
-     "s": 232.56,
-     "e": 235.66,
+     "s": 228.52,
+     "e": 231.62,
      "text": "Först ger pollenet ett anlag, och sen ger blomman ett."
     },
     {
-     "s": 236.46,
-     "e": 240.92,
+     "s": 232.42,
+     "e": 236.88,
      "text": "Det kan vi rita som en tabell, med pollenets anlag överst, gult eller grönt,"
     },
     {
-     "s": 241.3,
-     "e": 243.08,
+     "s": 237.26,
+     "e": 239.04,
      "text": "och blommans anlag till vänster."
     },
     {
-     "s": 243.88,
-     "e": 245.88,
+     "s": 239.84,
+     "e": 241.84,
      "text": "I varje ruta står vad ärtan får."
     },
     {
-     "s": 246.68,
-     "e": 251.96,
+     "s": 242.64,
+     "e": 247.92,
      "text": "Det blir fyra rutor, gult och gult, gult och grönt, grönt och gult,"
     },
     {
-     "s": 252.28,
-     "e": 253.44,
+     "s": 248.24,
+     "e": 249.4,
      "text": "och grönt och grönt."
     },
     {
-     "s": 254.54,
-     "e": 258.64,
+     "s": 250.5,
+     "e": 254.6,
      "text": "De fyra rutorna är lika troliga, så nu har vi fyra möjliga utfall."
     },
     {
-     "s": 259.44,
-     "e": 262.8,
+     "s": 255.4,
+     "e": 258.76,
      "text": "Ärtan blir grön bara i en ruta, grönt och grönt."
     },
     {
-     "s": 263.6,
-     "e": 268.9,
+     "s": 259.56,
+     "e": 264.86,
      "text": "Det är ett gynnsamt utfall av fyra möjliga, så sannolikheten för grön är en fjärdedel."
     },
     {
-     "s": 269.7,
-     "e": 274.54,
+     "s": 265.66,
+     "e": 270.5,
      "text": "I tre rutor blir ärtan gul, så sannolikheten för gul är tre fjärdedelar."
     },
     {
-     "s": 275.34,
-     "e": 277.96,
+     "s": 271.3,
+     "e": 273.92,
      "text": "Det är därför ungefär var fjärde ärta blir grön."
     },
     {
-     "s": 279.06,
-     "e": 283.8,
+     "s": 275.02,
+     "e": 279.76,
      "text": "Tabellen fungerar när försöket har två steg och alla rutor är lika troliga."
     },
     {
-     "s": 284.6,
-     "e": 289.68,
+     "s": 280.56,
+     "e": 285.64,
      "text": "Ett träddiagram fungerar med fler steg också, så vi ritar samma försök som ett träd."
     },
     {
-     "s": 290.48,
-     "e": 295.88,
+     "s": 286.44,
+     "e": 291.84,
      "text": "Från en punkt går två grenar för pollenet, gult och grönt, och på varje gren skriver"
     },
     {
-     "s": 295.92,
-     "e": 297.78,
+     "s": 291.88,
+     "e": 293.74,
      "text": "vi sannolikheten, en halv."
     },
     {
-     "s": 298.58,
-     "e": 303.52,
+     "s": 294.54,
+     "e": 299.48,
      "text": "Från varje gren går sen två nya grenar för blomman, också med en halv på varje."
     },
     {
-     "s": 304.62,
-     "e": 309.34,
+     "s": 300.58,
+     "e": 305.3,
      "text": "Hur stor är sannolikheten att vi går längs grenen grönt och sen grönt igen?"
     },
     {
-     "s": 311.16,
-     "e": 313.4,
+     "s": 307.12,
+     "e": 309.36,
      "text": "Pollenet ger grönt i hälften av fallen."
     },
     {
-     "s": 314.2,
-     "e": 316.74,
+     "s": 310.16,
+     "e": 312.7,
      "text": "Av de fallen ger blomman grönt i hälften."
     },
     {
-     "s": 317.54,
-     "e": 320.1,
+     "s": 313.5,
+     "e": 316.06,
      "text": "Och hälften av en halv är en fjärdedel."
     },
     {
-     "s": 320.9,
-     "e": 324.46,
+     "s": 316.86,
+     "e": 320.42,
      "text": "Så vi multiplicerar sannolikheterna, en halv gånger en halv."
     },
     {
-     "s": 325.26,
-     "e": 330.96,
+     "s": 321.22,
+     "e": 326.92,
      "text": "Överst blir ett gånger ett lika med ett, och nederst blir två gånger två lika med fyra."
     },
     {
-     "s": 331.76,
-     "e": 334.26,
+     "s": 327.72,
+     "e": 330.22,
      "text": "En fjärdedel, samma svar som i tabellen."
     },
     {
-     "s": 335.06,
-     "e": 338.88,
+     "s": 331.02,
+     "e": 334.84,
      "text": "Att man multiplicerar längs en gren kallas multiplikationsprincipen."
     },
     {
-     "s": 339.98,
-     "e": 341.88,
-     "text": "Men varför får vi multiplicera så?"
-    },
-    {
-     "s": 342.68,
-     "e": 345.56,
+     "s": 335.94,
+     "e": 338.82,
      "text": "Blomman bryr sig ju inte om vilket anlag pollenet gav."
     },
     {
-     "s": 346.36,
-     "e": 351.14,
+     "s": 339.62,
+     "e": 344.4,
      "text": "I andra steget är sannolikheten därför en halv, vad som än hände i första steget."
     },
     {
-     "s": 351.94,
-     "e": 354.12,
+     "s": 345.2,
+     "e": 347.38,
      "text": "Sådana händelser kallas oberoende."
     },
     {
-     "s": 354.92,
-     "e": 359.46,
+     "s": 348.18,
+     "e": 352.72,
      "text": "Det är som när du singlar slant två gånger, för myntet minns inte det första kastet."
     },
     {
-     "s": 360.56,
-     "e": 363.34,
+     "s": 353.82,
+     "e": 356.6,
      "text": "Hur stor är då sannolikheten för en gul ärta?"
     },
     {
-     "s": 364.14,
-     "e": 369.08,
+     "s": 357.4,
+     "e": 362.34,
      "text": "I trädet ger tre grenar en gul ärta, gult och gult, gult och grönt,"
     },
     {
-     "s": 369.32,
-     "e": 370.36,
+     "s": 362.58,
+     "e": 363.62,
      "text": "och grönt och gult."
     },
     {
-     "s": 371.16,
-     "e": 375.54,
+     "s": 364.42,
+     "e": 368.8,
      "text": "Varje gren har sannolikheten en fjärdedel, och de grenarna adderar vi."
     },
     {
-     "s": 376.34,
-     "e": 381.28,
+     "s": 369.6,
+     "e": 374.54,
      "text": "En fjärdedel plus en fjärdedel plus en fjärdedel är tre fjärdedelar."
     },
     {
-     "s": 382.08,
-     "e": 383.94,
+     "s": 375.34,
+     "e": 377.2,
      "text": "Det kallas additionsprincipen."
     },
     {
-     "s": 385.18,
-     "e": 389.64,
-     "text": "Multiplicera och addera är lätta att blanda ihop, men tänk på trädet."
-    },
-    {
-     "s": 390.44,
-     "e": 395.04,
+     "s": 378.52,
+     "e": 383.12,
      "text": "Längs en gren, när först det ena händer och sen det andra, multiplicerar du."
     },
     {
-     "s": 395.84,
-     "e": 399.18,
+     "s": 383.92,
+     "e": 387.26,
      "text": "Mellan olika grenar som ger samma händelse adderar du."
     },
     {
-     "s": 400.28,
-     "e": 402.08,
+     "s": 388.36,
+     "e": 390.16,
      "text": "Passar det här med Mendels egna ärtor?"
     },
     {
-     "s": 402.88,
-     "e": 408.94,
+     "s": 390.96,
+     "e": 397.02,
      "text": "Om tre fjärdedelar av ärtorna blir gula, hur många av de åttatusentjugotre blir då troligen gula?"
     },
     {
-     "s": 409.74,
-     "e": 411.76,
+     "s": 397.82,
+     "e": 399.84,
      "text": "Räkna med åttatusen, för det är lättare."
     },
     {
-     "s": 412.56,
-     "e": 419.24,
+     "s": 400.64,
+     "e": 407.32,
      "text": "En fjärdedel av åttatusen är tvåtusen, och tre fjärdedelar är tre gånger så mycket, alltså sextusen."
     },
     {
-     "s": 420.04,
-     "e": 422.1,
+     "s": 408.12,
+     "e": 410.18,
      "text": "Mendel fick sextusentjugotvå."
     },
     {
-     "s": 422.9,
-     "e": 426.02,
+     "s": 410.98,
+     "e": 414.1,
      "text": "Bara tjugotvå ifrån, av över åttatusen."
     },
     {
-     "s": 427.12,
-     "e": 430.62,
+     "s": 415.2,
+     "e": 418.7,
      "text": "Nu tar vi två egenskaper samtidigt, precis som Mendel gjorde."
     },
     {
-     "s": 431.42,
-     "e": 436.74,
+     "s": 419.5,
+     "e": 424.82,
      "text": "En ärta kan också vara rund eller skrynklig, och där vinner rund på samma sätt som gult"
     },
     {
-     "s": 436.78,
-     "e": 437.78,
+     "s": 424.86,
+     "e": 425.86,
      "text": "vinner för färgen."
     },
     {
-     "s": 438.46,
-     "e": 443.44,
+     "s": 426.54,
+     "e": 431.52,
      "text": "Sannolikheten för rund är därför tre fjärdedelar, och för skrynklig en fjärdedel."
     },
     {
-     "s": 444.24,
-     "e": 447.74,
+     "s": 432.32,
+     "e": 435.82,
      "text": "Färgen och formen avgörs var för sig, så de är oberoende."
     },
     {
-     "s": 448.84,
-     "e": 452.64,
+     "s": 436.92,
+     "e": 440.72,
      "text": "Hur stor är sannolikheten att en ärta blir både gul och rund?"
     },
     {
-     "s": 453.44,
-     "e": 456.12,
+     "s": 441.52,
+     "e": 444.2,
      "text": "Nu är grenarna olika troliga, så vi tar trädet."
     },
     {
-     "s": 456.92,
-     "e": 461.5,
-     "text": "Första steget är färgen, gul tre fjärdedelar och grön en fjärdedel."
+     "s": 444.95,
+     "e": 449.19,
+     "text": "Första steget är färgen, och andra steget är formen."
     },
     {
-     "s": 462.3,
-     "e": 467.2,
-     "text": "Andra steget är formen, rund tre fjärdedelar och skrynklig en fjärdedel."
-    },
-    {
-     "s": 468,
-     "e": 473.36,
+     "s": 449.78,
+     "e": 455.14,
      "text": "Gul och rund är en gren, så du multiplicerar tre fjärdedelar gånger tre fjärdedelar."
     },
     {
-     "s": 474.16,
-     "e": 481.98,
+     "s": 455.94,
+     "e": 463.76,
      "text": "Överst blir tre gånger tre lika med nio, och nederst blir fyra gånger fyra lika med sexton. Nio sextondelar."
     },
     {
-     "s": 483.08,
-     "e": 488.7,
+     "s": 464.86,
+     "e": 470.48,
      "text": "Grön och skrynklig är också en gren, och en fjärdedel gånger en fjärdedel är en sextondel."
     },
     {
-     "s": 489.45,
-     "e": 495.61,
+     "s": 471.23,
+     "e": 477.39,
      "text": "När Mendel tog färg och form samtidigt räknade han femhundrafemtiosex ärtor i allt,"
     },
     {
-     "s": 495.69,
-     "e": 499.21,
+     "s": 477.47,
+     "e": 480.99,
      "text": "men vi räknar med femhundrasextio, för det är lättare."
     },
     {
-     "s": 499.89,
-     "e": 505.51,
+     "s": 481.67,
+     "e": 487.29,
      "text": "En sextondel av femhundrasextio är trettiofem, för sexton gånger trettiofem är femhundrasextio."
     },
     {
-     "s": 506.31,
-     "e": 511.93,
+     "s": 488.09,
+     "e": 493.71,
      "text": "Så ungefär trettiofem ärtor borde bli gröna och skrynkliga, och Mendel fick trettiotvå."
     },
     {
-     "s": 512.68,
-     "e": 519.48,
+     "s": 494.46,
+     "e": 501.26,
      "text": "Nio sextondelar av femhundrasextio är nio gånger trettiofem, alltså trehundrafemton."
     },
     {
-     "s": 520.16,
-     "e": 524.48,
+     "s": 501.94,
+     "e": 506.26,
      "text": "Och Mendel fick precis trehundrafemton gula och runda ärtor."
     },
     {
-     "s": 525.58,
-     "e": 530.62,
-     "text": "Mendel provade också med tre egenskaper samtidigt, och då får trädet tre steg."
-    },
-    {
-     "s": 531.96,
-     "e": 535.48,
-     "text": "Det blir åtta grenar längst ut, men principen är densamma."
-    },
-    {
-     "s": 536.28,
-     "e": 540.52,
-     "text": "Du multiplicerar längs grenen, med tre sannolikheter i stället för två."
-    },
-    {
-     "s": 543.02,
-     "e": 547.94,
+     "s": 508.76,
+     "e": 513.68,
      "text": "I februari och mars artonhundrasextiofem berättar Mendel om sina ärtor för en förening"
     },
     {
-     "s": 547.98,
-     "e": 550.62,
+     "s": 513.72,
+     "e": 516.36,
      "text": "av naturforskare i Brno, på två möten."
     },
     {
-     "s": 551.42,
-     "e": 554.18,
+     "s": 517.16,
+     "e": 519.92,
      "text": "Han visar sina tal och förklarar dem med sannolikhet."
     },
     {
-     "s": 554.98,
-     "e": 556.72,
+     "s": 520.72,
+     "e": 522.46,
      "text": "Året efter trycks hans text."
     },
     {
-     "s": 557.76,
-     "e": 562.64,
+     "s": 523.5,
+     "e": 528.38,
      "text": "Men nästan ingen förstår vad han har hittat, och i trettiofem år är det nästan ingen"
     },
     {
-     "s": 562.7,
-     "e": 563.7,
+     "s": 528.44,
+     "e": 529.44,
      "text": "som läser den."
     },
     {
-     "s": 564.46,
-     "e": 570.3,
+     "s": 530.2,
+     "e": 536.04,
      "text": "År artonhundrasextioåtta väljs Mendel till abbot, alltså chef för hela klostret,"
     },
     {
-     "s": 570.82,
-     "e": 573.06,
+     "s": 536.56,
+     "e": 538.8,
      "text": "och då får han allt mindre tid för ärtorna."
     },
     {
-     "s": 573.86,
-     "e": 575.68,
+     "s": 539.6,
+     "e": 541.42,
      "text": "Han dör artonhundraåttiofyra."
     },
     {
-     "s": 576.48,
-     "e": 580.42,
+     "s": 542.22,
+     "e": 546.16,
      "text": "År nittonhundra hittar tre forskare i olika länder hans text,"
     },
     {
-     "s": 580.74,
-     "e": 584.38,
+     "s": 546.48,
+     "e": 550.12,
      "text": "var för sig, och då förstår de att Mendel hade räknat rätt."
     },
     {
-     "s": 585.18,
-     "e": 590.7,
+     "s": 550.92,
+     "e": 556.44,
      "text": "I dag kallas han genetikens fader, och genetik är läran om hur egenskaper ärvs."
     },
     {
-     "s": 591.8,
-     "e": 592.88,
+     "s": 557.54,
+     "e": 558.62,
      "text": "Nu är det din tur."
     },
     {
-     "s": 593.68,
-     "e": 599.66,
+     "s": 559.42,
+     "e": 565.4,
      "text": "En ärta blir gul med sannolikheten tre fjärdedelar och grön med sannolikheten en fjärdedel."
     },
     {
-     "s": 600.46,
-     "e": 606.18,
+     "s": 566.2,
+     "e": 571.92,
      "text": "Den blir rund med sannolikheten tre fjärdedelar och skrynklig med sannolikheten en fjärdedel."
     },
     {
-     "s": 606.98,
-     "e": 609.32,
+     "s": 572.72,
+     "e": 575.06,
      "text": "Färgen och formen avgörs var för sig."
     },
     {
-     "s": 610.12,
-     "e": 613.92,
+     "s": 575.86,
+     "e": 579.66,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 614.72,
-     "e": 619.04,
+     "s": 580.46,
+     "e": 584.78,
      "text": "Först: Hur stor är sannolikheten att en ärta blir grön och rund?"
     },
     {
-     "s": 619.84,
-     "e": 622.64,
+     "s": 585.58,
+     "e": 588.38,
      "text": "Sen: Mendel har hundrasextio ärtor."
     },
     {
-     "s": 623.44,
-     "e": 626.32,
+     "s": 589.18,
+     "e": 592.06,
      "text": "Hur många av dem blir troligen gröna och runda?"
     }
    ]
