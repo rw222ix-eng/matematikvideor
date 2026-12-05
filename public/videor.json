@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-05T17:29:37.462Z",
+ "byggd": "2026-12-05T17:39:45.987Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -48136,7 +48136,7 @@
     "Matematik 2a": 3,
     "Matematik 2c": 3
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-09-exponentialekvationer-v7/ma2a-09-exponentialekvationer-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2a-09-exponentialekvationer-v8/ma2a-09-exponentialekvationer-1080p.mp4",
    "moment": "Lösa exponentialekvationer grafiskt med GeoGebra",
    "kortnamn": "Exponentialekvationer",
    "bygger": [
@@ -48166,7 +48166,7 @@
    ],
    "beskrivning": "År 1949 testar kemisten Willard Libby i Chicago om klicken från kol-14 kan avslöja hur gammalt trä är. En planka från farao Sesostris III:s båt ger en exponentialekvation, och vi löser den grafiskt med GeoGebra.",
    "youtube": null,
-   "langd": 523,
+   "langd": 497,
    "omslag": "omslag/ma2a-09-exponentialekvationer.jpg?v=b4d4af91",
    "omslagRen": "omslag/ma2a-09-exponentialekvationer-ren.jpg?v=f770b4a5",
    "omslagStor": null,
@@ -48217,54 +48217,50 @@
     },
     {
      "t": 238,
-     "text": "Men funktionen och ekvationen är lätta att blanda ihop. Funktionen ger dig antalet klick för varje ålder, vilket X du än sätter in. Ekvationen frågar efter en enda ålder, den som ger precis åtta klick."
+     "text": "Vi kan börja med att prova oss fram. Hur många klick blir det efter tre tusen år? På räknaren skriver du tolv komma fem gånger noll komma åttionio, trycker på knappen för upphöjt till och skriver tre. Det blir ungefär åtta komma åtta klick, för många. Efter fyra tusen år blir det ungefär sju komma åtta klick, för få. Så X ligger mellan tre och fyra. Men att prova med decimaler tar lång tid."
     },
     {
-     "t": 253,
-     "text": "Vi kan börja med att prova oss fram. Hur många klick blir det efter tre tusen år? På räknaren skriver du tolv komma fem gånger noll komma åttionio, trycker på knappen för upphöjt till och skriver tre. Det blir ungefär åtta komma åtta klick, fler än åtta. Efter fyra tusen år blir det ungefär sju komma åtta klick, färre än åtta. Så X ligger mellan tre och fyra. Men att prova med decimaler tar lång tid."
+     "t": 269,
+     "text": "Därför ritar vi ekvationen som två grafer. Det som står till vänster om likhetstecknet blir en kurva som sakta sjunker. Det som står till höger är åtta, vad X än är, så det blir en vågrät linje på höjden åtta. Sidorna kallas vänster led och höger led. Där kurvan och linjen skär varandra är båda leden lika, och den punkten kallas skärningspunkten."
     },
     {
-     "t": 283,
-     "text": "Därför ritar vi ekvationen som två grafer. Det som står till vänster om likhetstecknet blir en kurva som sakta sjunker. Det som står till höger är åtta, och åtta är samma tal vad X än är, så det blir en vågrät linje på höjden åtta. Sidorna kallas vänster led och höger led. Där kurvan och linjen skär varandra är båda leden lika, och den punkten kallas skärningspunkten."
+     "t": 295,
+     "text": "Lösningen är X-värdet i skärningspunkten, för det är åldern vi letar efter. I bilden ser du att skärningspunkten ligger mellan tre och fyra, närmare fyra. Men exakt var är svårt att se, så vi tar hjälp av GeoGebra."
     },
     {
-     "t": 310,
-     "text": "Lösningen är X-värdet i skärningspunkten, för det är åldern vi letar efter. Y-värdet är bara åtta, antalet klick, och det visste vi redan. I bilden ser du att skärningspunkten ligger mellan tre och fyra, närmare fyra. Men exakt var är svårt att se, så vi tar hjälp av GeoGebra."
-    },
-    {
-     "t": 331,
+     "t": 311,
      "text": "Öppna GeoGebras grafräknare och klicka i rutan längst upp till vänster, för där skriver man det som ska ritas. Skriv tolv komma fem gånger noll komma åttionio upphöjt till X. I GeoGebra skriver man punkt i stället för komma, en stjärna för gånger och ett litet tak för upphöjt till. Tryck på Enter, så ritar GeoGebra kurvan och kallar den f."
     },
     {
-     "t": 355,
+     "t": 335,
      "text": "Skriv sen Y är lika med åtta på nästa rad och tryck på Enter. Då ritar GeoGebra den vågräta linjen."
     },
     {
-     "t": 363,
+     "t": 343,
      "text": "Nu letar vi upp punkten där kurvan och linjen möts. Klicka på kurvan, och då visar GeoGebra några grå punkter. Klicka sedan på den grå punkten där kurvan möter linjen. Då står det tre komma åttiotre och åtta. Det första talet är X, så X är ungefär tre komma åttiotre."
     },
     {
-     "t": 385,
-     "text": "Vad betyder tre komma åttiotre? X är antalet tusen år, och tre komma åttiotre tusen år är ungefär tre tusen åttahundra år. Klicken säger alltså att plankan är ungefär tre tusen åttahundra år gammal. Samma ålder som forskarna sa."
+     "t": 365,
+     "text": "Vad betyder tre komma åttiotre? X är antalet tusen år, och tre komma åttiotre tusen år är ungefär tre tusen åttahundra år. Samma ålder som forskarna sa."
     },
     {
-     "t": 404,
+     "t": 379,
      "text": "Libby provade också med stenkol, som är många miljoner år gammalt, och för det kolet klickade räknaren inte alls. Kan klicken bli noll i vår funktion? Då är ekvationen tolv komma fem gånger noll komma åttionio upphöjt till X är lika med noll. Linjen Y är lika med noll är X-axeln. Men efter varje tusen år finns åttionio procent av det som fanns kvar, så kurvan kommer bara närmare och närmare X-axeln. Den når den aldrig, så den här ekvationen har ingen lösning."
     },
     {
-     "t": 439,
+     "t": 414,
      "text": "Men funktionen är bara en modell av verkligheten. Efter ungefär femtio tusen år finns det så lite kol fjorton kvar att räknaren inte kan höra det, och där slutar modellen att fungera."
     },
     {
-     "t": 454,
+     "t": 428,
      "text": "Libby testar fler bitar trä där åldern redan är känd. Det är en bit av ett jätteträd från Kalifornien, en kista från Egypten och golvet i ett palats i Syrien. Varje gång hamnar åldern från klicken nära den kända åldern, och i december nittonhundrafyrtionio skriver Libby om testerna i tidskriften Science."
     },
     {
-     "t": 476,
+     "t": 450,
      "text": "Sen börjar forskare över hela världen räkna klick, och med metoden tar de reda på hur gamla trä, ben och tyg är. Metoden kallas i dag kol fjorton-metoden, och år nittonhundrasextio får Libby nobelpriset i kemi för den."
     },
     {
-     "t": 493,
+     "t": 468,
      "text": "Nu är det din tur. Libby mätte också träet från golvet i palatset i Syrien. Där klickade räknaren nio komma två gånger i minuten för varje gram. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: Vilken exponentialekvation ska du lösa? Sen: Hur gammalt är träet? Lös ekvationen med GeoGebra, och svara i år, avrundat till hundratal."
     }
    ],
@@ -48290,27 +48286,27 @@
      "typ": "matte"
     },
     {
-     "t": 283,
+     "t": 269,
      "rubrik": "Lösa grafiskt",
      "typ": "matte"
     },
     {
-     "t": 331,
+     "t": 311,
      "rubrik": "Lösa med GeoGebra",
      "typ": "matte"
     },
     {
-     "t": 404,
+     "t": 379,
      "rubrik": "När det inte finns någon lösning",
      "typ": "matte"
     },
     {
-     "t": 454,
+     "t": 428,
      "rubrik": "Kol-14-metoden",
      "typ": "historia"
     },
     {
-     "t": 493,
+     "t": 468,
      "rubrik": "Träet från palatset i Syrien",
      "typ": "uppgift"
     }
@@ -48319,7 +48315,7 @@
     "geogebra": {
      "text": "Lös ekvationen här i GeoGebra, med samma steg som i filmen: skriv 12,5 · 0,89^x med punkt i stället för komma, en stjärna för gånger och ett tak för upphöjt till. Skriv y = 9,2 på nästa rad. Klicka på kurvan och sedan på den grå punkten där de möts. Det första talet är x, antalet tusen år."
     },
-    "notisFran": 493,
+    "notisFran": 468,
     "fraga": "Libby mätte också träet från golvet i palatset i Syrien. Där klickade räknaren 9,2 gånger i minuten för varje gram. När trädet levde klickade det 12,5 gånger, och varje tusen år finns 89 procent kvar. Du ska svara på två frågor.",
     "passFraga": "Träet i golvet i ett gammalt palats i Syrien mäts. Räknaren klickar 9,2 gånger i minuten för varje gram. När trädet levde klickade den 12,5 gånger, och efter varje tusen år finns 89 procent kvar. Du ska svara på två frågor.",
     "slut": [
@@ -48429,7 +48425,7 @@
     ],
     "ledtrad": {
      "text": "Gör som med plankan: skriv 12,5 · 0,89^x i GeoGebra, med punkt i stället för komma, en stjärna för gånger och ett tak för upphöjt till. Skriv y = 9,2 på nästa rad. Klicka på kurvan och sedan på den grå punkten där kurvan och linjen möts. Det första talet är x, antalet tusen år.",
-     "t": 331
+     "t": 311
     },
     "losning": [
      "När trädet levde klickade det 12,5 gånger, och varje tusen år finns 89 procent kvar. Så y = 12,5 · 0,89ˣ.",
@@ -48701,327 +48697,297 @@
     },
     {
      "s": 238.12,
-     "e": 241.18,
-     "text": "Men funktionen och ekvationen är lätta att blanda ihop."
-    },
-    {
-     "s": 241.98,
-     "e": 246.72,
-     "text": "Funktionen ger dig antalet klick för varje ålder, vilket X du än sätter in."
-    },
-    {
-     "s": 247.52,
-     "e": 252.22,
-     "text": "Ekvationen frågar efter en enda ålder, den som ger precis åtta klick."
-    },
-    {
-     "s": 253.32,
-     "e": 254.8,
+     "e": 239.6,
      "text": "Vi kan börja med att prova oss fram."
     },
     {
-     "s": 255.6,
-     "e": 258.02,
+     "s": 240.4,
+     "e": 242.82,
      "text": "Hur många klick blir det efter tre tusen år?"
     },
     {
-     "s": 258.82,
-     "e": 262.42,
+     "s": 243.62,
+     "e": 247.22,
      "text": "På räknaren skriver du tolv komma fem gånger noll komma åttionio,"
     },
     {
-     "s": 262.84,
-     "e": 265.46,
+     "s": 247.64,
+     "e": 250.26,
      "text": "trycker på knappen för upphöjt till och skriver tre."
     },
     {
-     "s": 267.28,
-     "e": 270.82,
-     "text": "Det blir ungefär åtta komma åtta klick, fler än åtta."
+     "s": 252.03,
+     "e": 256.19,
+     "text": "Det blir ungefär åtta komma åtta klick, för många."
     },
     {
-     "s": 271.62,
-     "e": 275.98,
-     "text": "Efter fyra tusen år blir det ungefär sju komma åtta klick, färre än åtta."
+     "s": 256.99,
+     "e": 261.83,
+     "text": "Efter fyra tusen år blir det ungefär sju komma åtta klick, för få."
     },
     {
-     "s": 276.78,
-     "e": 279.02,
+     "s": 262.51,
+     "e": 264.75,
      "text": "Så X ligger mellan tre och fyra."
     },
     {
-     "s": 279.82,
-     "e": 282.18,
+     "s": 265.55,
+     "e": 267.91,
      "text": "Men att prova med decimaler tar lång tid."
     },
     {
-     "s": 283.28,
-     "e": 285.78,
+     "s": 269.01,
+     "e": 271.51,
      "text": "Därför ritar vi ekvationen som två grafer."
     },
     {
-     "s": 286.58,
-     "e": 290.74,
+     "s": 272.31,
+     "e": 276.47,
      "text": "Det som står till vänster om likhetstecknet blir en kurva som sakta sjunker."
     },
     {
-     "s": 291.54,
-     "e": 296.26,
-     "text": "Det som står till höger är åtta, och åtta är samma tal vad X än är,"
+     "s": 277.22,
+     "e": 284.18,
+     "text": "Det som står till höger är åtta, vad X än är, så det blir en vågrät linje på höjden åtta."
     },
     {
-     "s": 296.6,
-     "e": 299.14,
-     "text": "så det blir en vågrät linje på höjden åtta."
-    },
-    {
-     "s": 299.94,
-     "e": 302.64,
+     "s": 284.86,
+     "e": 287.56,
      "text": "Sidorna kallas vänster led och höger led."
     },
     {
-     "s": 303.44,
-     "e": 309.58,
+     "s": 288.36,
+     "e": 294.5,
      "text": "Där kurvan och linjen skär varandra är båda leden lika, och den punkten kallas skärningspunkten."
     },
     {
-     "s": 310.68,
-     "e": 315.3,
+     "s": 295.6,
+     "e": 300.22,
      "text": "Lösningen är X-värdet i skärningspunkten, för det är åldern vi letar efter."
     },
     {
-     "s": 316.1,
-     "e": 319.9,
-     "text": "Y-värdet är bara åtta, antalet klick, och det visste vi redan."
-    },
-    {
-     "s": 320.7,
-     "e": 325.42,
+     "s": 301.02,
+     "e": 305.74,
      "text": "I bilden ser du att skärningspunkten ligger mellan tre och fyra, närmare fyra."
     },
     {
-     "s": 326.22,
-     "e": 330.04,
+     "s": 306.54,
+     "e": 310.36,
      "text": "Men exakt var är svårt att se, så vi tar hjälp av GeoGebra."
     },
     {
-     "s": 331.14,
-     "e": 335.32,
+     "s": 311.46,
+     "e": 315.64,
      "text": "Öppna GeoGebras grafräknare och klicka i rutan längst upp till vänster,"
     },
     {
-     "s": 335.68,
-     "e": 337.54,
+     "s": 316,
+     "e": 317.86,
      "text": "för där skriver man det som ska ritas."
     },
     {
-     "s": 338.34,
-     "e": 342.4,
+     "s": 318.66,
+     "e": 322.72,
      "text": "Skriv tolv komma fem gånger noll komma åttionio upphöjt till X."
     },
     {
-     "s": 343.2,
-     "e": 348.3,
+     "s": 323.52,
+     "e": 328.62,
      "text": "I GeoGebra skriver man punkt i stället för komma, en stjärna för gånger och ett litet"
     },
     {
-     "s": 348.38,
-     "e": 349.54,
+     "s": 328.7,
+     "e": 329.86,
      "text": "tak för upphöjt till."
     },
     {
-     "s": 350.34,
-     "e": 354.26,
+     "s": 330.66,
+     "e": 334.58,
      "text": "Tryck på Enter, så ritar GeoGebra kurvan och kallar den f."
     },
     {
-     "s": 355.36,
-     "e": 359.18,
+     "s": 335.68,
+     "e": 339.5,
      "text": "Skriv sen Y är lika med åtta på nästa rad och tryck på Enter."
     },
     {
-     "s": 359.98,
-     "e": 362.38,
+     "s": 340.3,
+     "e": 342.7,
      "text": "Då ritar GeoGebra den vågräta linjen."
     },
     {
-     "s": 363.48,
-     "e": 366.58,
+     "s": 343.8,
+     "e": 346.9,
      "text": "Nu letar vi upp punkten där kurvan och linjen möts."
     },
     {
-     "s": 367.38,
-     "e": 371.02,
+     "s": 347.7,
+     "e": 351.34,
      "text": "Klicka på kurvan, och då visar GeoGebra några grå punkter."
     },
     {
-     "s": 371.82,
-     "e": 375.16,
+     "s": 352.14,
+     "e": 355.48,
      "text": "Klicka sedan på den grå punkten där kurvan möter linjen."
     },
     {
-     "s": 375.96,
-     "e": 378.52,
+     "s": 356.28,
+     "e": 358.84,
      "text": "Då står det tre komma åttiotre och åtta."
     },
     {
-     "s": 379.32,
-     "e": 384.14,
+     "s": 359.64,
+     "e": 364.46,
      "text": "Det första talet är X, så X är ungefär tre komma åttiotre."
     },
     {
-     "s": 385.24,
-     "e": 386.8,
+     "s": 365.56,
+     "e": 367.12,
      "text": "Vad betyder tre komma åttiotre?"
     },
     {
-     "s": 387.92,
-     "e": 395.18,
+     "s": 368.24,
+     "e": 375.5,
      "text": "X är antalet tusen år, och tre komma åttiotre tusen år är ungefär tre tusen åttahundra år."
     },
     {
-     "s": 396,
-     "e": 401.08,
-     "text": "Klicken säger alltså att plankan är ungefär tre tusen åttahundra år gammal."
-    },
-    {
-     "s": 402.14,
-     "e": 403.78,
+     "s": 376.56,
+     "e": 378.2,
      "text": "Samma ålder som forskarna sa."
     },
     {
-     "s": 404.88,
-     "e": 408.9,
+     "s": 379.3,
+     "e": 383.32,
      "text": "Libby provade också med stenkol, som är många miljoner år gammalt,"
     },
     {
-     "s": 409.28,
-     "e": 411.8,
+     "s": 383.7,
+     "e": 386.22,
      "text": "och för det kolet klickade räknaren inte alls."
     },
     {
-     "s": 413.5,
-     "e": 415.42,
+     "s": 387.92,
+     "e": 389.84,
      "text": "Kan klicken bli noll i vår funktion?"
     },
     {
-     "s": 416.22,
-     "e": 421.92,
+     "s": 390.64,
+     "e": 396.34,
      "text": "Då är ekvationen tolv komma fem gånger noll komma åttionio upphöjt till X är lika med noll."
     },
     {
-     "s": 422.72,
-     "e": 425.52,
+     "s": 397.14,
+     "e": 399.94,
      "text": "Linjen Y är lika med noll är X-axeln."
     },
     {
-     "s": 426.27,
-     "e": 431.07,
+     "s": 400.69,
+     "e": 405.49,
      "text": "Men efter varje tusen år finns åttionio procent av det som fanns kvar,"
     },
     {
-     "s": 431.11,
-     "e": 434.35,
+     "s": 405.53,
+     "e": 408.77,
      "text": "så kurvan kommer bara närmare och närmare X-axeln."
     },
     {
-     "s": 435.03,
-     "e": 438.57,
+     "s": 409.45,
+     "e": 412.99,
      "text": "Den når den aldrig, så den här ekvationen har ingen lösning."
     },
     {
-     "s": 439.67,
-     "e": 442.71,
+     "s": 414.09,
+     "e": 417.13,
      "text": "Men funktionen är bara en modell av verkligheten."
     },
     {
-     "s": 443.51,
-     "e": 449.07,
+     "s": 417.93,
+     "e": 423.49,
      "text": "Efter ungefär femtio tusen år finns det så lite kol fjorton kvar att räknaren inte kan"
     },
     {
-     "s": 449.15,
-     "e": 452.07,
+     "s": 423.57,
+     "e": 426.49,
      "text": "höra det, och där slutar modellen att fungera."
     },
     {
-     "s": 454.57,
-     "e": 457.85,
+     "s": 428.99,
+     "e": 432.27,
      "text": "Libby testar fler bitar trä där åldern redan är känd."
     },
     {
-     "s": 458.65,
-     "e": 464.01,
+     "s": 433.07,
+     "e": 438.43,
      "text": "Det är en bit av ett jätteträd från Kalifornien, en kista från Egypten och golvet i ett"
     },
     {
-     "s": 464.07,
-     "e": 465.29,
+     "s": 438.49,
+     "e": 439.71,
      "text": "palats i Syrien."
     },
     {
-     "s": 466.09,
-     "e": 469.71,
+     "s": 440.51,
+     "e": 444.13,
      "text": "Varje gång hamnar åldern från klicken nära den kända åldern,"
     },
     {
-     "s": 470.13,
-     "e": 475.27,
+     "s": 444.55,
+     "e": 449.69,
      "text": "och i december nittonhundrafyrtionio skriver Libby om testerna i tidskriften Science."
     },
     {
-     "s": 476.37,
-     "e": 481.39,
+     "s": 450.79,
+     "e": 455.81,
      "text": "Sen börjar forskare över hela världen räkna klick, och med metoden tar de reda på hur"
     },
     {
-     "s": 481.45,
-     "e": 483.79,
+     "s": 455.87,
+     "e": 458.21,
      "text": "gamla trä, ben och tyg är."
     },
     {
-     "s": 484.59,
-     "e": 490.51,
+     "s": 459.01,
+     "e": 464.93,
      "text": "Metoden kallas i dag kol fjorton-metoden, och år nittonhundrasextio får Libby nobelpriset"
     },
     {
-     "s": 490.57,
-     "e": 491.57,
+     "s": 464.99,
+     "e": 465.99,
      "text": "i kemi för den."
     },
     {
-     "s": 493.97,
-     "e": 494.97,
+     "s": 468.39,
+     "e": 469.39,
      "text": "Nu är det din tur."
     },
     {
-     "s": 495.71,
-     "e": 499.13,
+     "s": 470.13,
+     "e": 473.55,
      "text": "Libby mätte också träet från golvet i palatset i Syrien."
     },
     {
-     "s": 499.93,
-     "e": 504.29,
+     "s": 474.35,
+     "e": 478.71,
      "text": "Där klickade räknaren nio komma två gånger i minuten för varje gram."
     },
     {
-     "s": 505.09,
-     "e": 509.09,
+     "s": 479.51,
+     "e": 483.51,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 509.89,
-     "e": 513.37,
+     "s": 484.31,
+     "e": 487.79,
      "text": "Först: Vilken exponentialekvation ska du lösa?"
     },
     {
-     "s": 514.17,
-     "e": 516.17,
+     "s": 488.59,
+     "e": 490.59,
      "text": "Sen: Hur gammalt är träet?"
     },
     {
-     "s": 516.97,
-     "e": 521.85,
+     "s": 491.39,
+     "e": 496.27,
      "text": "Lös ekvationen med GeoGebra, och svara i år, avrundat till hundratal."
     }
    ]
