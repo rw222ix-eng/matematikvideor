@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-05T14:30:37.708Z",
+ "byggd": "2026-12-05T14:39:19.130Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -7946,7 +7946,7 @@
    "bokkapitel": {
     "Matematik 1c": 2
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/galilei-v22/galilei-och-rannan-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/galilei-v23/galilei-och-rannan-1080p.mp4",
    "moment": "Hitta formeln till ett mönster",
    "kortnamn": "Formeln till ett mönster",
    "bygger": [
@@ -7966,7 +7966,7 @@
    ],
    "beskrivning": "Galileo i Padua 1604 låter en bronskula rulla nerför en ränna, mäter tiden med vatten och sätter märken: 1, 4, 9 och 16 steg. Med tabell och prickfigurer: kvadrattalen n², nästan kvadrattal som n² + 1, och n² + 3n som en rektangel n · (n + 3), med kontroll och tal nummer 5. Boken trycks i Holland 1638.",
    "youtube": null,
-   "langd": 561,
+   "langd": 502,
    "omslag": "omslag/galilei-och-rannan.jpg?v=375a2e77",
    "omslagRen": "omslag/galilei-och-rannan-ren.jpg?v=05ec6aeb",
    "omslagStor": "omslag/galilei-och-rannan-stor.jpg?v=0bcf6fc1",
@@ -8013,62 +8013,58 @@
     },
     {
      "t": 210,
-     "text": "n gånger n kan skrivas kortare. I stället för att skriva n två gånger, skriver du n upphöjt till två, för du multiplicerar två gånger. Tvåan står liten, uppe till höger om n. Det läser vi som n i kvadrat. Men n i kvadrat är lätt att blanda ihop med två gånger n. Ta märke nummer tre. Tre i kvadrat är tre gånger tre, alltså nio. Men två gånger tre är bara sex. Inte samma sak."
+     "text": "n gånger n kan skrivas kortare. I stället för att skriva n två gånger, skriver du n upphöjt till två, för du multiplicerar två gånger. Tvåan står liten, uppe till höger om n. Det läser vi som n i kvadrat."
+    },
+    {
+     "t": 227,
+     "text": "Så märke nummer n står vid n i kvadrat steg. Det är vår formel. Med den kan Galileo räkna ut var vilket märke som helst hamnar, utan att mäta. Du sätter bara in numret i stället för n."
     },
     {
      "t": 242,
-     "text": "Så märke nummer n står vid n i kvadrat steg. Det är vår formel. Med den kan Galileo räkna ut var vilket märke som helst hamnar, utan att mäta. Du sätter bara in numret i stället för n. En elev säger att märke nummer fem står vid tjugotre steg, för det var ju sju steg mellan de två sista märkena. Har eleven rätt? Nej, för avstånden blir längre och längre. Tre, fem, sju, och sen nio. Sexton plus nio är tjugofem. Och fem i kvadrat är också tjugofem."
-    },
-    {
-     "t": 278,
      "text": "Talen ett, fyra, nio och sexton kallas kvadrattal, för de blir kvadrater av prickar. Med kvadrattalen kan vi hitta formeln för andra rännor också. Ta en annan ränna, där märkena står vid två, fem, tio och sjutton steg. Vi skriver märkena i en tabell. Talen är nästan kvadrattal, men inte riktigt. Så vi skriver kvadrattalen under dem, ett, fyra, nio och sexton."
     },
     {
-     "t": 307,
+     "t": 270,
      "text": "Hur mycket längre bort står varje märke? Det får du om du tar talet minus kvadrattalet under. Det kallas skillnaden. Två minus ett är ett. Fem minus fyra är ett, och tio minus nio är ett. Sjutton minus sexton är också ett. Varje märke står alltså ett steg längre bort än i Galileos ränna."
     },
     {
-     "t": 331,
+     "t": 294,
      "text": "Som prickar blir varje märke en kvadrat och en prick till. Kvadraten är n i kvadrat. Den extra pricken är plus ett. Så formeln blir n i kvadrat plus ett."
     },
     {
-     "t": 345,
+     "t": 308,
      "text": "En tredje ränna är lite klurigare. Där står märkena vid fyra, tio, arton och tjugoåtta steg. Vi gör som förut och skriver kvadrattalen under. Sen tar vi minus. Fyra minus ett är tre, och tio minus fyra är sex. Arton minus nio är nio, och tjugoåtta minus sexton är tolv."
     },
     {
-     "t": 368,
+     "t": 331,
      "text": "Tre, sex, nio och tolv. Nu är skillnaden inte samma tal varje gång. Men ser du mönstret? Tre är tre gånger ett, och sex är tre gånger två. Nio är tre gånger tre, och tolv är tre gånger fyra. Skillnaden är alltså alltid tre gånger numret."
     },
     {
-     "t": 389,
+     "t": 352,
      "text": "Tre gånger numret är tre gånger n. Det skriver vi kort som tre n, med talet först och utan gångertecken. Så formeln blir n i kvadrat plus tre n."
     },
     {
-     "t": 402,
-     "text": "Innan vi använder formeln kollar vi den. Vi tar märke nummer fyra. Fyra i kvadrat är sexton, och tre gånger fyra är tolv. Sexton plus tolv är tjugoåtta. Snyggt, det står tjugoåtta i tabellen också."
+     "t": 365,
+     "text": "Men formeln fungerar också på märken som inte står i tabellen. Var står märke nummer fem? Fem i kvadrat är tjugofem, och tre gånger fem är femton. Tjugofem plus femton är fyrtio. Märke nummer fem står vid fyrtio steg."
     },
     {
-     "t": 418,
-     "text": "Men formeln fungerar också på märken som inte står i tabellen. Var står märke nummer fem? Fem i kvadrat är tjugofem, och tre gånger fem är femton. Tjugofem plus femton är lättare om du delar upp talen. Tjugo plus tio är trettio. Fem plus fem är tio till, så det blir fyrtio. Märke nummer fem står vid fyrtio steg."
-    },
-    {
-     "t": 443,
+     "t": 383,
      "text": "Formeln går att se på ett annat sätt, för de här talen kan också ritas som prickar. Fyra prickar blir en rad med fyra. Tio prickar blir två rader med fem, och arton prickar blir tre rader med sex. Figur nummer tre har tre rader. Så figur nummer n har n rader."
     },
     {
-     "t": 463,
+     "t": 404,
      "text": "Och hur många prickar finns i varje rad? Räkna dem, så får du fyra, fem, sex. Varje rad har alltid tre prickar fler än numret, alltså n plus tre. Hur många prickar blir det då? Du tar raderna gånger prickarna i varje rad. Det blir n gånger parentesen n plus tre. Parentesen håller ihop hela raden, både n och tre."
     },
     {
-     "t": 490,
+     "t": 430,
      "text": "Men är det samma formel som förut? Varje rad har ju två delar, n prickar och tre prickar till. Så vi tar n gånger varje del i parentesen. n gånger n är n i kvadrat, och n gånger tre är tre n. Det blir n i kvadrat plus tre n. Samma formel."
     },
     {
-     "t": 513,
+     "t": 453,
      "text": "Galileo skrev om rännan i en bok som kom ut först sextonhundratrettioåtta. Då var han blind och fick inte lämna sitt hus. Kyrkan hade dömt honom, för han hade skrivit att jorden rör sig runt solen. Boken fick inte tryckas i Italien. Den trycktes i Holland i stället, och i dag finns den på bibliotek över hela världen."
     },
     {
-     "t": 534,
+     "t": 475,
      "text": "Nu är det din tur. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Tänk dig en annan ränna, där märkena står vid fem, åtta, tretton och tjugo steg. Var står märke nummer n? Först: Hur många steg längre bort står varje märke än kvadrattalet? Det behöver du för att ta reda på det. Sen: Skriv formeln för märke nummer n."
     }
    ],
@@ -8089,27 +8085,27 @@
      "typ": "matte"
     },
     {
-     "t": 285,
+     "t": 249,
      "rubrik": "Nästan kvadrattal: n² + 1",
      "typ": "matte"
     },
     {
-     "t": 345,
+     "t": 308,
      "rubrik": "n² + 3n",
      "typ": "matte"
     },
     {
-     "t": 443,
+     "t": 383,
      "rubrik": "Rektanglar: n · (n + 3)",
      "typ": "matte"
     },
     {
-     "t": 513,
+     "t": 453,
      "rubrik": "Galileos bok",
      "typ": "historia"
     },
     {
-     "t": 534,
+     "t": 475,
      "rubrik": "En ny ränna",
      "typ": "uppgift"
     }
@@ -8194,7 +8190,7 @@
     ],
     "ledtrad": {
      "text": "Skriv kvadrattalen 1, 4, 9 och 16 under märkena och räkna ut skillnaden.",
-     "t": 297
+     "t": 261
     },
     "losning": [
      "Märkena: 5, 8, 13, 20.",
@@ -8203,7 +8199,7 @@
      "Formeln blir n² + 4.",
      "Kontroll med nummer 4: 4² + 4 = 16 + 4 = 20."
     ],
-    "notisFran": 345
+    "notisFran": 308
    },
    "undertext": [
     {
@@ -8487,453 +8483,358 @@
      "text": "Det läser vi som n i kvadrat."
     },
     {
-     "s": 226.84,
-     "e": 230.38,
-     "text": "Men n i kvadrat är lätt att blanda ihop med två gånger n."
-    },
-    {
-     "s": 231.18,
-     "e": 232.18,
-     "text": "Ta märke nummer tre."
-    },
-    {
-     "s": 233.1,
-     "e": 236.18,
-     "text": "Tre i kvadrat är tre gånger tre, alltså nio."
-    },
-    {
-     "s": 236.98,
-     "e": 239.08,
-     "text": "Men två gånger tre är bara sex."
-    },
-    {
-     "s": 239.88,
-     "e": 240.9,
-     "text": "Inte samma sak."
-    },
-    {
-     "s": 242,
-     "e": 245.22,
+     "s": 227.14,
+     "e": 230.36,
      "text": "Så märke nummer n står vid n i kvadrat steg."
     },
     {
-     "s": 246.02,
-     "e": 247.06,
+     "s": 231.16,
+     "e": 232.2,
      "text": "Det är vår formel."
     },
     {
-     "s": 247.86,
-     "e": 251.2,
+     "s": 233,
+     "e": 236.34,
      "text": "Med den kan Galileo räkna ut var vilket märke som helst hamnar,"
     },
     {
-     "s": 251.52,
-     "e": 252.52,
+     "s": 236.66,
+     "e": 237.66,
      "text": "utan att mäta."
     },
     {
-     "s": 253.18,
-     "e": 255.48,
+     "s": 238.32,
+     "e": 240.62,
      "text": "Du sätter bara in numret i stället för n."
     },
     {
-     "s": 256.9,
-     "e": 261.72,
-     "text": "En elev säger att märke nummer fem står vid tjugotre steg, för det var ju sju steg mellan"
-    },
-    {
-     "s": 261.76,
-     "e": 263.08,
-     "text": "de två sista märkena."
-    },
-    {
-     "s": 263.88,
-     "e": 264.88,
-     "text": "Har eleven rätt?"
-    },
-    {
-     "s": 266.08,
-     "e": 268.76,
-     "text": "Nej, för avstånden blir längre och längre."
-    },
-    {
-     "s": 269.56,
-     "e": 272.18,
-     "text": "Tre, fem, sju, och sen nio."
-    },
-    {
-     "s": 272.98,
-     "e": 274.78,
-     "text": "Sexton plus nio är tjugofem."
-    },
-    {
-     "s": 275.58,
-     "e": 277.6,
-     "text": "Och fem i kvadrat är också tjugofem."
-    },
-    {
-     "s": 278.7,
-     "e": 284.98,
+     "s": 242.04,
+     "e": 248.32,
      "text": "Talen ett, fyra, nio och sexton kallas kvadrattal, för de blir kvadrater av prickar."
     },
     {
-     "s": 285.94,
-     "e": 289.04,
+     "s": 249.28,
+     "e": 252.38,
      "text": "Med kvadrattalen kan vi hitta formeln för andra rännor också."
     },
     {
-     "s": 289.84,
-     "e": 294.58,
+     "s": 253.18,
+     "e": 257.92,
      "text": "Ta en annan ränna, där märkena står vid två, fem, tio och sjutton steg."
     },
     {
-     "s": 295.38,
-     "e": 296.9,
+     "s": 258.72,
+     "e": 260.24,
      "text": "Vi skriver märkena i en tabell."
     },
     {
-     "s": 297.7,
-     "e": 300.52,
+     "s": 261.04,
+     "e": 263.86,
      "text": "Talen är nästan kvadrattal, men inte riktigt."
     },
     {
-     "s": 301.32,
-     "e": 305.96,
+     "s": 264.66,
+     "e": 269.3,
      "text": "Så vi skriver kvadrattalen under dem, ett, fyra, nio och sexton."
     },
     {
-     "s": 307.06,
-     "e": 309.16,
+     "s": 270.4,
+     "e": 272.5,
      "text": "Hur mycket längre bort står varje märke?"
     },
     {
-     "s": 309.96,
-     "e": 313.54,
+     "s": 273.3,
+     "e": 276.88,
      "text": "Det får du om du tar talet minus kvadrattalet under."
     },
     {
-     "s": 314.34,
-     "e": 315.5,
+     "s": 277.68,
+     "e": 278.84,
      "text": "Det kallas skillnaden."
     },
     {
-     "s": 316.3,
-     "e": 318.02,
+     "s": 279.64,
+     "e": 281.36,
      "text": "Två minus ett är ett."
     },
     {
-     "s": 318.82,
-     "e": 322.66,
+     "s": 282.16,
+     "e": 286,
      "text": "Fem minus fyra är ett, och tio minus nio är ett."
     },
     {
-     "s": 323.46,
-     "e": 325.68,
+     "s": 286.8,
+     "e": 289.02,
      "text": "Sjutton minus sexton är också ett."
     },
     {
-     "s": 326.48,
-     "e": 330.26,
+     "s": 289.82,
+     "e": 293.6,
      "text": "Varje märke står alltså ett steg längre bort än i Galileos ränna."
     },
     {
-     "s": 331.36,
-     "e": 335.14,
+     "s": 294.7,
+     "e": 298.48,
      "text": "Som prickar blir varje märke en kvadrat och en prick till."
     },
     {
-     "s": 335.94,
-     "e": 337.82,
+     "s": 299.28,
+     "e": 301.16,
      "text": "Kvadraten är n i kvadrat."
     },
     {
-     "s": 338.62,
-     "e": 340.6,
+     "s": 301.96,
+     "e": 303.94,
      "text": "Den extra pricken är plus ett."
     },
     {
-     "s": 341.4,
-     "e": 344.38,
+     "s": 304.74,
+     "e": 307.72,
      "text": "Så formeln blir n i kvadrat plus ett."
     },
     {
-     "s": 345.54,
-     "e": 347.6,
+     "s": 308.88,
+     "e": 310.94,
      "text": "En tredje ränna är lite klurigare."
     },
     {
-     "s": 348.4,
-     "e": 352.34,
+     "s": 311.74,
+     "e": 315.68,
      "text": "Där står märkena vid fyra, tio, arton och tjugoåtta steg."
     },
     {
-     "s": 353.14,
-     "e": 355.74,
+     "s": 316.48,
+     "e": 319.08,
      "text": "Vi gör som förut och skriver kvadrattalen under."
     },
     {
-     "s": 356.54,
-     "e": 357.64,
+     "s": 319.88,
+     "e": 320.98,
      "text": "Sen tar vi minus."
     },
     {
-     "s": 358.44,
-     "e": 362.36,
+     "s": 321.78,
+     "e": 325.7,
      "text": "Fyra minus ett är tre, och tio minus fyra är sex."
     },
     {
-     "s": 363.16,
-     "e": 367.4,
+     "s": 326.5,
+     "e": 330.74,
      "text": "Arton minus nio är nio, och tjugoåtta minus sexton är tolv."
     },
     {
-     "s": 368.5,
-     "e": 370.76,
+     "s": 331.84,
+     "e": 334.1,
      "text": "Tre, sex, nio och tolv."
     },
     {
-     "s": 371.56,
-     "e": 374.06,
+     "s": 334.9,
+     "e": 337.4,
      "text": "Nu är skillnaden inte samma tal varje gång."
     },
     {
-     "s": 374.86,
-     "e": 375.86,
+     "s": 338.2,
+     "e": 339.2,
      "text": "Men ser du mönstret?"
     },
     {
-     "s": 376.64,
-     "e": 380.24,
+     "s": 339.98,
+     "e": 343.58,
      "text": "Tre är tre gånger ett, och sex är tre gånger två."
     },
     {
-     "s": 381.04,
-     "e": 384.56,
+     "s": 344.38,
+     "e": 347.9,
      "text": "Nio är tre gånger tre, och tolv är tre gånger fyra."
     },
     {
-     "s": 385.36,
-     "e": 388.16,
+     "s": 348.7,
+     "e": 351.5,
      "text": "Skillnaden är alltså alltid tre gånger numret."
     },
     {
-     "s": 389.26,
-     "e": 391.52,
+     "s": 352.6,
+     "e": 354.86,
      "text": "Tre gånger numret är tre gånger n."
     },
     {
-     "s": 392.32,
-     "e": 396.92,
+     "s": 355.66,
+     "e": 360.26,
      "text": "Det skriver vi kort som tre n, med talet först och utan gångertecken."
     },
     {
-     "s": 397.72,
-     "e": 401.08,
+     "s": 361.06,
+     "e": 364.42,
      "text": "Så formeln blir n i kvadrat plus tre n."
     },
     {
-     "s": 402.18,
-     "e": 404,
-     "text": "Innan vi använder formeln kollar vi den."
-    },
-    {
-     "s": 404.8,
-     "e": 406.18,
-     "text": "Vi tar märke nummer fyra."
-    },
-    {
-     "s": 406.98,
-     "e": 410.68,
-     "text": "Fyra i kvadrat är sexton, och tre gånger fyra är tolv."
-    },
-    {
-     "s": 411.48,
-     "e": 413.82,
-     "text": "Sexton plus tolv är tjugoåtta."
-    },
-    {
-     "s": 414.92,
-     "e": 417.34,
-     "text": "Snyggt, det står tjugoåtta i tabellen också."
-    },
-    {
-     "s": 418.44,
-     "e": 421.7,
+     "s": 365.52,
+     "e": 368.78,
      "text": "Men formeln fungerar också på märken som inte står i tabellen."
     },
     {
-     "s": 422.5,
-     "e": 424.12,
+     "s": 369.58,
+     "e": 371.2,
      "text": "Var står märke nummer fem?"
     },
     {
-     "s": 424.92,
-     "e": 428.98,
+     "s": 372,
+     "e": 376.06,
      "text": "Fem i kvadrat är tjugofem, och tre gånger fem är femton."
     },
     {
-     "s": 429.78,
-     "e": 433,
-     "text": "Tjugofem plus femton är lättare om du delar upp talen."
+     "s": 376.81,
+     "e": 379.93,
+     "text": "Tjugofem plus femton är fyrtio."
     },
     {
-     "s": 433.8,
-     "e": 435.62,
-     "text": "Tjugo plus tio är trettio."
-    },
-    {
-     "s": 436.42,
-     "e": 439.26,
-     "text": "Fem plus fem är tio till, så det blir fyrtio."
-    },
-    {
-     "s": 440.06,
-     "e": 442.32,
+     "s": 380.6,
+     "e": 382.86,
      "text": "Märke nummer fem står vid fyrtio steg."
     },
     {
-     "s": 443.42,
-     "e": 447.8,
+     "s": 383.96,
+     "e": 388.34,
      "text": "Formeln går att se på ett annat sätt, för de här talen kan också ritas som prickar."
     },
     {
-     "s": 448.6,
-     "e": 450.64,
+     "s": 389.14,
+     "e": 391.18,
      "text": "Fyra prickar blir en rad med fyra."
     },
     {
-     "s": 451.44,
-     "e": 456.78,
+     "s": 391.98,
+     "e": 397.32,
      "text": "Tio prickar blir två rader med fem, och arton prickar blir tre rader med sex."
     },
     {
-     "s": 457.58,
-     "e": 459.54,
+     "s": 398.12,
+     "e": 400.08,
      "text": "Figur nummer tre har tre rader."
     },
     {
-     "s": 460.34,
-     "e": 462.6,
+     "s": 400.88,
+     "e": 403.14,
      "text": "Så figur nummer n har n rader."
     },
     {
-     "s": 463.7,
-     "e": 465.82,
+     "s": 404.24,
+     "e": 406.36,
      "text": "Och hur många prickar finns i varje rad?"
     },
     {
-     "s": 466.62,
-     "e": 469.66,
+     "s": 407.16,
+     "e": 410.2,
      "text": "Räkna dem, så får du fyra, fem, sex."
     },
     {
-     "s": 470.46,
-     "e": 475.54,
+     "s": 411,
+     "e": 416.08,
      "text": "Varje rad har alltid tre prickar fler än numret, alltså n plus tre."
     },
     {
-     "s": 476.34,
-     "e": 477.56,
+     "s": 416.88,
+     "e": 418.1,
      "text": "Hur många prickar blir det då?"
     },
     {
-     "s": 478.36,
-     "e": 481.02,
+     "s": 418.9,
+     "e": 421.56,
      "text": "Du tar raderna gånger prickarna i varje rad."
     },
     {
-     "s": 481.82,
-     "e": 484.94,
+     "s": 422.36,
+     "e": 425.48,
      "text": "Det blir n gånger parentesen n plus tre."
     },
     {
-     "s": 485.74,
-     "e": 489.16,
+     "s": 426.28,
+     "e": 429.7,
      "text": "Parentesen håller ihop hela raden, både n och tre."
     },
     {
-     "s": 490.26,
-     "e": 492.42,
+     "s": 430.8,
+     "e": 432.96,
      "text": "Men är det samma formel som förut?"
     },
     {
-     "s": 493.22,
-     "e": 497.12,
+     "s": 433.76,
+     "e": 437.66,
      "text": "Varje rad har ju två delar, n prickar och tre prickar till."
     },
     {
-     "s": 497.92,
-     "e": 500.78,
+     "s": 438.46,
+     "e": 441.32,
      "text": "Så vi tar n gånger varje del i parentesen."
     },
     {
-     "s": 501.58,
-     "e": 505.92,
+     "s": 442.12,
+     "e": 446.46,
      "text": "n gånger n är n i kvadrat, och n gånger tre är tre n."
     },
     {
-     "s": 506.72,
-     "e": 510.84,
+     "s": 447.26,
+     "e": 451.38,
      "text": "Det blir n i kvadrat plus tre n. Samma formel."
     },
     {
-     "s": 513.34,
-     "e": 517.68,
+     "s": 453.88,
+     "e": 458.22,
      "text": "Galileo skrev om rännan i en bok som kom ut först sextonhundratrettioåtta."
     },
     {
-     "s": 518.48,
-     "e": 520.8,
+     "s": 459.02,
+     "e": 461.34,
      "text": "Då var han blind och fick inte lämna sitt hus."
     },
     {
-     "s": 521.6,
-     "e": 525.7,
+     "s": 462.14,
+     "e": 466.24,
      "text": "Kyrkan hade dömt honom, för han hade skrivit att jorden rör sig runt solen."
     },
     {
-     "s": 526.64,
-     "e": 528.64,
+     "s": 467.18,
+     "e": 469.18,
      "text": "Boken fick inte tryckas i Italien."
     },
     {
-     "s": 529.44,
-     "e": 533.88,
+     "s": 469.98,
+     "e": 474.42,
      "text": "Den trycktes i Holland i stället, och i dag finns den på bibliotek över hela världen."
     },
     {
-     "s": 534.98,
-     "e": 535.98,
+     "s": 475.52,
+     "e": 476.52,
      "text": "Nu är det din tur."
     },
     {
-     "s": 536.6,
-     "e": 540.32,
+     "s": 477.14,
+     "e": 480.86,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 541.12,
-     "e": 546.46,
+     "s": 481.66,
+     "e": 487,
      "text": "Tänk dig en annan ränna, där märkena står vid fem, åtta, tretton och tjugo steg."
     },
     {
-     "s": 547.26,
-     "e": 548.92,
+     "s": 487.8,
+     "e": 489.46,
      "text": "Var står märke nummer n?"
     },
     {
-     "s": 549.72,
-     "e": 554.32,
+     "s": 490.26,
+     "e": 494.86,
      "text": "Först: Hur många steg längre bort står varje märke än kvadrattalet?"
     },
     {
-     "s": 555.12,
-     "e": 556.58,
+     "s": 495.66,
+     "e": 497.12,
      "text": "Det behöver du för att ta reda på det."
     },
     {
-     "s": 557.38,
-     "e": 560.18,
+     "s": 497.92,
+     "e": 500.72,
      "text": "Sen: Skriv formeln för märke nummer n."
     }
    ]
