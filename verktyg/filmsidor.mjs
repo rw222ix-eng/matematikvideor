@@ -41,6 +41,8 @@ function sida(v) {
 <meta property="og:title" content="${attr(titel)}">
 <meta property="og:description" content="${attr(v.beskrivning)}">
 <meta property="og:url" content="${SAJT}/film/${v.id}/">
+<link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../ikon/videotek.svg" type="image/svg+xml">
 ${bild ? `<meta property="og:image" content="${SAJT}/${attr(bild)}">\n<meta name="twitter:card" content="summary_large_image">\n` : ""}<script data-film="${attr(v.id)}">${FILMSKRIPT}</script>
 <noscript><meta http-equiv="refresh" content="0; url=../../#${v.id}"></noscript>
 <style>html { background: #171414; color: #ECE6D8; font: 17px/1.7 system-ui, sans-serif; } a { color: #F2C572; }</style>
