@@ -276,9 +276,9 @@ const videor = [...register].sort(ordning).map((v) => {
   return { id: v.id, titel: v.titel, ar: v.ar ?? null, serie, del: serie ? delAv(v) : null, ocksa: v.ocksa || null, kurs: v.kurs, kurser: v.kurser || null, bokkapitel: bokkapitelAv(v), fil: v.fil || null, moment: v.moment, kortnamn: v.kortnamn || null, bygger: v.bygger || null, begrepp: v.begrepp, beskrivning: v.beskrivning, youtube: v.youtube || null, langd, omslag, omslagRen, omslagStor, repliker, kapitel, dinTur, undertext };
 });
 
-// Introbilden (startsidans levande scen, 2026-09-26) skrivs av verktyg/hitta-scen.py tillsammans med
-// lägena den animeras med: bilden och lägena måste ha exakt samma färger, så den bakas inte om här.
-// (Förut: Kepler-omslaget ur assets/intro-fond.png med en ljuskurva.)
+// Introbilden och startsidans loop (9/12) görs av verktyg/introfilm.py ur assets/intro-film/ och bakas inte om här:
+// loopen visas ovanpå bilden, så de måste ha exakt samma färger. (Förut: verktyg/hitta-scen.py och stillbildslägen i
+// WebGL, och före det Kepler-omslaget ur assets/intro-fond.png med en ljuskurva.)
 // Fonden bakom "Välj en film", förlängd nedåt till 1672x1300 (originalet i 16:9 ligger i
 // assets/valj-fond-original.png). Källbilden är rätt exponerad (medelljushet omkring 61
 // i gråskala), så här räcker en mild kurva: skuggorna lyfts en aning (Rickard ville ha
@@ -291,11 +291,11 @@ if (existsSync(VALJ)) bakaBild(VALJ, join(HÄR, "public", "omslag", "valj-fond.j
 const FILMFOND = resolve(HÄR, "assets", "film-fond.png");
 if (existsSync(FILMFOND)) bakaBild(FILMFOND, join(HÄR, "public", "omslag", "film-fond.jpg"), 1280, "gblur=sigma=14,eq=saturation=0.85", 3);
 // Maskerna till de levande målningarna mäts upp ur bilderna: stjärnor, ljus och vatten
-// (verktyg/hitta-scen.py och hitta-valj.py, se levandeScen och levandeMalning i index.html). Går python
+// (verktyg/hitta-valj.py, se levandeMalning i index.html). Går python
 // inte att köra här (numpy, scipy och Pillow behövs) får de gamla maskerna stå kvar:
 // bygget ska inte falla på en sak som bara ändras när en fond byts. VIDEOTEK_PYTHON
 // pekar ut en egen tolk.
-for (const [namn, behall] of [["hitta-scen.py", "public/omslag/intro-lager.webp"], ["hitta-valj.py", "public/omslag/valj-glimt.png"]]) {
+for (const [namn, behall] of [["hitta-valj.py", "public/omslag/valj-glimt.png"]]) {
   const skript = join(HÄR, "verktyg", namn);
   const tolkar = [process.env.VIDEOTEK_PYTHON, join(HÄR, "verktyg", ".venv", "bin", "python"), "python3", "python"].filter(Boolean);
   let kord = false;
@@ -309,7 +309,7 @@ for (const [namn, behall] of [["hitta-scen.py", "public/omslag/intro-lager.webp"
 // för samma bild. PNG-filerna står kvar, eftersom de är skriptens utfiler.
 if (harFfmpeg) {
   const pixlar = (fil) => createHash("md5").update(execFileSync("ffmpeg", ["-v", "error", "-i", fil, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], { maxBuffer: 1 << 28 })).digest("hex");
-  for (const [png, webp] of [["valj-glimt.png", "valj-glimt.webp"], ["valj-himmel.png", "valj-himmel.webp"], ["intro-glimt.png", "intro-glimt.webp"], ["intro-lager.png", "intro-lager-mask.webp"]]) {
+  for (const [png, webp] of [["valj-glimt.png", "valj-glimt.webp"], ["valj-himmel.png", "valj-himmel.webp"]]) {
     const kalla = join(HÄR, "public", "omslag", png), mal = join(HÄR, "public", "omslag", webp);
     if (!existsSync(kalla) || (existsSync(mal) && pixlar(kalla) === pixlar(mal))) continue;
     execFileSync("ffmpeg", ["-v", "error", "-y", "-i", kalla, "-c:v", "libwebp", "-lossless", "1", "-compression_level", "6", mal], { stdio: "ignore" });
@@ -323,7 +323,7 @@ if (harFfmpeg) {
   const indexFil = join(HÄR, "public", "index.html");
   let html = readFileSync(indexFil, "utf8");
   const fore = html;
-  for (const namn of ["intro.jpg", "intro-glimt.webp", "intro-lager.webp", "intro-lager-mask.webp", "intro-scen.json", "valj-fond.jpg", "valj-glimt.webp", "valj-himmel.webp", "film-fond.jpg", "logo.jpg"]) {
+  for (const namn of ["intro.jpg", "intro-loop.mp4", "intro-film-mask.webp", "valj-fond.jpg", "valj-glimt.webp", "valj-himmel.webp", "film-fond.jpg", "logo.jpg"]) {
     const fil = join(HÄR, "public", "omslag", namn);
     if (!existsSync(fil)) continue;
     const v = filhash(fil);

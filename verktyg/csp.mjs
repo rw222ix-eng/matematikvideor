@@ -67,7 +67,8 @@ export const CSP = [
   "style-src-attr 'none'",
   "font-src 'self' data:",
   "img-src 'self' data:",
-  "media-src https://github.com https://release-assets.githubusercontent.com https://objects.githubusercontent.com",
+  // 'self': startsidans klipp (omslag/intro-k*.mp4, Rickard 9/12). Filmerna kommer från GitHubs releaser.
+  "media-src 'self' https://github.com https://release-assets.githubusercontent.com https://objects.githubusercontent.com",
   "connect-src 'self'",
   `frame-src ${INBADDAT}`,
   // Spelens webbapp (Installera-knappen, 15/11): manifestet och service workern ligger på sidans egen adress.

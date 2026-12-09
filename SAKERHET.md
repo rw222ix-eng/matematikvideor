@@ -66,6 +66,7 @@ Rickard valde 2026-11-14 att eleven loggar in med skolans Google-konto i ställe
 | --- | --- | --- |
 | matematikvideor-inbaddat.pages.dev | GeoGebra och YouTube-reserven, i ramar (se nedan) | frame-src |
 | github.com, release-assets.githubusercontent.com, objects.githubusercontent.com | filmerna, som ligger under Releases i det här repot | media-src |
+| sidans egen adress ('self') | startsidans klipp `omslag/intro-k*.mp4` (9/12) | media-src |
 | accounts.google.com/gsi/ | Googles inloggningsknapp, bara på `/inlogg/*` (se ovan) | script-src, style-src, connect-src, frame-src i `INLOGG_CSP` |
 
 ### GeoGebra och YouTube på en egen adress (B3, 2026-10-27)

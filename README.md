@@ -63,13 +63,16 @@ direkt till sekunden i filmen. Ingen server, ingen inloggning. Publiceras på Cl
 - `node bygg.mjs` — bygger `public/videor.json` ur projektens `assets/tal-tider.json` (replikerna
   med uppmätta tider) och kopierar omslagen till `public/omslag/` (720 px jpeg; finns
   `omslag-utan-titel.png` bredvid omslaget blir den `<id>-ren.jpg` och används på sidan, eftersom
-  titeln står i text). Introbilden `public/omslag/intro.jpg` görs av Kepler-omslaget utan titel.
+  titeln står i text). Startsidans scen (9/12) görs av `verktyg/introfilm.py` ur `assets/intro-film/`
+  (plåten ur ChatGPT och klippen ur Gemini och Flow, prompterna i `prompter.md`): `public/omslag/intro.jpg`,
+  `intro-loop.mp4` och `intro-film-mask.webp`. Sidan visar målningen i 2 s och spelar sedan loopen, där figurerna
+  rör sig hela tiden, bara i rutan där de står. Bygget rör inte de filerna, utom deras `?v=`.
   Varje bild får `?v=<innehållshash>` i `videor.json` och i `index.html` (Vercel cachar
   `/omslag/*` ett dygn — utan version syntes inte ett nytt omslag). Bygget kör också
-  `verktyg/hitta-intro.py` och `verktyg/hitta-valj.py`, som mäter upp maskerna `public/omslag/intro-glimt.png`
-  och `valj-glimt.png`: stjärnor, stadens ljus och floden. Båda målningarna ritas i WebGL2 och shadern
-  ändrar deras egna pixlar: stjärnor och ljus glimrar, vattnet rör sig, introts låga fladdrar. Utan
-  WebGL2 visas bilderna stilla. Skripten behöver numpy, scipy och Pillow; sätt `VIDEOTEK_PYTHON`
+  `verktyg/hitta-valj.py`, som mäter upp masken `public/omslag/valj-glimt.png`:
+  stjärnor, stadens ljus och floden. Målningen ritas i WebGL2 och shadern
+  ändrar dess egna pixlar: stjärnor och ljus glimrar, vattnet rör sig. Utan
+  WebGL2 visas bilden stilla. Skriptet behöver numpy, scipy och Pillow; sätt `VIDEOTEK_PYTHON`
   eller lägg en venv i `verktyg/.venv`. Utan python behålls de gamla maskerna. Sist skriver
   `verktyg/filmsidor.mjs` en sida per film i `public/film/<id>/` med filmens titel och bild, så att
   en länk i Classroom får förhandsvisning. Sidan skickar vidare till `#<id>&t=<sekund>`.

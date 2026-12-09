@@ -1,0 +1,15 @@
+{
+ "utsnitt": {"k4": [1142, 0, 1672, 941], "k5": [1142, 0, 1672, 941], "k7": [1142, 0, 1672, 941]},
+ "grupper": {
+  "stenhuggaren": {"ruta": [520, 230, 1265, 941], "klipp": ["k1", "k2", "k1", "k2"],
+                   "varfor": "inte k3: där rör han sig knappt. k1 och k2 två gånger, så att han rör sig nästan hela loopen"},
+  "matematikern": {"klipp": ["k5", "k7"], "halla": {"k5": [[8.4, 10.5]]},
+                   "form": [[1265, 235], [1672, 235], [1672, 545], [1560, 525], [1440, 535], [1395, 545], [1388, 522], [1265, 522]],
+                   "varfor": "k7 (Gemini, prompter.md): han ritar en kvadrat i cirkeln och suddar den, så att han rör sig nästan hela loopen (samordnaren 9/12: ingen paus längre än cirka 1,5 s). k5 är Flow-klippen A och B efter varandra (prompter.md): han ritar en triangel i cirkeln linje för linje och suddar den sedan, så att tavlan är som i plåten när delen börjar och slutar. halla: han står still 8,4-10,5 s mellan ritandet och suddandet (A slutar och B börjar), så där går halva hans vila (introfilm.py): triangeln står kvar och bilden tonas långsamt mot B:s början. Resten vilar han kort efter triangeln och efter kvadraten, så att ingen stillhet blir längre än cirka 1,1 s. Formen går längs tavlans underkant och runt rockens fåll, men inte ned till mätaren, och väggen under tavlan tas inte ur klippet"},
+  "mataren": {"klipp": ["k4", "k4"],
+              "form": [[1345, 555], [1395, 545], [1440, 535], [1560, 525], [1672, 545], [1672, 941], [1500, 941], [1500, 880], [1385, 880], [1325, 700], [1325, 610]],
+              "varfor": "Gemini-klippet g1 (prompter.md): han fäller ut tumstocken, håller den lodrätt framför stenen och fäller ihop den. Formen tar med tumstockens övre ände framför väggen och rockens fåll (x 1340-1400, y 555-640) men inte väggen under tavlan. Inte k8 (gM1, prompter.md): där blir tumstocken en blek skiva och byter färg, och han lyfter den över tavlans underkant, där formen tar slut och spetsen tonas bort"},
+  "astronomen": {"ruta": [1100, 0, 1672, 235], "klipp": ["k2", "k1", "k2", "k1"],
+                 "varfor": "inte k3: astronomens ansikte blir mörkt och dödskallelikt och handen suddig när han rätar på sig (rutor 48-156)"}
+ }
+}
