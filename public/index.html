@@ -9,17 +9,17 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; style-src-attr 'none'; font-src 'self' data:; img-src 'self' data:; media-src 'self' https://github.com https://release-assets.githubusercontent.com https://objects.githubusercontent.com; connect-src 'self'; frame-src https://matematikvideor-inbaddat.pages.dev; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types videotek laddare; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Matematikvideor av Rickard</title>
-<meta name="description" content="Korta filmer om matematik på gymnasiet, berättade genom historien, och filmer som går igenom formelbladet för Matematik nivå 1 och 2. Sök på det du tycker är svårt och hoppa direkt till stället i filmen.">
+<title>Winterhälls matematikvideor</title>
+<meta name="description" content="Filmer ur ett historiskt perspektiv för Matematik nivå 1c, 2a och 2c på gymnasiet. Här förklaras också varje formel på formelbladet för Matematik nivå 1 och 2.">
 <meta name="theme-color" content="#171414">
 <meta name="robots" content="noindex, nofollow">
 <!-- Förhandsvisning när länken klistras in i Classroom (2026-09-24). Varje film har en egen sida
      med sin bild och titel i public/film/<id>/, skriven av verktyg/filmsidor.mjs. -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="sv_SE">
-<meta property="og:site_name" content="Matematikvideor av Rickard">
-<meta property="og:title" content="Matematikvideor av Rickard">
-<meta property="og:description" content="Korta filmer om matematik på gymnasiet, berättade genom historien, och filmer som går igenom formelbladet för Matematik nivå 1 och 2. Sök på det du tycker är svårt och hoppa direkt till stället i filmen.">
+<meta property="og:site_name" content="Winterhälls matematikvideor">
+<meta property="og:title" content="Winterhälls matematikvideor">
+<meta property="og:description" content="Filmer ur ett historiskt perspektiv för Matematik nivå 1c, 2a och 2c på gymnasiet. Här förklaras också varje formel på formelbladet för Matematik nivå 1 och 2.">
 <meta property="og:url" content="https://winterhalls-matte.pages.dev/">
 <meta property="og:image" content="https://winterhalls-matte.pages.dev/omslag/intro.jpg?v=6f46f25b">
 <meta name="twitter:card" content="summary_large_image">
@@ -183,9 +183,9 @@
      ligger över Keplers ansikte. Utforska sitter direkt under ingressen. */
   .intro { position: relative; min-height: 100vh; min-height: 100dvh; overflow: hidden; display: grid; grid-template-rows: minmax(120px, 1fr) auto minmax(80px, 1fr); justify-items: start; align-items: center; text-align: left; padding: 0 clamp(24px, 8.6vw, 124px); }
   /* Introt får inte rulla (body.last), så allt måste rymmas på höjden: rubriken skalar även med vh och knappens marginal krymper på låga skärmar. */
-  .intro .skrift { font-size: clamp(48px, min(9.5vw, 15vh), 118px); line-height: 1.02; padding: 0; }
-  /* Det inledande citattecknet hänger ut i marginalen, så bokstäverna linjerar med ingressen. */
-  .intro .skrift .hang { margin-left: -.4em; }
+  /* «matematikvideor» är 1,4 gånger så bred som «Historien» var, så rubriken är mindre än förut och lika bred
+     (Rickard 2026-12-09), och stenhuggaren står kvar bredvid texten. */
+  .intro .skrift { font-size: clamp(36px, min(6.8vw, 10.8vh), 85px); line-height: 1.02; padding: 0; }
   /* Ingen zoom på introt (Rickard 2026-09-12). Klippen ovanpå målningen: introFilm i skriptet. */
   .intro .fond { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
   @keyframes zoom { from { transform: scale(1.09) } to { transform: scale(1) } }
@@ -1212,7 +1212,7 @@
     .valj .topp { padding-top: 22px; }
     .logo img { height: 48px; width: 48px; }
     .intro .topp { padding: 22px 16px 22px 24px; }
-    .intro .skrift { font-size: clamp(44px, 13vw, 72px); }
+    .intro .skrift { font-size: clamp(30px, 12vw, 60px); }
     /* Nedtill i porträtt: målningens ljus ligger bakom texten, så slöjan täcker hela bredden. */
     .intro .vinjett { background:
         linear-gradient(90deg, rgba(23, 20, 20, .78) 0%, rgba(23, 20, 20, .5) 70%, rgba(23, 20, 20, .3) 100%),
@@ -1533,7 +1533,7 @@
      sedan tipset blev "Hjälp, jag fattar ingenting!" (2026-09-26). På telefoner 320 till 359 px breda står den till
      höger också i högre fönster: där tar ingressen fler rader, och ovanför frågetecknet låg den över sökrutans
      nederkant upp till 5 px (320×700, upp till 704 px höjd vid 350 px bredd, 2026-11-26). Till höger står den i knappens
-     höjd, och den ryms där från 320 px. På smalare telefoner står sökrutan inte där lockraden ligger över den (sokrutaFri). */
+     höjd, och den ryms där från 320 px. */
   @media (max-height: 690px), (min-width: 320px) and (max-width: 359px) and (max-height: 779px) {
     .hjalp::after { left: calc(100% + 12px); bottom: 7px; transform: translateX(-5px); }
     .hjalp::before { left: calc(100% + 8px); bottom: 18px; margin-left: 0; transform: translateX(-5px) rotate(45deg); border: 0; border-left: 1px solid rgba(236, 230, 216, .2); border-bottom: 1px solid rgba(236, 230, 216, .2); }
@@ -1652,7 +1652,7 @@
     .valj .installval:has(p:not([hidden])) { border-radius: 20px; }
   }
   /* Sökrutan (Rickard 2026-11-26: «Sökruta bredvid Utforska»). Förstoringsglaset i hörnet syntes knappt, och den som
-     bläddrar i Ma 1c går igenom 25 filmer i årtalsordning. Rutan står bredvid Utforska, och på telefonen också under
+     bläddrar i Ma 1c går igenom 25 filmer i årtalsordning. Rutan stod bredvid Utforska till 2026-12-09, och står på telefonen under
      «Välj en film», i himlen ovanför första filmen: linan flyttas upp lika mycket som rutan tar, så att första filmen
      står kvar på samma höjd. Under Spel står den inte, för den söker i filmerna. Ett tryck öppnar sökningen. */
   .intro-val { position: relative; z-index: 2; display: flex; align-items: center; gap: 28px; margin-top: clamp(24px, 4.9vh, 44px); }
@@ -1665,20 +1665,11 @@
   /* Snedstrecket öppnar sökningen från tangentbordet, så det står bara där det finns ett. */
   @media (max-width: 700px), (hover: none) { .sokpill kbd { display: none; } }
   @media (max-width: 700px) {
-    /* Telefonen: rutan ryms inte bredvid Utforska och står under den, utanför flödet, så att rubriken, texten och
-       Utforska står där de stod. 12 px: med mer låg den i 692 till 700 px höjd under frågetecknets lockrad. */
-    .intro .intro-val .sokpill { position: absolute; left: 0; top: calc(100% + 12px); }
     .valj .valj-sok { display: flex; position: relative; z-index: 3; width: calc(100% - 64px); max-width: 360px; margin: 16px auto 0; }
     .valj.spelval-syns .valj-sok { display: none; }
     /* 150 px som förut, minus rutans 48 px och 16 px marginal. */
     .valj:not(.spelval-syns) .tidslinje { top: 86px; }
   }
-  /* Smala telefoner, under 320 px bredd (2026-11-26): ligger frågetecknet eller dess lockrad över rutan står den inte
-     där, som på korta telefoner nedan. Det mäts (sokrutaFri). */
-  .intro .sokpill.skymd { visibility: hidden; }
-  /* Korta telefoner: under 640 px höjd hamnade rutan under Utforska nedanför fönstrets kant och under frågetecknet
-     (320×568), och introt rullar inte. Där finns förstoringsglaset i hörnet och rutan i filmvalet. */
-  @media (max-width: 700px) and (max-height: 639px) { .intro .sokpill { display: none; } }
   /* Låga fönster under 610 px (2026-11-26), som en telefon på tvären (844×390) eller 200 % zoom på en laptop (720×450).
      Där rymdes korten inte på höjden: omslagen klipptes och titlarna hamnade under fönstrets kant, och filmvalet går
      inte att rulla (body.last). Här krymper korten, texten under dem och luften ovanför, så att omslaget, titeln och
@@ -1803,7 +1794,7 @@
 </style>
 </head>
 <body class="last">
-<noscript><div class="laddfel"><div><p class="etikett">Matematikvideor av Rickard</p><p class="brod">Sidan behöver JavaScript för att visa filmerna. Slå på JavaScript i webbläsaren och ladda om sidan.</p></div></div></noscript>
+<noscript><div class="laddfel"><div><p class="etikett">Winterhälls matematikvideor</p><p class="brod">Sidan behöver JavaScript för att visa filmerna. Slå på JavaScript i webbläsaren och ladda om sidan.</p></div></div></noscript>
 
 <!-- ── 1. Intro ─────────────────────────────────────────── -->
 <section class="vy intro" id="vy-intro">
@@ -1816,14 +1807,15 @@
     </div>
   </header>
   <div class="mitt">
-    <h1 class="skrift fram" id="intro-rubrik" tabindex="-1"><span class="hang">“</span>Historien<br><span class="amp">&amp;</span>&nbsp;matten…”</h1>
+    <!-- Rubriken (Rickard 2026-12-09): «Historien & matten…» var klyschigt, sidan heter Winterhälls matematikvideor. -->
+    <h1 class="skrift fram" id="intro-rubrik" tabindex="-1">Winterhälls<br>matematikvideor</h1>
     <!-- Kurserna skrivs ur videor.json: det stod "1c och 2c" när alla filmer var 1c. -->
     <!-- Meningen om formelbladet visas när det finns filmer i serien (Rickard 2026-09-25). -->
-    <p class="ingress fram">Korta filmer där matten i <span id="intro-kurser">Matematik nivå 1c</span> kommer ur en verklig historia.<span id="intro-serie" hidden> Här finns också filmer som går igenom formelbladet för <span id="intro-blad">Matematik 1</span>, del för del.</span> Sök på det du tycker är svårt och hoppa till stället i filmen där det förklaras.</p>
-    <!-- Sökrutan bredvid Utforska (Rickard 2026-11-26). Den öppnar samma sökning som förstoringsglaset. -->
+    <p class="ingress fram">Filmer ur ett historiskt perspektiv för <span id="intro-kurser">Matematik nivå 1c</span> på gymnasiet.<span id="intro-serie" hidden> Här förklaras också varje formel på formelbladet för <span id="intro-blad">Matematik 1</span>.</span></p>
+    <!-- Sökrutan bredvid Utforska är borta (Rickard 2026-12-09: «den behövs inte»). Förstoringsglaset uppe till höger
+         och snedstrecket öppnar sökningen. -->
     <div class="intro-val fram">
       <a class="knapp" href="#filmer"><span>Utforska</span><span class="ring"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5 L11 6 L1 11.5 Z"/></svg></span></a>
-      <button type="button" class="sokpill sok-oppna"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.8 15.8 L21 21"/></svg><span class="text">Sök, t.ex. procent</span><kbd aria-hidden="true">/</kbd></button>
     </div>
   </div>
 </section>
@@ -2128,7 +2120,7 @@
     return ut + esc(text.slice(i));
   };
   const BOCK = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 L5 9.5 L10 3"/></svg>';
-  const SAJTNAMN = "Matematikvideor av Rickard";
+  const SAJTNAMN = "Winterhälls matematikvideor";
 
   // ── Mjuk rullning (Rickard 2026-09-26) ────────────────
   // Webbläsarens egen mjuka rullning (behavior: "smooth") stängs av när Windows har animeringar
@@ -7514,33 +7506,6 @@
     const k = $("hjalp");
     setTimeout(() => { if (aktivVy === "intro") k.classList.add("lockar"); setTimeout(() => k.classList.remove("lockar"), 7000); }, 1600);
   }
-  // Sökrutan i introt på smala telefoner, under 320 px bredd (2026-11-26). Där tar ingressen åtta rader eller fler, och
-  // frågetecknet låg över rutans nedre hörn (280×653, 300×640) och lockraden ovanför det över rutans nederkant. Hur
-  // många rader det blir beror på typsnittet, så det mäts: ligger frågetecknet, lockraden eller pilen mellan dem över
-  // rutan står den inte där, som på korta telefoner, och förstoringsglaset i hörnet och rutan i filmvalet finns kvar.
-  // Där inget ligger över den står den kvar. Rutans läge räknas ur offsetTop, så att introts intoning och lyft inte
-  // räknas med. Det mäts om när introt visas, när fönstret ändrar storlek och när ingressen får fler rader (typsnittet
-  // laddat, kurserna ur videor.json).
-  const introRuta = document.querySelector(".intro .sokpill"), smalTelefon = matchMedia("(max-width: 319px)");
-  function sokrutaFri() {
-    let skymd = false;
-    if (smalTelefon.matches && introRuta.offsetWidth) {
-      let x = -scrollX, y = -scrollY;
-      for (let e = introRuta; e; e = e.offsetParent) { x += e.offsetLeft; y += e.offsetTop; }
-      const hj = $("hjalp"), k = hj.getBoundingClientRect(), t = getComputedStyle(hj, "::after");
-      const px = (...namn) => namn.reduce((s, n) => s + (parseFloat(t[n]) || 0), 0);
-      const ram = t.boxSizing === "border-box" ? 0 : 1;
-      const tw = px("width") + ram * px("paddingLeft", "paddingRight", "borderLeftWidth", "borderRightWidth");
-      const th = px("height") + ram * px("paddingTop", "paddingBottom", "borderTopWidth", "borderBottomWidth");
-      const tl = k.left + px("left"), tb = k.bottom - px("bottom");
-      const l = Math.min(k.left, tl), r = Math.max(k.right, tl + tw), o = Math.min(k.top, tb - th), u = Math.max(k.bottom, tb);
-      // 2 px luft: offsetTop är avrundat, och vid 260×764 låg lockraden 0,7 px över rutan fast talen sa att de möttes.
-      skymd = x - 2 < r && l < x + introRuta.offsetWidth + 2 && y - 2 < u && o < y + introRuta.offsetHeight + 2;
-    }
-    introRuta.classList.toggle("skymd", skymd);
-  }
-  addEventListener("resize", sokrutaFri);
-  if (window.ResizeObserver) { const ro = new ResizeObserver(() => sokrutaFri()); ro.observe($("vy-intro")); ro.observe(introRuta.closest(".mitt")); }
   const TIPS = {
     sok: ["pekar", "Fastnat på något? Tryck på förstoringsglaset uppe till höger och sök på det, till exempel olikhet. Du hamnar på rätt ställe i filmen."],
     spolaMus: ["pekar", "Visste du att du kan dubbelklicka på bilden för att se den på hela skärmen? Med piltangenterna hoppar du 5 sekunder i taget."],

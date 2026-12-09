@@ -164,7 +164,7 @@ if (process.argv.includes("--vidarekoppla")) {
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Matematikvideor av Rickard</title>
+<title>Winterhälls matematikvideor</title>
 <link rel="canonical" href="${VIDARE_TILL}/">
 <script>${VIDARE}</script>
 <noscript><meta http-equiv="refresh" content="0; url=${VIDARE_TILL}/"></noscript>
