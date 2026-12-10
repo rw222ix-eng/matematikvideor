@@ -471,6 +471,16 @@
     .flikar.fem .kort { display: inline; }
     .flikar.fem button { padding: 0 16px; letter-spacing: .16em; }
   }
+  /* Sju flikar (med Ma 1a först, 2026-12-09): med de långa namnen är raden 1 180 px och når förstoringsglaset under
+     ungefär 1 360 px. Där står kurserna som Ma 1a, Ma 1c, Ma 2a och Ma 2c, och under 900 px lite tätare. */
+  @media (min-width: 701px) and (max-width: 1400px) {
+    .flikar.sju .lang { display: none; }
+    .flikar.sju .kort { display: inline; }
+    .flikar.sju button { padding: 0 16px; letter-spacing: .16em; }
+  }
+  @media (min-width: 701px) and (max-width: 900px) {
+    .flikar.sju button { padding: 0 10px; letter-spacing: .1em; }
+  }
   /* Bytet av flik: korten tonar ut, och de nya faller ner i linan ett i taget och gungar till. */
   .spar { transition: opacity .22s var(--lugn); }
   .tidslinje.byter .spar { opacity: 0; }
@@ -1286,6 +1296,8 @@
     .flikar.fem button { padding: 0 7px; letter-spacing: .04em; }
     /* Sex flikar (med Spel, 2026-11-09): raden gick 9 px utanför på 360 px. */
     .flikar.sex button { padding: 0 5px; letter-spacing: .03em; }
+    /* Sju flikar (med Ma 1a, 2026-12-09): ännu tätare. */
+    .flikar.sju button { padding: 0 4px; letter-spacing: .02em; font-size: 11px; }
     .valj .aterstall, .valj .hint { display: none; }
     .sok .inre { padding-top: 110px; }
     .basta { grid-template-columns: 1fr; gap: 16px; }
@@ -1839,6 +1851,8 @@
     <span class="platta" aria-hidden="true"></span>
     <!-- Ordningen och namnen (Rickard 2026-09-26): Matematik 1c, Matematik 2a, Matematik 2c, Formelbladet längst till
          höger. På telefon står kurserna som Ma 1c, Ma 2a och Ma 2c, för att raden ska få plats. -->
+    <!-- Ma 1a (Rickard 2026-12-09: «Ny flik Ma 1a först»): byggfilmerna för Ma 1a, med romarnas vattenledning först. -->
+    <button type="button" role="tab" data-hylla="ma1a" aria-selected="false" aria-controls="tidslinje" tabindex="-1" hidden><span class="lang">Matematik nivå 1a</span><span class="kort">Ma 1a</span></button>
     <button type="button" role="tab" data-hylla="berattelser" aria-selected="true" aria-controls="tidslinje"><span class="lang">Matematik nivå 1c</span><span class="kort">Ma 1c</span></button>
     <button type="button" role="tab" data-hylla="ma2a" aria-selected="false" aria-controls="tidslinje" tabindex="-1" hidden><span class="lang">Matematik nivå 2a</span><span class="kort">Ma 2a</span></button>
     <!-- Ma 2c (Rickard 2026-10-26): Malthus och maten flyttad hit från Ma 1c, för filmen löser en exponentialekvation. -->
@@ -2176,6 +2190,8 @@
     const blad = [...new Set(videor.filter(formelblad).map((v) => (v.serie === "formelbladet-ma2" ? "2" : "1")))].sort();
     if (blad.length) $("intro-blad").textContent = `Matematik nivå ${blad.join(" och ")}`;
     // Med tre kurser (Ma 2c, 2026-10-26) står "Matematik nivå" bara först: "Matematik nivå 1c, 2a och 2c".
+    // I kursordning (med Ma 1a, 2026-12-09): "Matematik nivå 1a, 1c, 2a och 2c".
+    kurser.sort((a, b) => a.localeCompare(b, "sv"));
     const k = kurser.map((x, i) => (i ? x.replace(/^Matematik nivå\s*/, "") : x));
     if (k.length) $("intro-kurser").textContent = k.length === 1 ? k[0] : `${k.slice(0, -1).join(", ")} och ${k[k.length - 1]}`;
   }
@@ -2292,10 +2308,12 @@
     // Ma 2c (Rickard 2026-10-26): berättelser för Ma 2c, som Ma 2a. Malthus och maten (ma1c-k4-06-…) står här,
     // för den löser exponentialekvationen 7 · 2ˣ = 7x + 7. Id:t är kvar, så registret har "serie": "ma2c".
     ma2c: { namn: "Ma 2c", delar: 1 },
+    // Ma 1a (Rickard 2026-12-09: «Ny flik Ma 1a först»): byggfilmerna för Ma 1a, som Ma 2c. Fliken står först.
+    ma1a: { namn: "Ma 1a", delar: 1 },
   };
-  // Kurshyllorna: serier som är en kurs berättelser (Ma 2a, Ma 2c), inte formelbladets numrerade delar.
+  // Kurshyllorna: serier som är en kurs berättelser (Ma 1a, Ma 2a, Ma 2c), inte formelbladets numrerade delar.
   // Korten, sökträffarna och filmsidan visar dem som berättelser med kursen överst.
-  const KURSSERIER = ["ma2a", "ma2c"];
+  const KURSSERIER = ["ma1a", "ma2a", "ma2c"];
   const kursserie = (v) => !!v && KURSSERIER.includes(v.serie);
   // Längsta namnet först: formelbladet-ma2-3-… är Ma 2, inte formelbladet (Ma 1). Delen är siffran
   // direkt efter seriens namn i id:t, eller siffran före "–" i titeln.
@@ -2308,7 +2326,8 @@
   const iSerie = (namn) => videor.filter((v) => v.serie === namn).sort((a, b) => (a.del ?? 99) - (b.del ?? 99));
   const formelblad = iSerie("formelbladet");
   // Flikarna: berättelserna, och en flik per serie som har minst en film.
-  // Samma ordning som flikarna står i: Matematik 1c, Matematik 2a, Matematik 2c, Formelbladet.
+  // Flikarna står i ordningen Matematik 1a, Matematik 1c, Matematik 2a, Matematik 2c, Formelbladet (Ma 1a först sedan
+  // 2026-12-09). HYLLOR börjar ändå med berättelserna, och pilarna på flikraden går i flikarnas ordning på sidan.
   // ── Inför provet (Rickard 2026-10-18) ─────────────────
   // Eleven väljer sin klass och ser filmerna till klassens nästa prov. Klasserna läser i olika takt (NA26F
   // och TE26A Ma 1c, IndA Ma 2a), så varje klass har sina egna prov i prov.json. Provdagen visar provet,
@@ -3058,7 +3077,7 @@
   // eleven står på (bokkapitel i register.json, ur grovplaneringen): Kepler är kapitel 1 under Matematik 1c och kapitel 3
   // under Ma 2a. Under Inför provet gäller provets kurs. Formelbladet har inga kapitel, och en film utan kapitel för
   // kursen står som förut. «· Kapitel 3» bryts aldrig mitt i.
-  const HYLLANS_KURS = { berattelser: "Matematik 1c", ma2a: "Matematik 2a", ma2c: "Matematik 2c" };
+  const HYLLANS_KURS = { berattelser: "Matematik 1c", ma1a: "Matematik 1a", ma2a: "Matematik 2a", ma2c: "Matematik 2c" };
   const hyllansKurs = (h) => (h === PROV ? ((provKlass() && nastaProv(provKlass())) || {}).kurs : HYLLANS_KURS[h]);
   const bokKapitel = (v, h) => { const k = v.bokkapitel && v.bokkapitel[hyllansKurs(h)]; return Number.isInteger(k) && k > 0 ? k : null; };
   const kapitelLang = (v, h) => (bokKapitel(v, h) ? `, kapitel ${bokKapitel(v, h)}` : "");
@@ -3093,6 +3112,7 @@
   $("flikar").classList.toggle("fyra", new Set(HYLLOR.map(flikAv)).size > 3);
   $("flikar").classList.toggle("fem", new Set(HYLLOR.map(flikAv)).size > 4);
   $("flikar").classList.toggle("sex", new Set(HYLLOR.map(flikAv)).size > 5);
+  $("flikar").classList.toggle("sju", new Set(HYLLOR.map(flikAv)).size > 6);
   // Klassknapparna under Inför provet, en per klass i prov.json.
   $("provval").innerHTML = html(KLASSER.map((k) => `<button type="button" role="tab" data-klass="${attr(k.namn)}" aria-selected="false" aria-controls="tidslinje" tabindex="-1">${esc(k.namn)}</button>`).join(""));
   function ritaProvval() {
@@ -3574,7 +3594,7 @@
     // På flikarna byter pilarna flik, som i en vanlig flikrad (runt, från sista till första).
     if (e.target.closest && e.target.closest("#flikar")) {
       e.preventDefault();
-      const flikar = [...new Set(HYLLOR.map(flikAv))], steg = e.key === "ArrowRight" ? 1 : flikar.length - 1;
+      const flikar = [...$("flikar").querySelectorAll("[role=tab]:not([hidden])")].map((b) => b.dataset.hylla), steg = e.key === "ArrowRight" ? 1 : flikar.length - 1;
       const annan = flikar[(flikar.indexOf(flikAv(hylla)) + steg) % flikar.length];
       bytHylla(annan === "formelbladet" ? formelVal() : annan); $("flikar").querySelector(`[data-hylla="${annan}"]`).focus();
       return;
@@ -3965,6 +3985,7 @@
   // med Matematik 2c som kurs eller bland kurserna. Sedan 2026-11-26 är det också Ma 2a-filmerna med
   // delar i Ma 2c, och Boyle och Franklin, så formelbladet för Ma 2 måste räknas dit också.
   const KURSVAL = [
+    { id: "1a", namn: "Ma 1a", re: /^Matematik 1a?$/i },
     { id: "1c", namn: "Ma 1c", re: /^Matematik 1c?$/i },
     { id: "2a", namn: "Ma 2a", re: /^Matematik 2a?$/i },
     { id: "2c", namn: "Ma 2c", re: /^Matematik 2c?$/i },
@@ -3972,13 +3993,13 @@
   const kurserAv = (v) => (v.kurser && v.kurser.length ? v.kurser : [v.kurs]);
   const iKurs = (v, id) => id === "alla" || kurserAv(v).some((k) => KURSVAL.find((x) => x.id === id).re.test(k));
   let kursVal = null, sokKurs = "alla";
-  const kursAvHyllan = () => (hylla === "ma2c" ? "2c" : ["ma2a", "formelbladet-ma2"].includes(hylla) ? "2a" : "1c");
+  const kursAvHyllan = () => (hylla === "ma1a" ? "1a" : hylla === "ma2c" ? "2c" : ["ma2a", "formelbladet-ma2"].includes(hylla) ? "2a" : "1c");
   function kursFranLaget() {
     // En film på flera kurser: kursen på fliken eleven kom från, om filmen står på den kursen (Ma 2a 10 från
     // fliken Ma 2c ger Ma 2c, 2026-11-26). Annars, från Inför provet eller Spel och direkt via adressen, alla kurser.
     if (aktivVy === "film" && aktuell) {
       const k = KURSVAL.filter((x) => iKurs(aktuell, x.id)).map((x) => x.id);
-      return k.length === 1 ? k[0] : hyllaSedd && ["berattelser", "ma2a", "ma2c"].includes(hylla) && k.includes(kursAvHyllan()) ? kursAvHyllan() : "alla";
+      return k.length === 1 ? k[0] : hyllaSedd && ["berattelser", "ma1a", "ma2a", "ma2c"].includes(hylla) && k.includes(kursAvHyllan()) ? kursAvHyllan() : "alla";
     }
     if (aktivVy === "valj") return kursAvHyllan();
     return "alla";

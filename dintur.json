@@ -5249,5 +5249,101 @@
       "Pröva x = −3: √(−6 + 15) = √9 = 3, men till höger står −3. Falsk rot.",
       "Den äkta roten är x = 5."
     ]
+  },
+  "ba1a-01-enhetsomvandlingar": {
+    "notisFran": "Nu får du tre frågor",
+    "fraga": "Bron som bär rännan över floden är fyrtionio meter hög. Du får tre frågor.",
+    "passFraga": "En bro är 49 meter hög. Du får tre frågor.",
+    "slut": [
+      "Först: Bron som bär rännan över floden är 49 meter hög. Hur många centimeter är det?",
+      "Sen: Bron är byggd av stora stenar. En av stenarna har en sida som är två kvadratmeter stor. Hur många kvadratdecimeter är det?",
+      "Sist: En dag när det rinner lite mindre vatten än vanligt, kommer bara tjugo tusen kubikmeter fram till staden. Hur många liter är det?"
+    ],
+    "figur": {
+      "vy": [1920, 1080],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Ett av valven i bron över floden. Bredvid står 2 m² = ? dm² och 20 000 m³ = ? liter.",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: Bron som bär rännan över floden är 49 meter hög. Hur många centimeter är det?",
+        "typ": "tal",
+        "svar": 4900,
+        "tolerans": 0.5,
+        "enhet": "cm",
+        "exempel": "t.ex. 1 700",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "490",
+            "text": "490 är decimeter, ett steg. Från meter till centimeter är det två steg, så multiplicera med tio två gånger."
+          },
+          {
+            "svar": "49000",
+            "text": "49 000 är millimeter, tre steg. Till centimeter är det två steg."
+          },
+          {
+            "svar": "0.49",
+            "text": "Du har delat. Centimeter är en mindre enhet än meter, så talet blir större: multiplicera med tio två gånger."
+          }
+        ]
+      },
+      {
+        "fraga": "Sen: Bron är byggd av stora stenar. En av stenarna har en sida som är två kvadratmeter stor. Hur många kvadratdecimeter är det?",
+        "typ": "tal",
+        "svar": 200,
+        "tolerans": 0.5,
+        "enhet": "dm²",
+        "exempel": "t.ex. 100",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "20",
+            "text": "Tio för varje steg gäller längd. För area är det hundra för varje steg: 2 · 100."
+          },
+          {
+            "svar": "2000",
+            "text": "Tusen för varje steg gäller volym. För area är det hundra: 2 · 100."
+          }
+        ]
+      },
+      {
+        "fraga": "Sist: En dag när det rinner lite mindre vatten än vanligt, kommer bara tjugo tusen kubikmeter fram till staden. Hur många liter är det?",
+        "typ": "tal",
+        "svar": 20000000,
+        "tolerans": 0.5,
+        "enhet": "liter",
+        "exempel": "t.ex. 1 000",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "20000",
+            "text": "Kubikmeter och liter är olika enheter. En kubikmeter är tusen liter, så multiplicera med tusen."
+          },
+          {
+            "svar": "200000",
+            "text": "Du har multiplicerat med tio. En kubikmeter är tusen liter."
+          },
+          {
+            "svar": "2000000",
+            "text": "Du har multiplicerat med hundra. En kubikmeter är tusen liter."
+          }
+        ]
+      }
+    ],
+    "ledtrad": {
+      "fras": "Från meter till centimeter går vi från en större enhet",
+      "text": "Först: gör som med sjutton meter i filmen. Två steg från meter till centimeter, så gånger tio två gånger. Sen: en kvadratmeter är hundra kvadratdecimeter. Sist: en kubikmeter är tusen liter."
+    },
+    "losning": [
+      "Från meter till centimeter är det två steg. 49 · 10 = 490, och 490 · 10 = 4 900.",
+      "Bron är 4 900 cm hög.",
+      "En kvadratmeter är hundra kvadratdecimeter. Från m² till dm² är ett steg, så gånger hundra.",
+      "2 · 100 = 200. Stenens sida är 200 dm².",
+      "En kubikmeter är tusen kubikdecimeter, och en kubikdecimeter är en liter. Så en kubikmeter är tusen liter.",
+      "20 000 · 1 000 = 20 000 000. Det är tjugo miljoner liter."
+    ]
   }
 }
