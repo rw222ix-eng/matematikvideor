@@ -5,24 +5,34 @@
  * Hooken vt-push (~/.claude/hooks/vt-push.mjs) startar steget efter varje push från en vt-klon. Steget ser
  * vilka filmer som fått en ny `fil` i public/videor.json, lägger dem i kön _stadning/ko.json och arbetar sedan
  * av kön i en egen process. För just de filmerna tas det här bort, och inget annat:
- *   - filerna utgar-* i assets/export
- *   - mellansteg i assets/export som går att bygga om (arMellansteg nedan, Rickard: «Ja, också mellanstegen»)
- *   - cache/release-v<N>-mappar äldre än den publicerade versionen, utom den nyaste
+ *   - mapparna cache/release* i filmens byggmappar, utom den som har den utlagda filen, den nyaste och de som
+ *     ändrats efter utläggningen
+ *   - reservkopior: mappar i cachen med «fore» i namnet, orörda sedan utläggningen (inte i klipp, ingang,
+ *     topaz, omni, varvD och delbygge, där klippen och byggets eget läge ligger)
  *   - klonen som publicerade, när den är ren, helt pushad och orörd i 2 timmar
+ * assets/export rörs inte (Rickard 2026-12-10: mellanexporterna står kvar, de gör nästa ombygge snabbare).
  *
- * Först ska publiceringen vara kontrollerad: videor.json på main, på Vercel och på Pages pekar på releasen,
- * releasen har filen med status uploaded och samma storlek som en lokal kopia, och adressen svarar 206 med
- * den storleken. Annars tas inget bort. Filmens jobb får inte vara igång: inget jobb i Big Brain Clubs kö,
- * ingen process eller .las/appen som nämner projektet, och ingen fil i projektet ändrad de senaste 15 minuterna.
- * Junctions följs aldrig. Allt som tas bort, och allt som står kvar och varför, skrivs i _stadning/stadning.log.
+ * Byggmapparna (2026-12-10): bygget lägger releasen i <mapp>/cache/release-<VER>/<mapp>-1080p.mp4, ofta i en
+ * arbetskopia som viete-nyrost och inte i projektet i register.json. Byggmappar är de mappar direkt under roten
+ * vars cache/release* har en fil med releasens storlek och sha256 (GitHubs digest), och projektet i register.json.
+ *
+ * Först ska publiceringen vara kontrollerad: videor.json på main och live pekar på releasen, releasen har filen
+ * med status uploaded, adressen svarar 206 med samma storlek, och en lokal kopia har samma storlek och sha256.
+ * Annars tas inget bort. Filmens jobb får inte vara igång: inget jobb i Big Brain Clubs kö, ingen process
+ * eller .las/appen som nämner en byggmapp, och ingen fil i dem ändrad de senaste 15 minuterna. Tar planen mer
+ * än 30 GB, eller ligger något i den utanför en byggmapps cache, stannar steget utan att ta bort något och
+ * skriver frågan i _stadning/stannade.txt. Junctions följs aldrig. Allt som tas bort, och allt som står kvar
+ * och varför, skrivs i _stadning/stadning.log.
  *
  *   node verktyg/stada-publicering.mjs torr <film-id> [--klon <klon>]   visar vad som skulle tas bort, ändrar inget
+ *   node verktyg/stada-publicering.mjs skarp <film-id> --ja             efter Rickards ja på en plan som stannade vid taket
  *   node verktyg/stada-publicering.mjs sopa                             arbetar av kön igen, till exempel efter en omstart
  *   node verktyg/stada-publicering.mjs --prov                           ska sluta med «alla fall rätt»
  *
  * Filen laddas ur klonen som publicerade och ligger i minnet medan klonen tas bort. Bara Node, inga npm-paket.
  */
 import { execFileSync, spawnSync } from "node:child_process";
+import crypto from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -38,6 +48,8 @@ const STILLA_PROJEKT = 15 * MINUT;
 const STILLA_KLON = 2 * TIMME;
 const GE_UPP_KONTROLL = 2 * TIMME;
 const GE_UPP_VANTAN = 24 * TIMME;
+// Rickard 2026-12-10 (via samordnaren): tar städningen mer än så här, stannar den och frågar.
+const TAK = 30e9;
 // Ignorerade filer som bara är cache. Allt annat ignorerat, till exempel en .env, gör att klonen står kvar.
 const OFARLIGT = /^(?:(?:.*\/)?__pycache__\/.*|verktyg\/\.venv\/.*|verktyg\/\.cache\/.*|kontroll\/node_modules\/.*)$/;
 
@@ -80,82 +92,89 @@ export function radera(p) {
 
 // ─── Vad ska bort ─────────────────────────────────────────────────────────────────────────────────────────
 
-const delarAvVersion = (s) => { const m = String(s).match(/^(\d+)([a-z]*)$/); return m ? { n: +m[1], rest: m[2] } : null; };
-
-// Svar: { bort, kvar, okand } av mapparna [{ namn, mtimeMs }]. release-v12f och release-v12-fore-slutfraga är
-// versioner av v12, så de är äldre när de är äldre än release-v12. Annan form (release-o5) rörs inte.
-export function valjReleaseMappar(mappar, tagg) {
-  const m = String(tagg).match(/-v(\d+[a-z]*)$/);
-  const aktuell = m && delarAvVersion(m[1]);
-  if (!aktuell) return { bort: [], kvar: [], okand: mappar.map((x) => x.namn) };
-  const namnAktuell = `release-v${m[1]}`;
-  const tidAktuell = mappar.find((x) => x.namn === namnAktuell)?.mtimeMs;
-  const tolkade = [];
-  const okand = [];
-  for (const x of mappar) {
-    const t = x.namn.match(/^release-v(\d+)([a-z]*)(-.*)?$/);
-    if (t) tolkade.push({ ...x, n: +t[1] });
-    else okand.push(x.namn);
-  }
-  const nyast = tolkade.reduce((a, b) => (!a || b.mtimeMs > a.mtimeMs ? b : a), null)?.namn;
+// Svar: { bort, kvar: [[namn, skäl]] } av release-mapparna [{ namn, mtimeMs }] i en byggmapp. Ändrar inget.
+// Mappen med den utlagda filen känns igen på filen (storlek och sha256), inte på namn eller tid, eftersom
+// byggets VER (hb1, strk1, dann1) inte hänger ihop med releasens tagg (viete-v22). nyast är filmens nyaste
+// mapp över alla byggmappar (null när den ligger i en annan byggmapp), annars den nyaste här.
+export function valjReleaseMappar(mappar, utlagda, publicerad, nyast = mappar.reduce((a, b) => (!a || b.mtimeMs > a.mtimeMs ? b : a), null)?.namn) {
   const bort = [];
   const kvar = [];
-  for (const x of tolkade) {
-    const aldre = x.n < aktuell.n || (x.n === aktuell.n && tidAktuell !== undefined && x.mtimeMs < tidAktuell);
-    if (x.namn !== namnAktuell && x.namn !== nyast && aldre) bort.push(x.namn);
-    else kvar.push(x.namn);
+  for (const x of mappar) {
+    if (utlagda.has(x.namn)) kvar.push([x.namn, "har den utlagda filen"]);
+    else if (x.namn === nyast) kvar.push([x.namn, "är den nyaste"]);
+    else if (!(x.mtimeMs < publicerad)) kvar.push([x.namn, "är ändrad efter utläggningen"]);
+    else bort.push(x.namn);
   }
-  return { bort, kvar, okand };
+  return { bort, kvar };
 }
 
-// Mellansteg i assets/export, <projekt>-1080p-<ord>.mp4. Bara ord som står här tas bort, så ett nytt namn står kvar
-// tills någon sett vad det är. Varje ord går att bygga om: kedjan utgår från <projekt>-1080p.mp4 och klippen i cachen,
-// och den publicerade filen finns kvar som release. Står kvar: -svans* (din-tur-bygg --utan-svans och skarva.py läser
-// den, och den kräver en appexport), -hybrid, -fore-svans och -fore-fonster (svans-export.mjs återställer
-// -1080p.mp4 ur dem), -misslyckad, -master, -release, -film, -slut, -musik* och allt som inte är .mp4.
-const ORD = /^(?:ingang|klipp|filmiskt|topaz|omni\d*|blandad|ljud|svalj|tyst|utan|utanvarg|hl\d*[a-z]*|[vo]\d+[a-z]*|fore\d+|pub|publicerad|test|slutfraga|fonster|komposant|a|lagad)$/;
-const KRAVER_KLIPP = { ingang: ["ingang"], topaz: ["ingang"], klipp: ["klipp"], omni: ["klipp", "omni"], blandad: ["klipp", "omni"] };
+// Reservkopior: fore-<tid>, ut.fore-omg34, blak-fore-dintur, gamla-fore932, lager-fore.
+export const arForeNamn = (namn) => /(?:^|[-._])fore(?=$|[-._\d])/i.test(namn);
+// Mappar i cachen som aldrig söks igenom: klippen har kostat krediter, varvD och delbygge är byggets läge
+// (kant-led-toning.py läser varvD/ram-fore), och release* tas av valjReleaseMappar.
+const FORE_UTOM = /^(?:klipp|ingang|topaz|omni\d*|varvD|delbygge|release.*)$/i;
 
-// Svar: orden i namnet, eller null när filen inte är ett känt mellansteg.
-export function arMellansteg(namn, projekt) {
-  const fore = `${projekt}-1080p-`;
-  if (!namn.startsWith(fore) || !namn.endsWith(".mp4")) return null;
-  const ord = namn.slice(fore.length, -4).split("-");
-  return ord.every((o) => ORD.test(o)) ? ord : null;
-}
-
-function harVideo(p) {
-  const s = lst(p);
-  if (!s || s.isSymbolicLink()) return false;
-  if (!s.isDirectory()) return /\.(mp4|mov)$/i.test(p) && s.size > 0;
-  return fs.readdirSync(p).some((n) => harVideo(path.join(p, n)));
-}
-
-// Klippen som kostat krediter ska finnas i cachen innan filmen de ligger i tas bort. Annars går den inte att bygga om.
-function kanByggasOm(ord, projekt) {
-  for (const o of ord) {
-    const krav = KRAVER_KLIPP[o.replace(/\d+$/, "")];
-    if (krav && !krav.some((d) => harVideo(path.join(projekt, "cache", d)))) return `klippen till -${o} saknas i cachen`;
-    if (o === "filmiskt" && !lst(path.join(projekt, "verktyg", "filmiskt.py"))) return "verktyg/filmiskt.py saknas";
-  }
-  return null;
-}
-
-// Filer som listorna i _scratch pekar på för den publicerade versionen. Skarva.py och hack-mätningen läser dem.
-// Går en lista inte att läsa är svaret null, och då rörs inga mellansteg.
-export function namnIListor(film, fil, m) {
-  const namn = new Set();
-  const lagg = (x) => { for (const f of [x?.lokal, x?.kalla]) if (f) namn.add(path.basename(String(f).replace(/\\/g, "/"))); };
-  try {
-    const pub = path.join(m.rot, "_scratch", "slutfragan", "publicerat.json");
-    if (lst(pub)) {
-      const post = JSON.parse(fs.readFileSync(pub, "utf8"))[film.id];
-      if (post?.url === fil) lagg(post);
+// Svar: [{ sokvag, rel }] för reservkopiorna i en cache, högst tre nivåer ner. Följer inga junctions.
+export function foreMappar(cache) {
+  const ut = [];
+  const ga = (dir, rel, djup) => {
+    let namn;
+    try { namn = fs.readdirSync(dir); } catch { return; }
+    for (const n of namn) {
+      const p = path.join(dir, n);
+      if (!enDir(p)) continue;
+      const r = rel ? `${rel}/${n}` : n;
+      if (!rel && FORE_UTOM.test(n)) continue;
+      if (arForeNamn(n)) ut.push({ sokvag: p, rel: r });
+      else if (djup < 3) ga(p, r, djup + 1);
     }
-    const karta = path.join(m.rot, "_scratch", "hack-utlagda", "karta.json");
-    if (lst(karta)) for (const x of JSON.parse(fs.readFileSync(karta, "utf8"))) if (x.id === film.id && x.fil === fil) lagg(x);
-    return namn;
-  } catch { return null; }
+  };
+  ga(cache, "", 1);
+  return ut;
+}
+
+export function sha256(p) {
+  const h = crypto.createHash("sha256");
+  const fd = fs.openSync(p, "r");
+  const buf = Buffer.alloc(16 * 1024 * 1024);
+  try { for (let n; (n = fs.readSync(fd, buf, 0, buf.length, null)) > 0;) h.update(buf.subarray(0, n)); }
+  finally { fs.closeSync(fd); }
+  return h.digest("hex");
+}
+
+// En fil är den utlagda när storleken stämmer och, när GitHub har en digest, sha256 också.
+function arUtlagd(p, k) {
+  const s = lst(p);
+  if (!s?.isFile() || s.size !== k.storlek) return false;
+  if (!k.digest) return true;
+  try { return sha256(p) === k.digest; } catch { return false; }
+}
+
+// Mappar direkt under roten som kan vara byggmappar: inte vt-kloner, inte _ och . (verktyg, kön, låsen).
+function kandidatMappar(m) {
+  let namn = [];
+  try { namn = fs.readdirSync(m.rot); } catch { return []; }
+  return namn.filter((n) => !/^(vt-|_|\.)/.test(n) && /^[\w.-]+$/.test(n)).map((n) => path.join(m.rot, n)).filter(enDir);
+}
+
+// Svar: [{ mapp, release }] för varje lokal kopia av den utlagda filen i en byggmapps cache/release*.
+export function hittaKopior(k, m) {
+  const ut = [];
+  for (const mapp of kandidatMappar(m)) {
+    const cache = path.join(mapp, "cache");
+    if (!verkligKedja(mapp, "cache") || !enDir(cache)) continue;
+    let namn;
+    try { namn = fs.readdirSync(cache); } catch { continue; }
+    for (const n of namn) {
+      if (n !== "release" && !n.startsWith("release-")) continue;
+      const rel = path.join(cache, n);
+      if (!enDir(rel)) continue;
+      let filer;
+      try { filer = fs.readdirSync(rel); } catch { continue; }
+      if (filer.some((f) => f.endsWith(".mp4") && arUtlagd(path.join(rel, f), k))) ut.push({ mapp, release: n });
+    }
+  }
+  return ut;
 }
 
 // Sökvägar eller mappar som någon annan har hand om, en per rad i _stadning/rors-inte.txt.
@@ -164,81 +183,82 @@ function rorsInte(m) {
   catch { return []; }
 }
 const skyddad = (p, lista) => { const n = normal(path.resolve(p)); return lista.some((r) => n === r || n.startsWith(`${r}/`)); };
+const inom = (p, dir) => normal(path.resolve(p)).startsWith(`${normal(path.resolve(dir))}/`);
 
 const projektVag = (film, m) => path.join(m.rot, film.projekt);
 const verkligKedja = (rot, ...delar) => { let p = rot; for (const d of delar) { p = path.join(p, d); if (lst(p) && !enDir(p)) return false; } return true; };
 
-// Svar: { poster: [{ sokvag, byte, sort }], kvar: [text] }. Ändrar inget.
-export function planera(film, kontroll, m) {
+// Byggmapparna: de med en kopia av den utlagda filen och projektet i register.json, utan dubbletter.
+export function byggMappar(film, k, m) {
+  const ut = new Map();
+  for (const x of k.kopior ?? []) ut.set(normal(path.resolve(x.mapp)), x.mapp);
+  const p0 = projektVag(film, m);
+  if (enDir(p0)) ut.set(normal(path.resolve(p0)), p0);
+  return [...ut.values()];
+}
+
+// Stannar planen? Svar: skälet, eller null. Allt ska ligga i en byggmapps cache och rymmas under taket.
+export function granskaPlan(plan, mappar, tak = TAK) {
+  const utanfor = plan.poster.filter((p) => !mappar.some((d) => inom(p.sokvag, path.join(d, "cache"))));
+  if (utanfor.length) return `${utanfor.length} sökvägar ligger utanför byggmapparnas cache, till exempel ${utanfor[0].sokvag}`;
+  const summa = plan.poster.reduce((s, p) => s + p.byte, 0);
+  if (summa > tak) return `planen tar ${gb(summa)}, mer än taket ${gb(tak)}`;
+  return null;
+}
+
+// Svar: { poster: [{ sokvag, byte, sort }], kvar: [text], mappar }. Ändrar inget.
+export function planera(film, k, m) {
   const poster = [];
   const kvar = [];
-  const projekt = projektVag(film, m);
-  if (!enDir(projekt)) return { poster, kvar: [`${projekt} är ingen vanlig mapp, inget rörs`] };
+  const mappar = byggMappar(film, k, m);
+  if (!mappar.length) return { poster, kvar: [`ingen byggmapp hittades för ${film.id}, inget rörs`], mappar };
   const andras = rorsInte(m);
-  const listade = namnIListor(film, kontroll.fil, m);
-  if (!listade) kvar.push("listorna i _scratch gick inte att läsa, mellanstegen rörs inte");
-  const exp = path.join(projekt, "assets", "export");
-  if (!verkligKedja(projekt, "assets", "export")) kvar.push("assets/export är en länk eller junction, rörs inte");
-  else if (enDir(exp)) {
-    for (const n of fs.readdirSync(exp)) {
-      if (n === `${film.projekt}-1080p.mp4` || !n.endsWith(".mp4")) continue;
-      const p = path.join(exp, n);
-      const s = lst(p);
-      const utgar = n.startsWith("utgar-");
-      const ord = utgar ? null : arMellansteg(n, film.projekt);
-      if (!utgar && !ord) { kvar.push(`${n} är inget känt mellansteg, står kvar`); continue; }
-      if (!s.isFile()) kvar.push(`${n} är ingen vanlig fil, rörs inte`);
-      else if (s.size === kontroll.storlek) kvar.push(`${n} är lika stor som den publicerade filen, står kvar`);
-      else if (skyddad(p, andras)) kvar.push(`${n} står i rors-inte.txt, rörs inte`);
-      else if (utgar) poster.push({ sokvag: p, byte: s.size, sort: "utgar" });
-      else if (!listade) continue;
-      else if (listade.has(n)) kvar.push(`${n} står i en lista i _scratch, står kvar`);
-      else if (!(s.mtimeMs < kontroll.publicerad)) kvar.push(`${n} är nyare än publiceringen, står kvar`);
-      else {
-        const hinder = kanByggasOm(ord, projekt);
-        if (hinder) kvar.push(`${n}: ${hinder}, står kvar`);
-        else poster.push({ sokvag: p, byte: s.size, sort: "mellansteg" });
+  const rot = (p) => path.relative(m.rot, p).replace(/\\/g, "/");
+  const releaser = new Map();
+  let nyast = null;
+  for (const mapp of mappar) {
+    const cache = path.join(mapp, "cache");
+    const lista = [];
+    releaser.set(mapp, lista);
+    if (!verkligKedja(mapp, "cache") || !enDir(cache)) continue;
+    for (const n of fs.readdirSync(cache)) {
+      if (n !== "release" && !n.startsWith("release-")) continue;
+      const s = lst(path.join(cache, n));
+      if (s.isSymbolicLink()) kvar.push(`${rot(cache)}/${n} är en länk eller junction, rörs inte`);
+      else if (s.isDirectory()) {
+        const x = { namn: n, mtimeMs: senasteAndring(path.join(cache, n), Infinity) };
+        lista.push(x);
+        if (!nyast || x.mtimeMs > nyast.x.mtimeMs) nyast = { mapp, x };
       }
     }
   }
-  const cache = path.join(projekt, "cache");
-  if (!verkligKedja(projekt, "cache")) kvar.push("cache är en länk eller junction, rörs inte");
-  else if (enDir(cache)) {
-    const mappar = fs.readdirSync(cache)
-      .filter((n) => n === "release" || n.startsWith("release-"))
-      .map((n) => ({ n, s: lst(path.join(cache, n)) }));
-    for (const { n, s } of mappar) if (s.isSymbolicLink()) kvar.push(`cache/${n} är en länk eller junction, rörs inte`);
-    const val = valjReleaseMappar(mappar.filter(({ s }) => s.isDirectory() && !s.isSymbolicLink()).map(({ n, s }) => ({ namn: n, mtimeMs: s.mtimeMs })), kontroll.tagg);
+  for (const mapp of mappar) {
+    const cache = path.join(mapp, "cache");
+    if (!verkligKedja(mapp, "cache")) { kvar.push(`${rot(cache)} är en länk eller junction, rörs inte`); continue; }
+    if (!enDir(cache)) continue;
+    const utlagda = new Set((k.kopior ?? []).filter((x) => normal(path.resolve(x.mapp)) === normal(path.resolve(mapp))).map((x) => x.release));
+    const val = valjReleaseMappar(releaser.get(mapp), utlagda, k.publicerad, nyast?.mapp === mapp ? nyast.x.namn : null);
     for (const n of val.bort) {
       const p = path.join(cache, n);
-      // En mapp vars film är lika stor som den publicerade kan vara den publicerade, vad den än heter.
-      const film1 = lst(path.join(p, kontroll.namn));
-      if (film1?.size === kontroll.storlek) kvar.push(`cache/${n} har den publicerade filen, rörs inte`);
-      else if (skyddad(p, andras)) kvar.push(`cache/${n} står i rors-inte.txt, rörs inte`);
+      if (skyddad(p, andras)) kvar.push(`${rot(p)} står i rors-inte.txt, rörs inte`);
       else poster.push({ sokvag: p, byte: storlek(p), sort: "release" });
     }
-    for (const n of val.kvar) kvar.push(`cache/${n} är aktuell, nyast eller nyare, står kvar`);
-    for (const n of val.okand) kvar.push(`cache/${n} har okänd form, står kvar`);
+    for (const [n, skal] of val.kvar) kvar.push(`${rot(cache)}/${n} ${skal}, står kvar`);
+    for (const f of foreMappar(cache)) {
+      if (skyddad(f.sokvag, andras)) kvar.push(`${rot(f.sokvag)} står i rors-inte.txt, rörs inte`);
+      else if (!(senasteAndring(f.sokvag, Infinity) < k.publicerad)) kvar.push(`${rot(f.sokvag)} är ändrad efter utläggningen, står kvar`);
+      else poster.push({ sokvag: f.sokvag, byte: storlek(f.sokvag), sort: "fore" });
+    }
   }
-  return { poster, kvar };
+  return { poster, kvar, mappar };
 }
 
 // ─── Kontrollerna ─────────────────────────────────────────────────────────────────────────────────────────
 
 const nej = (skal) => ({ ok: false, skal });
 
-function lokalKopia(film, namn, storlekB, tagg, m) {
-  const projekt = projektVag(film, m);
-  const kand = [];
-  const cache = path.join(projekt, "cache");
-  if (enDir(cache)) for (const n of fs.readdirSync(cache)) if (n.startsWith("release")) kand.push(path.join(cache, n, namn));
-  const exp = path.join(projekt, "assets", "export");
-  if (enDir(exp)) for (const n of fs.readdirSync(exp)) if (n.endsWith(".mp4")) kand.push(path.join(exp, n));
-  kand.push(path.join(m.rot, "_svalj-publicering", tagg, namn));
-  return kand.some((p) => { const s = lst(p); return s?.isFile() && s.size === storlekB; });
-}
-
-// Publiceringen är kontrollerad: main, Vercel och Pages pekar på releasen, och filen stämmer i storlek.
+// Publiceringen är kontrollerad: main och live pekar på releasen, filen stämmer i storlek, och en lokal kopia
+// har samma storlek och sha256. Svaret har kopiorna, som säger vilka byggmappar som städas.
 export async function kontrollera(film, m) {
   let fil;
   try { fil = (await m.videorOrigin()).find((v) => v.id === film.id)?.fil; }
@@ -266,10 +286,12 @@ export async function kontrollera(film, m) {
   try { svar = await m.filSvar(fil); }
   catch (e) { return nej(`filen gick inte att hämta: ${e.message}`); }
   if (svar.status !== 206 || svar.total !== asset.size) return nej(`filen svarar ${svar.status} med storlek ${svar.total}, releasen säger ${asset.size}`);
-  if (!lokalKopia(film, namn, asset.size, tagg, m)) return nej(`ingen lokal fil har releasens storlek ${asset.size}`);
-  const slut = lst(path.join(projektVag(film, m), "assets", "export", `${film.projekt}-1080p.mp4`));
-  if (!slut?.isFile() || !slut.size) return nej(`slutfilen ${film.projekt}-1080p.mp4 saknas i assets/export`);
-  return { ok: true, fil, tagg, namn, storlek: asset.size, publicerad: Date.parse(rel.published_at) };
+  const digest = /^sha256:([0-9a-f]{64})$/i.exec(asset.digest ?? "")?.[1]?.toLowerCase() ?? null;
+  const k = { ok: true, fil, tagg, namn, storlek: asset.size, digest, publicerad: Date.parse(rel.published_at) };
+  k.kopior = hittaKopior(k, m);
+  const svalj = path.join(m.rot, "_svalj-publicering", tagg, namn);
+  if (!k.kopior.length && !arUtlagd(svalj, k)) return nej(`ingen lokal fil har releasens storlek ${asset.size}${digest ? " och sha256" : ""}`);
+  return k;
 }
 
 function senasteAndring(p, gans) {
@@ -305,23 +327,26 @@ function processSomNamner(ord, m) {
 }
 
 // Arbetar något annat med filmen? Svar: skälet, eller null. Går det inte att veta, räknas det som att det gör det.
-export function aktiv(film, m) {
-  const ord = normal(film.projekt);
-  const jobb = jobbSomNamner(ord, m);
-  if (jobb) return jobb;
-  const appen = path.join(m.rot, ".las", "appen");
-  if (enDir(appen)) {
-    for (const n of fs.readdirSync(appen)) {
-      let text = n;
-      try { text += fs.readFileSync(path.join(appen, n), "utf8"); } catch { /* låset släpptes */ }
-      if (normal(text).includes(ord)) return `.las/appen är taget för ${ord}`;
+// Varje byggmapp prövas för sig: viete-nyrost kan bygga fast viete-och-chiffret är stilla.
+export function aktiv(film, m, mappar = [projektVag(film, m)]) {
+  for (const mapp of mappar) {
+    const ord = normal(path.basename(mapp));
+    const jobb = jobbSomNamner(ord, m);
+    if (jobb) return jobb;
+    const appen = path.join(m.rot, ".las", "appen");
+    if (enDir(appen)) {
+      for (const n of fs.readdirSync(appen)) {
+        let text = n;
+        try { text += fs.readFileSync(path.join(appen, n), "utf8"); } catch { /* låset släpptes */ }
+        if (normal(text).includes(ord)) return `.las/appen är taget för ${ord}`;
+      }
     }
+    const proc = processSomNamner(ord, m);
+    if (proc) return proc;
+    const gans = m.nu() - STILLA_PROJEKT;
+    const senast = senasteAndring(mapp, gans);
+    if (senast >= gans) return `filer i ${path.basename(mapp)} har ändrats de senaste 15 minuterna`;
   }
-  const proc = processSomNamner(ord, m);
-  if (proc) return proc;
-  const gans = m.nu() - STILLA_PROJEKT;
-  const senast = senasteAndring(projektVag(film, m), gans);
-  if (senast >= gans) return "filer i projektet har ändrats de senaste 15 minuterna";
   return null;
 }
 
@@ -460,6 +485,30 @@ export function anmal(klon, fore, efter, m) {
 
 // ─── Ett varv för en film ─────────────────────────────────────────────────────────────────────────────────
 
+// Tar bort planens poster, eller stannar och skriver frågan i stannade.txt. Svar: { summa } eller { stannade }.
+// Med ja (kommandot skarp --ja, efter Rickards ja) gäller inte taket, men allt ska ändå ligga i en cache.
+export function stada(film, k, m, { ja = false } = {}) {
+  const plan = planera(film, k, m);
+  const stopp = granskaPlan(plan, plan.mappar, ja ? Infinity : (m.tak ?? TAK));
+  if (stopp) {
+    const summa = plan.poster.reduce((s, p) => s + p.byte, 0);
+    logga(m, film.id, `STANNADE, INGET BORTTAGET: ${stopp}. Visa planen med «node verktyg/stada-publicering.mjs torr ${film.id}», och efter Rickards ja: «node verktyg/stada-publicering.mjs skarp ${film.id} --ja»`);
+    fs.appendFileSync(path.join(m.mapp, "stannade.txt"), `${new Date(m.nu()).toLocaleString("sv-SE")}  ${film.id}  ${k.tagg}  ${gb(summa)}  ${stopp}\n`);
+    return { stannade: stopp };
+  }
+  let summa = 0;
+  for (const p of plan.poster) {
+    try {
+      radera(p.sokvag);
+      summa += p.byte;
+      logga(m, film.id, `tog bort ${path.relative(m.rot, p.sokvag).replace(/\\/g, "/")} (${gb(p.byte)})`);
+    } catch (e) { logga(m, film.id, `kunde inte ta bort ${p.sokvag}: ${e.message}`); }
+  }
+  for (const t of plan.kvar) logga(m, film.id, t);
+  logga(m, film.id, `klart för ${k.tagg}: ${gb(summa)} borttaget ur ${plan.mappar.map((d) => path.basename(d)).join(", ") || "inga byggmappar"}, assets/export orört`);
+  return { summa };
+}
+
 // Svar: en ändring av filmens post. tas bort tar posten ur kön, skal och nasta säger varför den väntar.
 export async function behandla(film, m) {
   const alder = m.nu() - film.anmald;
@@ -474,22 +523,12 @@ export async function behandla(film, m) {
       if (alder > GE_UPP_KONTROLL) { logga(m, film.id, `INGET BORTTAGET, kontrollen gick aldrig igenom: ${k.skal}`); return { bort: true }; }
       return { ...ge, ...vanta(k.skal, MINUT) };
     }
-    const a = aktiv(film, m);
+    const a = aktiv(film, m, byggMappar(film, k, m));
     if (a) {
       if (alder > GE_UPP_VANTAN) { logga(m, film.id, `INGET BORTTAGET efter ett dygn: ${a}`); return { bort: true }; }
       return { ...ge, ...vanta(a, 5 * MINUT) };
     }
-    const plan = planera(film, k, m);
-    let summa = 0;
-    for (const p of plan.poster) {
-      try {
-        radera(p.sokvag);
-        summa += p.byte;
-        logga(m, film.id, `tog bort ${path.relative(m.rot, p.sokvag).replace(/\\/g, "/")} (${gb(p.byte)})`);
-      } catch (e) { logga(m, film.id, `kunde inte ta bort ${p.sokvag}: ${e.message}`); }
-    }
-    for (const t of plan.kvar) logga(m, film.id, t);
-    logga(m, film.id, `klart för ${k.tagg}: ${gb(summa)} borttaget, ${film.projekt}-1080p.mp4 står kvar`);
+    stada(film, k, m);
     ge.filmKlar = true;
   }
   const kvarKloner = [];
@@ -583,6 +622,11 @@ export function verkligMiljo(rot = ROT) {
       if (r.kod !== 0) throw new Error(r.fel.trim().slice(0, 200));
       return JSON.parse(r.ut).videor;
     },
+    registerOrigin() {
+      const r = gh("api", "-H", "Accept: application/vnd.github.raw+json", `repos/${REPO}/contents/register.json?ref=main`);
+      if (r.kod !== 0) throw new Error(r.fel.trim().slice(0, 200));
+      return JSON.parse(r.ut);
+    },
     async videorLive(url) {
       const s = await fetch(`${url}?t=${Date.now()}`, { cache: "no-store", signal: AbortSignal.timeout(60_000) });
       if (!s.ok) throw new Error(`svarade ${s.status}`);
@@ -607,21 +651,33 @@ export function verkligMiljo(rot = ROT) {
   };
 }
 
-async function torr(id, klon, m) {
-  const film = { id, projekt: id };
+// Filmens projekt ur register.json på main, som anmälan gör. Svar: { id, projekt } eller null.
+async function filmPost(id, m) {
   const post = (await m.videorOrigin()).find((v) => v.id === id);
-  if (!post) { console.log(`${id} finns inte i videor.json på main`); return; }
+  if (!post) { console.log(`${id} finns inte i videor.json på main`); return null; }
+  const projekt = String((await m.registerOrigin()).find((v) => v.id === id)?.projekt ?? "").replace(/^\.\.\//, "");
+  if (!/^[\w.-]+$/.test(projekt) || /^(vt-|_|\.)/.test(projekt)) { console.log(`${id} har inget projekt i register.json`); return null; }
+  return { id, projekt };
+}
+
+async function torr(id, klon, m) {
+  const film = await filmPost(id, m);
+  if (!film) return;
   const k = await kontrollera(film, m);
-  console.log(`Kontrollen: ${k.ok ? `godkänd, ${k.tagg}, ${k.namn}, ${gb(k.storlek)}` : `UNDERKÄND: ${k.skal}. Inget skulle tas bort.`}`);
+  console.log(`Kontrollen: ${k.ok ? `godkänd, ${k.tagg}, ${k.namn}, ${gb(k.storlek)}${k.digest ? ", sha256 stämmer" : ""}` : `UNDERKÄND: ${k.skal}. Inget skulle tas bort.`}`);
   if (!k.ok) return;
-  console.log(`Annat arbete: ${aktiv(film, m) ?? "inget"}`);
+  console.log(`Den utlagda filen finns i: ${k.kopior.map((x) => `${path.basename(x.mapp)}/cache/${x.release}`).join(", ") || "bara _svalj-publicering"}`);
   const plan = planera(film, k, m);
+  console.log(`Byggmappar: ${plan.mappar.map((d) => path.basename(d)).join(", ")}`);
+  console.log(`Annat arbete: ${aktiv(film, m, plan.mappar) ?? "inget"}`);
   let summa = 0;
   for (const p of plan.poster) { summa += p.byte; console.log(`tas bort  ${gb(p.byte).padStart(9)}  ${path.relative(m.rot, p.sokvag).replace(/\\/g, "/")}`); }
   for (const t of plan.kvar) console.log(`kvar      ${t}`);
   const per = {};
   for (const p of plan.poster) per[p.sort] = (per[p.sort] ?? 0) + p.byte;
-  console.log(`Summa ur projektet: ${gb(summa)} (${Object.entries(per).map(([s, b]) => `${s} ${gb(b)}`).join(", ")}). ${id}-1080p.mp4 står kvar.`);
+  console.log(`Summa: ${gb(summa)} (${Object.entries(per).map(([s, b]) => `${s} ${gb(b)}`).join(", ") || "inget"}). assets/export rörs inte.`);
+  const stopp = granskaPlan(plan, plan.mappar, m.tak ?? TAK);
+  console.log(stopp ? `Skarpt skulle steget STANNA: ${stopp}.` : "Skarpt skulle steget ta bort det som står ovan.");
   if (klon) {
     const l = klonLage(klon, m);
     console.log(`Klonen ${path.basename(klon)}: ${l.ok ? `skulle tas bort (${gb(storlek(klon))})` : `står kvar: ${l.skal}`}`);
@@ -673,10 +729,10 @@ async function prov() {
     skriv(path.join(cache, "ingang", "slutbild.png"), 90);
     skriv(path.join(proj, "assets", "tal.mp3"), 60);
     aldra(proj, nu0 - dag);
-    fs.utimesSync(path.join(cache, "release-v5"), (nu0 - 9 * dag) / 1000, (nu0 - 9 * dag) / 1000);
-    fs.utimesSync(path.join(cache, "release-v11"), (nu0 - 8 * dag) / 1000, (nu0 - 8 * dag) / 1000);
-    fs.utimesSync(path.join(cache, "release-v12-fore"), (nu0 - 7 * dag) / 1000, (nu0 - 7 * dag) / 1000);
-    fs.utimesSync(path.join(cache, "release-v12"), (nu0 - 6 * dag) / 1000, (nu0 - 6 * dag) / 1000);
+    aldra(path.join(cache, "release-v5"), nu0 - 9 * dag);
+    aldra(path.join(cache, "release-v11"), nu0 - 8 * dag);
+    aldra(path.join(cache, "release-v12-fore"), nu0 - 7 * dag);
+    aldra(path.join(cache, "release-v12"), nu0 - 6 * dag);
     const m = {
       rot,
       mapp: path.join(rot, "_stadning"),
@@ -733,76 +789,105 @@ async function prov() {
   };
 
   try {
-    // 1. Rätt filer försvinner.
+    // 1. Rätt filer försvinner, och assets/export rörs inte (Rickard 2026-12-10).
     {
       const e = nyMiljo();
       const r = await behandla(e.film, e.m);
       const { exp, cache, proj } = e;
-      kolla("utgar-filerna är borta", !finns(path.join(exp, "utgar-111-film-a-1080p.mp4")) && !finns(path.join(exp, "utgar-222-film-a-1080p.mp4")));
+      kolla("utgar-filerna och mellanstegen i assets/export står kvar", finns(path.join(exp, "utgar-111-film-a-1080p.mp4")) && finns(path.join(exp, "utgar-222-film-a-1080p.mp4")) && finns(path.join(exp, "film-a-1080p-klipp.mp4")));
       kolla("slutfilen står kvar", lst(path.join(exp, "film-a-1080p.mp4"))?.size === 500);
-      kolla("mellansteg utan sina klipp i cachen står kvar", finns(path.join(exp, "film-a-1080p-klipp.mp4")));
-      kolla("äldre release-versioner är borta", !finns(path.join(cache, "release-v5")) && !finns(path.join(cache, "release-v11")) && !finns(path.join(cache, "release-v12-fore")));
-      kolla("den aktuella release-mappen står kvar", finns(path.join(cache, "release-v12", "film-a-1080p.mp4")));
-      kolla("release med annan form står kvar", finns(path.join(cache, "release-o5")) && finns(path.join(cache, "release-v11-krock.log")));
+      kolla("äldre release-mappar är borta", !finns(path.join(cache, "release-v5")) && !finns(path.join(cache, "release-v11")) && !finns(path.join(cache, "release-v12-fore")));
+      kolla("mappen med den utlagda filen står kvar", finns(path.join(cache, "release-v12", "film-a-1080p.mp4")));
+      kolla("den nyaste mappen och release-loggar står kvar", finns(path.join(cache, "release-o5")) && finns(path.join(cache, "release-v11-krock.log")));
       kolla("röst, Topaz och ingång står kvar", finns(path.join(cache, "rost", "tal-1.mp3")) && finns(path.join(cache, "topaz", "klipp.mp4")) && finns(path.join(cache, "ingang", "slutbild.png")) && finns(path.join(proj, "assets", "tal.mp3")));
       kolla("posten lämnar kön", r.bort === true);
       const l = logg(e.m);
-      kolla("loggen säger vad som togs bort och hur mycket", /tog bort film-a\/assets\/export\/utgar-111/.test(l) && /tog bort film-a\/cache\/release-v5 \(0,00 GB\)/.test(l) && /klart för film-a-v12/.test(l));
+      kolla("loggen säger vad som togs bort och hur mycket", /tog bort film-a\/cache\/release-v5 \(0,00 GB\)/.test(l) && /klart för film-a-v12/.test(l) && !/tog bort film-a\/assets/.test(l));
     }
-    // 1b. Mellanstegen.
+    // 1b. Arbetskopian: bygget lade releasen i film-a-nyrost under ett VER som inte liknar taggen.
     {
       const e = nyMiljo();
-      const g1 = (n) => path.join(e.exp, `film-a-1080p${n}`);
-      const bort = ["-klipp", "-klipp-filmiskt", "-ingang-klipp", "-ingang-klipp-ljud", "-filmiskt", "-ingang", "-ingang-o5", "-ingang-v8", "-ingang-ljud-svalj", "-ingang-topaz", "-omni", "-omni-v3-ingang-hl", "-hl9d", "-v5", "-o6a", "-pub-v6", "-test-v9", "-slutfraga", "-fonster", "-a-lagad", "-komposant"];
-      const kvar = ["-svans", "-svans-filmiskt", "-svans-klipp", "-hybrid", "-fore-svans", "-fore-fonster", "-misslyckad-svans", "-v12-master", "-release", "-film", "-musik3", "-nytt-namn"];
-      for (const n of [...bort, ...kvar]) skriv(g1(`${n}.mp4`), 200);
-      skriv(g1("-svans.json"), 5);
-      skriv(g1("-fonster.json"), 5);
-      skriv(path.join(e.exp, "film-a-1080p-kopia.txt"), 5);
-      skriv(path.join(e.proj, "cache", "ingang", "veo.mp4"), 90);
-      skriv(path.join(e.proj, "cache", "klipp", "klipp", "1-topaz.mp4"), 90);
-      skriv(path.join(e.proj, "verktyg", "filmiskt.py"), 9);
-      aldra(e.proj, nu0 - dag);
-      const r = await behandla(e.film, e.m);
-      kolla("mellanstegen som går att bygga om är borta", r.bort === true && bort.every((n) => !finns(g1(`${n}.mp4`))));
-      kolla("-svans, -fore-*, -master och okända namn står kvar", kvar.every((n) => finns(g1(`${n}.mp4`))));
-      kolla("json och annat än mp4 står kvar", finns(g1("-svans.json")) && finns(g1("-fonster.json")) && finns(path.join(e.exp, "film-a-1080p-kopia.txt")));
-      kolla("slutfilen och klippen i cachen står kvar", lst(g1(".mp4"))?.size === 500 && finns(path.join(e.proj, "cache", "ingang", "veo.mp4")) && finns(path.join(e.proj, "cache", "klipp", "klipp", "1-topaz.mp4")));
-      kolla("loggen säger att okända namn står kvar", /film-a-1080p-nytt-namn.mp4 är inget känt mellansteg/.test(logg(e.m)));
+      const ny = path.join(e.rot, "film-a-nyrost");
+      const nc = path.join(ny, "cache");
+      skriv(path.join(nc, "release-dann1", "film-a-nyrost-1080p.mp4"), 300);
+      skriv(path.join(nc, "release-hb1", "film-a-nyrost-1080p.mp4"), STORLEK);
+      skriv(path.join(nc, "release-strk1", "film-a-nyrost-1080p.mp4"), 310);
+      skriv(path.join(nc, "release-strk2", "film-a-nyrost-1080p.mp4"), 320);
+      skriv(path.join(ny, "assets", "export", "film-a-nyrost-1080p-varvD.mp4"), 330);
+      aldra(ny, nu0 - dag);
+      aldra(path.join(nc, "release-dann1"), nu0 - 5 * dag);
+      aldra(path.join(nc, "release-hb1"), nu0 - 4 * dag);
+      aldra(path.join(nc, "release-strk1"), nu0 - 3 * dag);
+      // strk2 byggdes efter utläggningen och är nyast: den står kvar, strk1 och dann1 går.
+      aldra(path.join(nc, "release-strk2"), nu0 - 30 * MINUT);
+      // Den utlagda finns bara i arbetskopian: originalets v12 har en annan fil.
+      fs.writeFileSync(path.join(e.cache, "release-v12", "film-a-1080p.mp4"), Buffer.alloc(120));
+      aldra(path.join(e.cache, "release-v12"), nu0 - 6 * dag);
+      const k = await kontrollera(e.film, e.m);
+      kolla("kontrollen hittar kopian i arbetskopian", k.ok && k.kopior.length === 1 && k.kopior[0].release === "release-hb1");
+      e.m.tid = nu0 + 16 * MINUT;
+      await behandla(e.film, e.m);
+      kolla("arbetskopian: äldre bort, den utlagda och den efter utläggningen kvar", !finns(path.join(nc, "release-dann1")) && !finns(path.join(nc, "release-strk1")) && finns(path.join(nc, "release-hb1")) && finns(path.join(nc, "release-strk2")));
+      kolla("arbetskopians assets/export orörd", finns(path.join(ny, "assets", "export", "film-a-nyrost-1080p-varvD.mp4")));
+      kolla("originalet städas också: filmens nyaste ligger i arbetskopian, så alla originalets gamla går", !finns(path.join(e.cache, "release-v5")) && !finns(path.join(e.cache, "release-o5")) && !finns(path.join(e.cache, "release-v12")) && finns(path.join(e.cache, "release-v11-krock.log")));
     }
+    // 1c. sha256: en fil med rätt storlek men annat innehåll är inte den utlagda.
     {
-      kolla("namn utan projektet är inget mellansteg", !arMellansteg("annan-1080p-ingang.mp4", "film-a") && !arMellansteg("v12-film-a-1080p-ingang.mp4", "film-a"));
-      kolla("exakt slutfilens namn är inget mellansteg", !arMellansteg("film-a-1080p.mp4", "film-a"));
-      const fall = async (namn, gor, sant) => {
-        const e = nyMiljo();
-        const f = path.join(e.exp, "film-a-1080p-ingang.mp4");
-        skriv(f, 200);
-        skriv(path.join(e.proj, "cache", "ingang", "veo.mp4"), 90);
-        aldra(e.proj, nu0 - dag);
-        gor(e, f);
-        await behandla(e.film, e.m);
-        kolla(namn, sant(finns(f), e));
-      };
-      const lista = (e, rel, innehall) => { skriv(path.join(e.rot, rel), 1); fs.writeFileSync(path.join(e.rot, rel), innehall); };
-      await fall("kontrollfilen utan hinder: mellansteget borta", () => {}, (f) => !f);
-      await fall("kontrollen fallerar: mellansteget står kvar", (e) => { e.m.release = () => null; }, (f) => f);
-      await fall("publiceringstiden saknas: mellansteget står kvar, utgar borta", (e) => { e.m.release = () => ({ draft: false, assets: [{ name: "film-a-1080p.mp4", state: "uploaded", size: STORLEK }] }); }, (f, e) => f && !finns(path.join(e.exp, "utgar-111-film-a-1080p.mp4")));
-      await fall("nyare än publiceringen, kommande omgång: står kvar", (e, f) => { fs.utimesSync(f, (nu0 - 30 * MINUT) / 1000, (nu0 - 30 * MINUT) / 1000); }, (f) => f);
-      await fall("lika stor som den publicerade: står kvar", (e, f) => { fs.writeFileSync(f, Buffer.alloc(STORLEK)); fs.utimesSync(f, (nu0 - dag) / 1000, (nu0 - dag) / 1000); }, (f) => f);
-      await fall("klippet saknas i cachen: står kvar", (e) => { fs.unlinkSync(path.join(e.proj, "cache", "ingang", "veo.mp4")); fs.utimesSync(path.join(e.proj, "cache", "ingang"), (nu0 - dag) / 1000, (nu0 - dag) / 1000); fs.utimesSync(path.join(e.proj, "cache"), (nu0 - dag) / 1000, (nu0 - dag) / 1000); }, (f) => f);
-      await fall("publicerat.json pekar på filen: står kvar", (e) => { lista(e, "_scratch/slutfragan/publicerat.json", JSON.stringify({ "film-a": { url: FIL, lokal: "film-a/assets/export/film-a-1080p-ingang.mp4" } })); }, (f) => f);
-      await fall("publicerat.json gäller en äldre version: skyddar inte", (e) => { lista(e, "_scratch/slutfragan/publicerat.json", JSON.stringify({ "film-a": { url: "gammal", lokal: "film-a/assets/export/film-a-1080p-ingang.mp4" } })); }, (f) => !f);
-      await fall("karta.json har filen som källa: står kvar", (e) => { lista(e, "_scratch/hack-utlagda/karta.json", JSON.stringify([{ id: "film-a", fil: FIL, kalla: "E:/x/film-a-1080p-ingang.mp4" }])); }, (f) => f);
-      await fall("en lista går inte att läsa: mellansteget står kvar, utgar borta", (e) => { lista(e, "_scratch/hack-utlagda/karta.json", "{trasig"); }, (f, e) => f && !finns(path.join(e.exp, "utgar-111-film-a-1080p.mp4")));
-      await fall("rors-inte.txt: filer och mappar som någon annan flyttar rörs inte", (e, f) => { skriv(path.join(e.m.mapp, "rors-inte.txt"), 1); fs.writeFileSync(path.join(e.m.mapp, "rors-inte.txt"), `${f}\r\n${path.join(e.exp, "utgar-111-film-a-1080p.mp4")}\n${path.join(e.cache, "release-v5")}\n`); }, (f, e) => f && finns(path.join(e.exp, "utgar-111-film-a-1080p.mp4")) && finns(path.join(e.cache, "release-v5")) && !finns(path.join(e.exp, "utgar-222-film-a-1080p.mp4")));
+      const e = nyMiljo();
+      const fil = path.join(e.cache, "release-v12", "film-a-1080p.mp4");
+      const ratt = sha256(fil);
+      fs.writeFileSync(fil, Buffer.alloc(STORLEK, 1));
+      aldra(path.join(e.cache, "release-v12"), nu0 - 6 * dag);
+      e.m.release = () => ({ draft: false, published_at: new Date(nu0 - TIMME).toISOString(), assets: [{ name: "film-a-1080p.mp4", state: "uploaded", size: STORLEK, digest: `sha256:${ratt}` }] });
+      const r = await behandla(e.film, e.m);
+      kolla("fel sha256: kontrollen underkänd, inget borttaget", inget(e) && !r.bort && /sha256/.test(r.skal));
+      fs.writeFileSync(fil, Buffer.alloc(STORLEK));
+      aldra(path.join(e.cache, "release-v12"), nu0 - 6 * dag);
+      const r2 = await behandla(e.film, e.m);
+      kolla("rätt sha256: städas", r2.bort === true && !inget(e) && finns(fil));
+    }
+    // 1d. Reservkopior med «fore» i namnet.
+    {
+      const e = nyMiljo();
+      const c = (r) => path.join(e.cache, ...r.split("/"));
+      const bort = ["laga/fore-2026-12-04T07-58-16-082Z", "laga/fore-slutfragan", "klippmeningar/fore-2026-12-03T23-58-38-841Z", "varv/ut.fore-omg34", "figurlagen-omg3/lager-fore", "laga/gamla-fore932", "historieliv/fore"];
+      const kvar = ["varvD/ram-fore", "klipp/gransk-fore-topaz", "klipp/blak-fore-dintur", "ingang/veo-fore", "delbygge/x-fore", "laga/forest", "laga/fore-ny"];
+      for (const r of [...bort, ...kvar]) skriv(path.join(c(r), "tal.mp3"), 40);
+      skriv(path.join(e.cache, "tal-fore-svalj.mp3"), 40);
+      skriv(path.join(e.cache, "berattelse.tsx.fore-takt"), 40);
+      aldra(e.proj, nu0 - dag);
+      aldra(c("laga/fore-ny"), nu0 - 10 * MINUT);
+      e.m.tid = nu0 + 16 * MINUT;
+      await behandla(e.film, e.m);
+      kolla("reservkopiorna är borta", bort.every((r) => !finns(c(r))));
+      kolla("klipp, ingang, varvD, delbygge, andra namn och nyare reservkopior står kvar", kvar.every((r) => finns(c(r))));
+      kolla("reservkopior som är filer står kvar", finns(path.join(e.cache, "tal-fore-svalj.mp3")) && finns(path.join(e.cache, "berattelse.tsx.fore-takt")));
+      kolla("loggen säger att den nyare står kvar", /laga\/fore-ny är ändrad efter utläggningen/.test(logg(e.m)));
+    }
+    // 1e. Taket och sökvägar utanför cachen: stannar, inget borttaget, frågan i stannade.txt.
+    {
+      const e = nyMiljo();
+      e.m.tak = 100;
+      const r = await behandla(e.film, e.m);
+      kolla("över taket: inget borttaget, posten lämnar kön", inget(e) && r.bort === true && /STANNADE, INGET BORTTAGET: planen tar/.test(logg(e.m)));
+      kolla("över taket: frågan står i stannade.txt", /film-a\s+film-a-v12/.test(fs.readFileSync(path.join(e.m.mapp, "stannade.txt"), "utf8")));
+      const k = await kontrollera(e.film, e.m);
+      const ja = stada(e.film, k, e.m, { ja: true });
+      kolla("efter ja tas det bort trots taket", !ja.stannade && !inget(e));
+      const plan = { poster: [{ sokvag: path.join(e.proj, "assets", "export", "utgar-111-film-a-1080p.mp4"), byte: 1 }] };
+      kolla("en sökväg utanför cachen stannar planen, också med ja", /utanför byggmapparnas cache/.test(granskaPlan(plan, [e.proj], Infinity) ?? ""));
+      kolla("en sökväg i en annan mapps cache stannar planen", /utanför/.test(granskaPlan({ poster: [{ sokvag: path.join(e.rot, "annan", "cache", "release-v1"), byte: 1 }] }, [e.proj]) ?? ""));
+      kolla("planen i cachen under taket går igenom", granskaPlan({ poster: [{ sokvag: path.join(e.cache, "release-v5"), byte: 1 }] }, [e.proj]) === null);
     }
     // 2. Valet av release-mappar.
     {
       const mapp = (namn, d) => ({ namn, mtimeMs: d });
-      const v = valjReleaseMappar([mapp("release-v5", 1), mapp("release-v12", 5), mapp("release-v13", 9), mapp("release-v14", 8), mapp("release", 1)], TAGG);
-      kolla("opublicerad nyare version står kvar", v.bort.join() === "release-v5" && v.kvar.includes("release-v13") && v.kvar.includes("release-v14"));
-      kolla("tagg utan version rör inget", valjReleaseMappar([mapp("release-v1", 1)], "film-a").bort.length === 0);
-      kolla("den nyaste äldre mappen står kvar", valjReleaseMappar([mapp("release-v11", 9), mapp("release-v12", 5)], TAGG).bort.length === 0);
+      const v = valjReleaseMappar([mapp("release-v5", 1), mapp("release-hb1", 5), mapp("release-v13", 9), mapp("release-v14", 8), mapp("release", 1)], new Set(["release-hb1"]), 10);
+      kolla("utlagd och nyast står kvar, resten bort", v.bort.sort().join() === "release,release-v14,release-v5" && v.kvar.map((x) => x[0]).sort().join() === "release-hb1,release-v13");
+      const v2 = valjReleaseMappar([mapp("release-v1", 1), mapp("release-v2", 20), mapp("release-v3", 30)], new Set(), 10);
+      kolla("utan utlagd kopia här: nyast och nyare än utläggningen står kvar", v2.bort.join() === "release-v1" && v2.kvar.length === 2);
+      kolla("okänd utläggningstid: inget tas bort", valjReleaseMappar([mapp("release-v1", 1), mapp("release-v2", 2)], new Set(), NaN).bort.length === 0);
+      kolla("namnen på reservkopior", arForeNamn("fore-2026") && arForeNamn("ut.fore-omg34") && arForeNamn("gamla-fore932") && arForeNamn("ram-fore") && !arForeNamn("forest") && !arForeNamn("before") && !arForeNamn("foreskrift"));
     }
     // 3. Fallerar kontrollen tas inget bort.
     const fallera = [
@@ -827,9 +912,9 @@ async function prov() {
     }
     {
       const e = nyMiljo();
-      fs.unlinkSync(path.join(e.exp, "film-a-1080p.mp4"));
+      fs.unlinkSync(path.join(e.cache, "release-v12", "film-a-1080p.mp4"));
       const r = await behandla(e.film, e.m);
-      kolla("slutfilen saknas: inget borttaget", inget(e) && !r.bort);
+      kolla("ingen lokal kopia av den utlagda filen: inget borttaget", inget(e) && !r.bort && /ingen lokal fil/.test(r.skal));
     }
     {
       const e = nyMiljo();
@@ -846,9 +931,9 @@ async function prov() {
       skriv(path.join(e.exp, "utgar-333-film-a-1080p.mp4"), STORLEK);
       skriv(path.join(e.cache, "release-v9", "film-a-1080p.mp4"), STORLEK);
       aldra(e.proj, nu0 - dag);
-      fs.utimesSync(path.join(e.cache, "release-v9"), (nu0 - 9 * dag) / 1000, (nu0 - 9 * dag) / 1000);
+      aldra(path.join(e.cache, "release-v9"), nu0 - 9 * dag);
       await behandla(e.film, e.m);
-      kolla("den publicerade filens kopia står kvar under annat namn", finns(path.join(e.exp, "utgar-333-film-a-1080p.mp4")) && finns(path.join(e.cache, "release-v9")));
+      kolla("den publicerade filens kopia står kvar under annat namn", finns(path.join(e.exp, "utgar-333-film-a-1080p.mp4")) && finns(path.join(e.cache, "release-v9")) && !finns(path.join(e.cache, "release-v5")));
     }
     // 5. Junctions följs aldrig.
     {
@@ -858,8 +943,8 @@ async function prov() {
       junction(path.join(e.cache, "release-v5", "lank"), mal);
       junction(path.join(e.cache, "release-v3"), mal);
       aldra(e.proj, nu0 - dag);
-      fs.utimesSync(path.join(e.cache, "release-v5"), (nu0 - 9 * dag) / 1000, (nu0 - 9 * dag) / 1000);
-      fs.utimesSync(path.join(e.cache, "release-v12"), (nu0 - 6 * dag) / 1000, (nu0 - 6 * dag) / 1000);
+      aldra(path.join(e.cache, "release-v5"), nu0 - 9 * dag);
+      aldra(path.join(e.cache, "release-v12"), nu0 - 6 * dag);
       kolla("Node ser junctionen som en länk", lst(path.join(e.cache, "release-v3")).isSymbolicLink());
       await behandla(e.film, e.m);
       kolla("junction i en borttagen mapp: mappen borta, målet orört", !finns(path.join(e.cache, "release-v5")) && lst(path.join(mal, "original.mp4"))?.size === 42);
@@ -1062,13 +1147,22 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (argv[0] === "--prov") await prov();
   else if (argv[0] === "torr") await torr(argv[1], flagga("klon"), m);
   else if (argv[0] === "sopa") await sopa(m);
-  else if (argv[0] === "anmal") {
+  else if (argv[0] === "skarp" && argv.includes("--ja")) {
+    // Bara efter Rickards ja på en plan som stannade vid taket. Samma kontroller som i kön, utan taket.
+    const film = await filmPost(argv[1], m);
+    const k = film && await kontrollera(film, m);
+    if (!k?.ok) { console.log(`Inget borttaget: ${k?.skal ?? "filmen hittades inte"}`); process.exit(1); }
+    const a = aktiv(film, m, byggMappar(film, k, m));
+    if (a) { console.log(`Inget borttaget: ${a}`); process.exit(1); }
+    const r = stada(film, k, m, { ja: true });
+    console.log(r.stannade ? `Inget borttaget: ${r.stannade}` : `${gb(r.summa)} borttaget, se _stadning/stadning.log`);
+  } else if (argv[0] === "anmal") {
     try {
       const antal = anmal(path.resolve(flagga("klon")).replace(/\\/g, "/"), flagga("fore"), flagga("efter"), m);
       if (antal || lasKo(m).filmer.length) await sopa(m);
     } catch (e) { logga(m, "-", `anmälan föll: ${e.message}`); }
   } else {
-    console.log("Kommandon: torr <film-id> [--klon <klon>] · sopa · --prov");
+    console.log("Kommandon: torr <film-id> [--klon <klon>] · skarp <film-id> --ja · sopa · --prov");
     process.exit(1);
   }
 }
