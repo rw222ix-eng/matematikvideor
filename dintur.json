@@ -5730,5 +5730,112 @@
       "Volymen av en kon är basytan gånger höjden delat med tre. 12 m² · 3 m = 36 m³.",
       "36 m³ / 3 = 12 m³. Det finns 12 m³ luft i kåtan."
     ]
+  },
+  "ba1a-06-areaskala": {
+    "notisFran": "Nu får du tre frågor",
+    "fraga": "Ett fönster och en pelare i Gaudís modell av kyrkan. Du får tre frågor.",
+    "passFraga": "Skalan för ytor och volymskalan. Du får tre frågor.",
+    "slut": [
+      "Först: En modell av kyrkan är gjord i skala ett till tio. Ett fönster i modellen är fyra kvadratdecimeter. Hur många kvadratdecimeter är fönstret i kyrkan?",
+      "Sen: En bit av en pelare är fem kubikdecimeter i samma modell. Hur många kubikmeter sten är biten i kyrkan?",
+      "Sist: En annan modell är gjord i skala ett till fem. Hur många gånger större blir en yta i kyrkan?"
+    ],
+    "figur": {
+      "vy": [
+        1920,
+        1080
+      ],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Gaudís gipsmodell av kyrkan. Bredvid står skalan 1 : 10, fönstret 4 dm² och pelarbiten 5 dm³, och längre ner skalan 1 : 5.",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: En modell av kyrkan är gjord i skala ett till tio. Ett fönster i modellen är fyra kvadratdecimeter. Hur många kvadratdecimeter är fönstret i kyrkan?",
+        "typ": "tal",
+        "svar": 400,
+        "tolerans": 0.01,
+        "enhet": "dm²",
+        "exempel": "t.ex. 250",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "40",
+            "text": "Du har multiplicerat med längdskalan, 10. En yta blir 10 · 10 = 100 gånger större."
+          },
+          {
+            "svar": "4000",
+            "text": "Du har multiplicerat med 1 000, som för volym. En yta blir 10 · 10 = 100 gånger större."
+          },
+          {
+            "svar": "4",
+            "text": "4 dm² i modellen är 4 m² i kyrkan. Frågan vill ha svaret i kvadratdecimeter."
+          }
+        ],
+        "ledtrad": {
+          "fras": "skalan för ytor är längdskalan i kvadrat",
+          "text": "Skalan för ytor (areaskala) = 10 · 10 = 100. Sedan 4 dm² · 100."
+        }
+      },
+      {
+        "fraga": "Sen: En bit av en pelare är fem kubikdecimeter i samma modell. Hur många kubikmeter sten är biten i kyrkan?",
+        "typ": "tal",
+        "svar": 5,
+        "tolerans": 0.01,
+        "enhet": "m³",
+        "exempel": "t.ex. 8",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "5000",
+            "text": "5 000 dm³ stämmer. Gör om till kubikmeter: dela med 1 000."
+          },
+          {
+            "svar": "0.5",
+            "text": "Du har multiplicerat med 100, som för en yta. Volymen blir 10 · 10 · 10 = 1 000 gånger större."
+          },
+          {
+            "svar": "0.05",
+            "text": "Du har multiplicerat med 10. Volymen blir 10 · 10 · 10 = 1 000 gånger större."
+          }
+        ],
+        "ledtrad": {
+          "fras": "volymskalan är längdskalan upphöjt till tre",
+          "text": "Volymskala = 10 · 10 · 10 = 1 000. 5 dm³ · 1 000 = 5 000 dm³. Sedan 5 000 dm³ / 1 000 = ? m³."
+        }
+      },
+      {
+        "fraga": "Sist: En annan modell är gjord i skala ett till fem. Hur många gånger större blir en yta i kyrkan?",
+        "typ": "tal",
+        "svar": 25,
+        "tolerans": 0.01,
+        "enhet": "gånger",
+        "exempel": "t.ex. 16",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "5",
+            "text": "5 är längdskalan. En yta blir större både på längden och på bredden: 5 · 5."
+          },
+          {
+            "svar": "10",
+            "text": "Du har tagit 5 + 5 eller 5 · 2. I kvadrat betyder gånger sig själv: 5 · 5."
+          },
+          {
+            "svar": "125",
+            "text": "125 = 5 · 5 · 5 är volymskalan. För en yta tar du 5 · 5."
+          },
+          {
+            "svar": "100",
+            "text": "100 gäller skala 1 : 10. Här är längdskalan 1 : 5, så ytan blir 5 · 5 gånger större."
+          }
+        ],
+        "ledtrad": {
+          "fras": "skalan för ytor är längdskalan i kvadrat",
+          "text": "Längdskalan är 5. Skalan för ytor = 5 · 5."
+        }
+      }
+    ]
   }
 }
