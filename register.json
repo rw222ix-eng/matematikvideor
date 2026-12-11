@@ -900,7 +900,9 @@
     "titel": "Glaisher och ballongen",
     "ar": 1862,
     "kurs": "Matematik 1c",
-    "bokkapitel": { "Matematik 1c": 4 },
+    "kurser": ["Matematik 1c", "Matematik 2a"],
+    "bokkapitel": { "Matematik 1c": 4, "Matematik 2a": 3 },
+    "ocksa": { "ma2a": 8.9 },
     "moment": "Funktioner, definitions- och värdemängd",
     "kortnamn": "Funktioner",
     "bygger": ["harrison-och-longituden"],
@@ -1064,7 +1066,9 @@
     "serie": "ma2c",
     "del": 1,
     "kurs": "Matematik 2c",
-    "bokkapitel": { "Matematik 2c": 3 },
+    "kurser": ["Matematik 1c", "Matematik 2c"],
+    "bokkapitel": { "Matematik 1c": 4, "Matematik 2c": 3 },
+    "ocksa": { "ma1c": 4.6 },
     "moment": "Lösa ekvationer grafiskt",
     "kortnamn": "Lösa ekvationer grafiskt",
     "bygger": ["ma1c-k4-02-linjara-samband", "ma1c-k4-05-exponentialfunktioner"],
@@ -1269,11 +1273,13 @@
     "del": 12,
     "kurs": "Matematik 2a",
     "kurser": [
+      "Matematik 1c",
       "Matematik 2a",
       "Matematik 2c"
     ],
-    "bokkapitel": { "Matematik 2a": 3, "Matematik 2c": 3 },
+    "bokkapitel": { "Matematik 1c": 1, "Matematik 2a": 3, "Matematik 2c": 3 },
     "ocksa": {
+      "ma1c": 1,
       "ma2c": 12
     },
     "moment": "Potensreglerna med bokstäver",
@@ -2050,10 +2056,15 @@
     "projekt": "../ma2c-03-kvadratkomplettering",
     "omslag": "../ma2c-03-kvadratkomplettering/assets/omslag/omslag.png",
     "kurser": [
+      "Matematik 2a",
       "Matematik 2c"
     ],
     "bokkapitel": {
+      "Matematik 2a": 1,
       "Matematik 2c": 2
+    },
+    "ocksa": {
+      "ma2a": 3.9
     },
     "youtube": "",
     "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2c-03-kvadratkomplettering-v7/ma2c-03-kvadratkomplettering-1080p.mp4"

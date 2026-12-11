@@ -2322,7 +2322,10 @@
     if (!v.serie || !SERIER[v.serie]) v.serie = serieNamnen.find((namn) => v.id.startsWith(`${namn}-`)) || null;
     if (v.serie && !Number.isFinite(v.del)) { const m = v.id.slice(v.serie.length + 1).match(/^(\d+)-/) || v.titel.match(/(\d+)\s*[–-]/); v.del = m ? Number(m[1]) : null; }
   }
-  const berattelser = videor.filter((v) => !v.serie);
+  // Matematik 1c är berättelserna, plus filmer ur en kurshylla med "ocksa": { "ma1c": plats } (Rickard 2026-12-11,
+  // «Filmer i fler flikar»: Stifels tabell och Malthus och maten står också under Ma 1c). Linan står i årtalsordning.
+  const berattelser = videor.filter((v) => !v.serie || (v.ocksa && Number.isFinite(v.ocksa.ma1c)))
+    .sort((a, b) => (a.ar ?? Infinity) - (b.ar ?? Infinity));
   const iSerie = (namn) => videor.filter((v) => v.serie === namn).sort((a, b) => (a.del ?? 99) - (b.del ?? 99));
   const formelblad = iSerie("formelbladet");
   // Flikarna: berättelserna, och en flik per serie som har minst en film.
@@ -4876,7 +4879,7 @@
     // rubrik. Tillbaka leder till fliken filmen hör till, eller till Ma 2a om eleven kom därifrån
     // till en film som också ligger där (Kepler).
     const serie = v.serie ? SERIER[v.serie] : null;
-    const hyllansFilmer = hylla === PROV ? provKlass() && provFilmer(nastaProv(provKlass())) : hylla !== "berattelser" && hyllaFilmer(hylla);
+    const hyllansFilmer = hylla === PROV ? provKlass() && provFilmer(nastaProv(provKlass())) : hylla === "berattelser" ? berattelser : hyllaFilmer(hylla);
     const hem = hyllansFilmer && hyllansFilmer.some((x) => x.id === v.id) ? hylla : v.serie || "berattelser";
     $("f-kurs").textContent = kursserie(v) ? `${v.ar ? `${arText(v.ar)} · ` : ""}${kurserLang(v)} · ${v.moment}`
       : serie ? `${serieNamn(v.serie)} · Del ${v.del ?? "–"} av ${antalDelar(v.serie)} · ${kursNamn(v.kurs)}${serieMoment(v) ? ` · ${serieMoment(v)}` : ""}`
