@@ -1,5 +1,5 @@
 {
-  "om": "Fliken Inför provet (Rickard 2026-10-18). Klassernas prov ur grovplaneringarna i Drive, lästa 2026-10-18 och avstämda mot Transkribera. Bara klassnamn, datum, kapitel och filmer, ingen elevdata. Filmerna står i bokens ordning, formelbladets delar sist. Ett id som inte finns i videor.json hoppas över. Fältet auto tar med nya filmer av sig själv när de publiceras: ma1c-k4 är alla filmer vars id börjar med ma1c-k4-, ma2a-09..13 är Ma 2a-filmerna 09 till 13. En ny film hamnar bland sitt kapitels filmer i nummerordning. Fältet utom är filmer som inte ska med fast regeln träffar dem. Kontroll: node verktyg/provtest.mjs.",
+  "om": "Fliken Inför provet (Rickard 2026-10-18). Klassernas prov ur grovplaneringarna i Drive, lästa 2026-10-18 och avstämda mot Transkribera. Bara klassnamn, datum, kapitel och filmer, ingen elevdata. Filmerna står i bokens ordning, formelbladets delar sist. Ett id som inte finns i videor.json hoppas över. Fältet auto tar med nya filmer av sig själv när de publiceras: ma1c-k4 är alla filmer vars id börjar med ma1c-k4-, ma2a-09..13 är Ma 2a-filmerna 09 till 13. En ny film hamnar bland sitt kapitels filmer i nummerordning. Fältet utom är filmer som inte ska med fast regeln träffar dem. BA26B (Matematik 1a, byggklassen) lades till 2026-12-11 ur grovplaneringen och plan.py. Byggfilmerna (ba1a-) kommer med av sig själva i prov 3 och nationella provet. Där det inte finns någon byggfilm än står Ma 1c-filmen om samma sak, som IndA har Ma 1c-filmer. Kontroll: node verktyg/provtest.mjs.",
   "klasser": [
     {
       "namn": "NA26F",
@@ -56,6 +56,23 @@
           "filmer": ["formelbladet-ma2-6-statistik", "formelbladet-5-pythagoras-trigonometri-vektorer"] },
         { "datum": "2027-05-19", "namn": "Nationellt prov", "kurs": "Matematik 2a", "kapitel": "Hela kursen", "innehall": "Allt i kursen", "auto": ["ma2a-01..19"],
           "filmer": ["ma2a-01-kvadreringsreglerna", "ma2a-02-faktorisera", "ma2a-03-x2-och-nollprodukt", "ma2a-03b-nollproduktmetoden", "ma2a-04-pq-formeln", "ma1c-k4-02-linjara-samband", "ma1c-k4-03-rata-linjens-ekvation", "ma2a-07-ekvationssystem-grafiskt", "ma2a-08-substitution-och-addition", "kepler-och-planeterna", "delos-och-altaret", "ma1c-k4-04-potensfunktioner", "ma1c-k4-05-exponentialfunktioner", "formelbladet-ma2-1-algebra", "formelbladet-ma2-2-andragradsfunktionen", "formelbladet-ma2-6-statistik", "formelbladet-5-pythagoras-trigonometri-vektorer"] }
+      ]
+    },
+    {
+      "namn": "BA26B",
+      "prov": [
+        { "datum": "2026-10-07", "namn": "Prov 1", "kurs": "Matematik 1a", "kapitel": "Kapitel 1", "innehall": "Tal, procent och enheter",
+          "filmer": ["ba1a-01-enhetsomvandlingar", "formelbladet-1-prefix-och-potenser"] },
+        { "datum": "2026-12-01", "namn": "Prov 2", "kurs": "Matematik 1a", "kapitel": "Kapitel 2", "innehall": "Uttryck, formler och ekvationer",
+          "filmer": ["viete-och-chiffret", "ma1c-k2-01-linjara-ekvationer", "ma1c-k2-02-formler-och-modeller", "galilei-och-rannan"] },
+        { "datum": "2027-02-04", "namn": "Prov 3", "kurs": "Matematik 1a", "kapitel": "Kapitel 5", "innehall": "Area, volym, skala, vinklar, Pythagoras sats och trigonometri", "auto": ["ba1a-01..99"],
+          "filmer": ["ba1a-01-enhetsomvandlingar", "ba1a-04-area-och-volym", "ba1a-05-volym", "ba1a-02-skala", "ba1a-03-likformighet", "formelbladet-3-plan-geometri", "formelbladet-4-rymdgeometri-och-skala", "formelbladet-5-pythagoras-trigonometri-vektorer"] },
+        { "datum": "2027-03-25", "namn": "Prov 4", "kurs": "Matematik 1a", "kapitel": "Kapitel 3", "innehall": "Funktioner, förändringsfaktor och modeller",
+          "filmer": ["ma1c-k4-02-linjara-samband", "ma1c-k3-01-forandringsfaktor", "ma1c-k4-05-exponentialfunktioner", "formelbladet-2-funktioner"] },
+        { "datum": "2027-05-20", "namn": "Nationellt prov", "kurs": "Matematik 1a", "kapitel": "Hela kursen", "innehall": "Allt i kursen", "auto": ["ba1a-01..99"],
+          "filmer": ["ba1a-01-enhetsomvandlingar", "viete-och-chiffret", "ma1c-k2-01-linjara-ekvationer", "ma1c-k2-02-formler-och-modeller", "galilei-och-rannan", "ma1c-k4-02-linjara-samband", "ma1c-k3-01-forandringsfaktor", "ma1c-k4-05-exponentialfunktioner", "ma1c-k3-03-sannolikhet-i-flera-steg", "ma1c-k3-04-beroende-och-komplementhandelse", "ma1c-k3-02-lan-ranta-amortering", "ma1c-k5-02-korrelation-och-kausalitet", "ba1a-04-area-och-volym", "ba1a-05-volym", "ba1a-02-skala", "ba1a-03-likformighet", "formelbladet-1-prefix-och-potenser", "formelbladet-2-funktioner", "formelbladet-3-plan-geometri", "formelbladet-4-rymdgeometri-och-skala", "formelbladet-5-pythagoras-trigonometri-vektorer"] },
+        { "datum": "2027-05-27", "namn": "Prov 5", "kurs": "Matematik 1a", "kapitel": "Kapitel 4", "innehall": "Sannolikhet, statistik och ränta",
+          "filmer": ["ma1c-k3-03-sannolikhet-i-flera-steg", "ma1c-k3-04-beroende-och-komplementhandelse", "ma1c-k3-02-lan-ranta-amortering", "ma1c-k5-02-korrelation-och-kausalitet"] }
       ]
     }
   ]
