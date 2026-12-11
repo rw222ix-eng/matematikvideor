@@ -5345,5 +5345,81 @@
       "En kubikmeter är tusen kubikdecimeter, och en kubikdecimeter är en liter. Så en kubikmeter är tusen liter.",
       "20 000 · 1 000 = 20 000 000. Det är tjugo miljoner liter."
     ]
+  },
+  "ba1a-02-skala": {
+    "notisFran": "Nu får du två frågor",
+    "fraga": "Gyllene salen i Stockholms stadshus på en ritning i skala ett till tvåhundra. Du får två frågor.",
+    "passFraga": "En sal på en ritning i skala 1:200. Du får två frågor.",
+    "slut": [
+      "Först: På en ritning i skala 1 : 200 är Gyllene salen 22 centimeter lång. Hur många meter lång är salen i verkligheten?",
+      "Sen: Gyllene salen är 14 meter bred. Hur många centimeter bred blir den på ritningen?"
+    ],
+    "figur": {
+      "vy": [1920, 1080],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Gyllene salen med guldväggar och två besökare längst bort. Över salens bortre vägg står 14 m och ? cm.",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: På en ritning i skala 1 : 200 är Gyllene salen 22 centimeter lång. Hur många meter lång är salen i verkligheten?",
+        "typ": "tal",
+        "svar": 44,
+        "tolerans": 0.5,
+        "enhet": "m",
+        "exempel": "t.ex. 50",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "4400",
+            "text": "4 400 är centimeter. Gör om till meter: delat med tio två gånger."
+          },
+          {
+            "svar": "440",
+            "text": "440 är decimeter, ett steg. Från centimeter till meter är det två steg."
+          },
+          {
+            "svar": "0.11",
+            "text": "Du har delat med 200. Från ritningen till verkligheten blir talet större: multiplicera med 200."
+          }
+        ]
+      },
+      {
+        "fraga": "Sen: Gyllene salen är 14 meter bred. Hur många centimeter bred blir den på ritningen?",
+        "typ": "tal",
+        "svar": 7,
+        "tolerans": 0.5,
+        "enhet": "cm",
+        "exempel": "t.ex. 11",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "1400",
+            "text": "1 400 cm är salens bredd i verkligheten. Dela med 200 för att få den på ritningen."
+          },
+          {
+            "svar": "0.07",
+            "text": "Du har delat 14 meter med 200 och fått meter. Gör först om 14 meter till centimeter."
+          },
+          {
+            "svar": "2800",
+            "text": "Du har multiplicerat med 200. Ritningen är mindre än verkligheten, så dela med 200."
+          }
+        ]
+      }
+    ],
+    "ledtrad": {
+      "fras": "Så från ritningen till verkligheten multiplicerar vi med tvåhundra",
+      "text": "Först: gör som med Blå hallen i filmen. Gånger tvåhundra, och sedan från centimeter till meter, delat med tio två gånger. Sen: gör som med tornet. Gör först om meter till centimeter, och dela sedan med tvåhundra."
+    },
+    "losning": [
+      "Från ritningen till verkligheten multiplicerar vi med tvåhundra. 22 · 200 = 4 400, så salen är 4 400 cm lång.",
+      "Från centimeter till meter är det två steg, så delat med tio två gånger. 4 400 / 10 = 440, och 440 / 10 = 44.",
+      "Gyllene salen är 44 m lång.",
+      "På ritningen mäter vi i centimeter. Från meter till centimeter är det två steg: 14 · 10 = 140, och 140 · 10 = 1 400.",
+      "Ritningen är tvåhundra gånger mindre, så vi delar med tvåhundra. 1 400 / 200 = 7.",
+      "Salen är 7 cm bred på ritningen."
+    ]
   }
 }
