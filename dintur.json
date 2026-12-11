@@ -5526,5 +5526,209 @@
       "Bitarna är likformiga, så bredden blir också fyra gånger större. 1 · 4 = 4.",
       "Biten på statyn är 4 m bred."
     ]
+  },
+  "ba1a-04-area-och-volym": {
+    "notisFran": "Nu får du tre frågor",
+    "fraga": "Golvet i en svit och en kåta i Jukkasjärvi. Du får tre frågor.",
+    "passFraga": "Ett golv, en triangel och en cirkel. Du får tre frågor.",
+    "slut": [
+      "Först: Golvet i en svit är 5 meter långt och 3 meter brett. Hur stor yta har golvet?",
+      "Sen: En kåta sedd från sidan är en triangel. Basen är 6 meter och höjden är 5 meter. Hur stor yta har triangeln?",
+      "Sist: Golvet i en kåta är en cirkel med radien 3 meter. Hur stor yta har golvet? Räkna med att pi är 3,14."
+    ],
+    "figur": {
+      "vy": [
+        1920,
+        1080
+      ],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Två kåtor på snön vid älven, med elden inne i den stora. Uppe till vänster står 1) 5 m, 3 m → ? m², 2) b = 6 m, h = 5 m → ? m², 3) r = 3 m → ? m² och π ≈ 3,14, och bredvid en rektangel, en triangel och en cirkel med radien utritad.",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: Golvet i en svit är 5 meter långt och 3 meter brett. Hur stor yta har golvet?",
+        "typ": "tal",
+        "svar": 15,
+        "tolerans": 0.01,
+        "enhet": "m²",
+        "exempel": "t.ex. 20",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "8",
+            "text": "8 får du när du lägger ihop 5 och 3. Ytan får du när du tar längden gånger bredden."
+          },
+          {
+            "svar": "16",
+            "text": "16 är hela vägen runt golvet. Ytan är rutorna på golvet: längden gånger bredden."
+          }
+        ]
+      },
+      {
+        "fraga": "Sen: En kåta sedd från sidan är en triangel. Basen är 6 meter och höjden är 5 meter. Hur stor yta har triangeln?",
+        "typ": "tal",
+        "svar": 15,
+        "tolerans": 0.01,
+        "enhet": "m²",
+        "exempel": "t.ex. 10",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "30",
+            "text": "30 m² är hela rektangeln runt triangeln. Triangeln är hälften, så dela med 2."
+          },
+          {
+            "svar": "11",
+            "text": "Du har lagt ihop måtten. Ytan är basen gånger höjden, delat med 2."
+          },
+          {
+            "svar": "5.5",
+            "text": "Du har lagt ihop måtten och delat med 2. Multiplicera basen med höjden först."
+          }
+        ]
+      },
+      {
+        "fraga": "Sist: Golvet i en kåta är en cirkel med radien 3 meter. Hur stor yta har golvet? Räkna med att pi är 3,14.",
+        "typ": "tal",
+        "svar": 28.26,
+        "tolerans": 0.15,
+        "enhet": "m²",
+        "exempel": "t.ex. 12,6",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "9.42",
+            "text": "Du har tagit pi gånger radien. Ta först r i kvadrat, 3 m · 3 m = 9 m², och sedan pi gånger det."
+          },
+          {
+            "svar": "18.84",
+            "text": "Du har tagit pi gånger 6. r i kvadrat är r gånger r, alltså 3 · 3 = 9, inte 3 · 2."
+          },
+          {
+            "svar": "113.04",
+            "text": "Du har använt 6 m. Radien är från mitten till kanten, alltså 3 m."
+          }
+        ]
+      }
+    ],
+    "ledtrad": {
+      "fras": "Ytan får vi när vi tar längden gånger bredden",
+      "text": "Först: gör som med sviten i filmen, längden gånger bredden. Sen: gör som med kåtan. Basen gånger höjden, och sedan delat med två. Sist: gör som med golvet i kåtan. Räkna r gånger r först, och ta sedan 3,14 gånger det."
+    },
+    "losning": [
+      "Ytan är längden gånger bredden. 5 m · 3 m = 15 m².",
+      "Golvet i sviten är 15 m².",
+      "Ytan av en triangel är basen gånger höjden delat med två. 6 m · 5 m = 30 m².",
+      "30 m² / 2 = 15 m². Triangeln är 15 m².",
+      "Ytan av en cirkel är pi gånger r i kvadrat. Först r i kvadrat: 3 m · 3 m = 9 m².",
+      "Sen pi gånger det: 3,14 · 9 m² = 28,26 m², ungefär 28,3 m².",
+      "Golvet i kåtan är ungefär 28,3 m²."
+    ]
+  },
+  "ba1a-05-volym": {
+    "notisFran": "Nu får du tre frågor",
+    "fraga": "Ett isblock, ett glas av is och en kåta i Jukkasjärvi. Du får tre frågor.",
+    "passFraga": "Ett rätblock, en cylinder och en kon. Du får tre frågor.",
+    "slut": [
+      "Först: Ett isblock är 2 meter långt, 1 meter brett och 0,5 meter högt. Hur många kubikmeter is är det?",
+      "Sen: Insidan av ett glas av is är en cylinder. Basytan är 20 kvadratcentimeter och höjden är 10 centimeter. Hur många kubikcentimeter dryck får plats i glaset?",
+      "Sist: En kåta har formen av en kon. Basytan är 12 kvadratmeter och höjden är 3 meter. Hur många kubikmeter luft finns det i kåtan?"
+    ],
+    "figur": {
+      "vy": [
+        1920,
+        1080
+      ],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Ett block av is med ett glas av is ovanpå, och en kåta med eld till höger, medan det snöar. Uppe till vänster står 1) 2 m, 1 m, 0,5 m → ? m³, 2) B = 20 cm², h = 10 cm → ? cm³ och 3) B = 12 m², h = 3 m → ? m³, och bredvid ett rätblock, en cylinder och en kon.",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: Ett isblock är 2 meter långt, 1 meter brett och 0,5 meter högt. Hur många kubikmeter is är det?",
+        "typ": "tal",
+        "svar": 1,
+        "tolerans": 0.01,
+        "enhet": "m³",
+        "exempel": "t.ex. 3",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "2",
+            "text": "2 m² är basytan, botten av blocket. Multiplicera också med höjden, 0,5 m."
+          },
+          {
+            "svar": "3.5",
+            "text": "Du har lagt ihop måtten. Volymen är basytan gånger höjden."
+          },
+          {
+            "svar": "4",
+            "text": "Du har multiplicerat med 2 i stället för 0,5. En halv meter är 0,5 m."
+          }
+        ]
+      },
+      {
+        "fraga": "Sen: Insidan av ett glas av is är en cylinder. Basytan är 20 kvadratcentimeter och höjden är 10 centimeter. Hur många kubikcentimeter dryck får plats i glaset?",
+        "typ": "tal",
+        "svar": 200,
+        "tolerans": 0.01,
+        "enhet": "cm³",
+        "exempel": "t.ex. 150",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "30",
+            "text": "Du har lagt ihop basytan och höjden. Volymen är basytan gånger höjden."
+          },
+          {
+            "svar": "2",
+            "text": "Du har delat basytan med höjden. Volymen är basytan gånger höjden."
+          },
+          {
+            "svar": "66.7",
+            "text": "Du har delat med 3, som för en kon. Ett glas är en cylinder, så V = B · h utan att dela."
+          }
+        ]
+      },
+      {
+        "fraga": "Sist: En kåta har formen av en kon. Basytan är 12 kvadratmeter och höjden är 3 meter. Hur många kubikmeter luft finns det i kåtan?",
+        "typ": "tal",
+        "svar": 12,
+        "tolerans": 0.01,
+        "enhet": "m³",
+        "exempel": "t.ex. 20",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "36",
+            "text": "36 m³ är en cylinder med samma botten och höjd. En kon rymmer en tredjedel, så dela med 3."
+          },
+          {
+            "svar": "15",
+            "text": "Du har lagt ihop basytan och höjden. Volymen är basytan gånger höjden, delat med 3."
+          },
+          {
+            "svar": "18",
+            "text": "Du har delat med 2. För en kon delar du med 3."
+          }
+        ]
+      }
+    ],
+    "ledtrad": {
+      "fras": "hur man räknar volymen av ett rätblock",
+      "text": "Först: gör som med isblocket i filmen. Basytan är längden gånger bredden, och volymen är basytan gånger höjden. Sen: basytan står redan i frågan, så ta basytan gånger höjden. Sist: gör som med kåtan. Basytan gånger höjden, och sedan delat med tre."
+    },
+    "losning": [
+      "Basytan är längden gånger bredden. 2 m · 1 m = 2 m².",
+      "Volymen är basytan gånger höjden. 2 m² · 0,5 m = 1 m³.",
+      "Det är 1 m³ is i blocket.",
+      "Volymen av en cylinder är basytan gånger höjden. 20 cm² · 10 cm = 200 cm³.",
+      "Det får plats 200 cm³ dryck i glaset.",
+      "Volymen av en kon är basytan gånger höjden delat med tre. 12 m² · 3 m = 36 m³.",
+      "36 m³ / 3 = 12 m³. Det finns 12 m³ luft i kåtan."
+    ]
   }
 }
