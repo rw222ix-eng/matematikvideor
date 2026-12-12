@@ -10,7 +10,9 @@
  *   - reservkopior: mappar i cachen med «fore» i namnet, orörda sedan utläggningen (inte i klipp, ingang,
  *     topaz, omni, varvD och delbygge, där klippen och byggets eget läge ligger)
  *   - klonen som publicerade, när den är ren, helt pushad och orörd i 2 timmar
- * assets/export rörs inte (Rickard 2026-12-10: mellanexporterna står kvar, de gör nästa ombygge snabbare).
+ * assets/export rörs inte här (Rickard 2026-12-10: mellanexporterna står kvar, de gör nästa ombygge snabbare). Efter
+ * anmälan flyttar flytta-exporter.mjs utlagda filmers utbytta versioner och mellanexporter som är äldre än ett dygn
+ * till D:, högst en gång per sex timmar (Rickard 2026-12-12: «Flytta efter utläggning»).
  *
  * Byggmapparna (2026-12-10): bygget lägger releasen i <mapp>/cache/release-<VER>/<mapp>-1080p.mp4, ofta i en
  * arbetskopia som viete-nyrost och inte i projektet i register.json. Byggmappar är de mappar direkt under roten
@@ -37,6 +39,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { kor as flyttaExporter, verkligMiljo as flyttMiljo } from "./flytta-exporter.mjs";
 
 const ROT = "E:/Matematikvideos";
 const REPO = "rw222ix-eng/matematikvideor";
@@ -1159,6 +1162,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   } else if (argv[0] === "anmal") {
     try {
       const antal = anmal(path.resolve(flagga("klon")).replace(/\\/g, "/"), flagga("fore"), flagga("efter"), m);
+      // Före sopa, som kan ta bort klonen och vänta länge. Flytten får aldrig stoppa städningen.
+      try { await flyttaExporter(flyttMiljo(), { omDags: true }); } catch (e) { logga(m, "-", `flytten av exporter föll: ${e.message}`); }
       if (antal || lasKo(m).filmer.length) await sopa(m);
     } catch (e) { logga(m, "-", `anmälan föll: ${e.message}`); }
   } else {
