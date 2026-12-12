@@ -4335,6 +4335,25 @@
       ? `<p class="etikett">Din tur</p><p class="slut-fraga">${slutFraga(v.dinTur)}</p>`
       : `<p class="etikett">${nastaOrd(v)}</p><p class="slut-fraga">${esc(nastaNamn(nasta))}</p>`}<div class="knapprad">${v.dinTur ? `<button type="button" class="kolla" id="duk-svara">Svara på frågan</button>` : ""}${nasta ? `<button type="button" class="${v.dinTur ? "kant" : "kolla"}" id="duk-nasta" data-film="${nasta.id}">${nastaOrd(v)}${pil}</button>` : ""}<button type="button" class="kant" id="duk-se-igen">Se filmen igen</button></div></div></div>`;
   }
+  // Slutrutan ska rymmas i spelaren. Med tre långa frågor (byggfilmerna, `slut` i dintur.json) blev texten högre
+  // än bilden, och «Svara på frågan» hamnade under kontrollraden, som tog klicket (Rickard 2026-12-12, Sagrada
+  // Família). Texten krymper tills rutan ryms, ned till 15 px. Ryms den ändå inte döljs den, som på mobilen:
+  // frågan står i Din tur under filmen. Knapparna ska också stå ovanför kontrollraden, som med sin toning är
+  // högre (96 px) än rutans utrymme nedtill. Provet verktyg/dintur-rull.mjs fäller om knappen inte går att klicka.
+  function passaSlut() {
+    const ruta = $("duk-slut"), f = ruta && ruta.querySelector(".slut-fraga");
+    if (!ruta || ruta.hidden || !f) return;
+    f.style.fontSize = ""; f.hidden = false;
+    if (getComputedStyle(f).display === "none") return;
+    const s = getComputedStyle(ruta), inre = ruta.firstElementChild, rad = ruta.querySelector(".knapprad"), styr = $("duk-styr");
+    const plats = ruta.clientHeight - parseFloat(s.paddingTop) - parseFloat(s.paddingBottom);
+    if (plats <= 0) return;
+    const forHog = () => inre.offsetHeight > plats || !!(rad && styr && rad.getBoundingClientRect().bottom > styr.getBoundingClientRect().top - 4);
+    let px = parseFloat(getComputedStyle(f).fontSize);
+    while (forHog() && px > 15) { px -= 1; f.style.fontSize = `${px}px`; }
+    if (forHog()) { f.style.fontSize = ""; f.hidden = true; }
+  }
+  if (window.ResizeObserver) new ResizeObserver(() => passaSlut()).observe(dukEl);
   function byggDuk(v) {
     // Affischen i spelaren: omslaget i hög upplösning när det finns (720 px blev suddigt).
     const bild = v.omslagStor || v.omslagRen || v.omslag;
@@ -4396,6 +4415,7 @@
     const slutRuta = $("duk-slut");
     if (slutRuta && slutRuta.hidden === slut) {
       slutRuta.hidden = !slut;
+      if (slut) passaSlut();
       if (slut && dukEl.contains(document.activeElement)) slutRuta.querySelector("button").focus({ preventScroll: true });
     }
     // Notisen om Din tur: filmen har stått pausad en halv sekund efter notisgränsen, och uppgiften

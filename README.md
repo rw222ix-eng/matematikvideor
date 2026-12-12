@@ -60,6 +60,10 @@ direkt till sekunden i filmen. Ingen server, ingen inloggning. Publiceras på Cl
   Notisen om Din tur (när eleven pausar) visas från slutet av kapitlet där ledtråden ligger;
   `notisFran` (fras eller sekund) sätter gränsen för hand. Bygget skriver ut gränsen för varje film
   och varnar om den faller tillbaka på Din tur-kapitlet eller 70 %.
+  Slutrutan (frågan över filmens sista bild) krymper texten tills «Svara på frågan» står ovanför
+  kontrollraden (`passaSlut()`, 2026-12-12). Spärren `node verktyg/dintur-rull.mjs` spelar varje film
+  till slutet, klickar som en elev på dator, bärbar och mobil och fäller om knappen är täckt eller om
+  frågan inte står i fönstret efteråt. Kör den efter ändringar i spelaren, slutrutan eller Din tur.
 - `node bygg.mjs` — bygger `public/videor.json` ur projektens `assets/tal-tider.json` (replikerna
   med uppmätta tider) och kopierar omslagen till `public/omslag/` (720 px jpeg; finns
   `omslag-utan-titel.png` bredvid omslaget blir den `<id>-ren.jpg` och används på sidan, eftersom
