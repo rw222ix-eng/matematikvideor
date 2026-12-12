@@ -1,5 +1,5 @@
 {
- "byggd": "2026-12-12T02:39:18.562Z",
+ "byggd": "2026-12-12T02:41:13.778Z",
  "videor": [
   {
    "id": "ma1c-k6-01-sinus-cosinus-tangens",
@@ -65306,7 +65306,7 @@
    "bokkapitel": {
     "Matematik 2c": 2
    },
-   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2c-04-rotekvationer-v4/ma2c-04-rotekvationer-1080p.mp4",
+   "fil": "https://github.com/rw222ix-eng/matematikvideor/releases/download/ma2c-04-rotekvationer-v5/ma2c-04-rotekvationer-1080p.mp4",
    "moment": "Lösa rotekvationer",
    "kortnamn": "Rotekvationer",
    "bygger": [
@@ -65333,7 +65333,7 @@
    ],
    "beskrivning": "Haag 1659. Christiaan Huygens har byggt pendeluret och vill att pendeln ska slå sekunder. Svängtiden är ungefär två gånger roten ur längden, så hur lång ska pendeln vara? Vi löser rotekvationen 2√L = 2 genom att få roten ensam och kvadrera båda sidor, och prövar svaret. Sedan löser vi √(2x + 3) = x med pq-formeln och ser varför en av rötterna är falsk.",
    "youtube": null,
-   "langd": 412,
+   "langd": 413,
    "omslag": "omslag/ma2c-04-rotekvationer.jpg?v=198b197f",
    "omslagRen": "omslag/ma2c-04-rotekvationer-ren.jpg?v=0d4da31a",
    "omslagStor": null,
@@ -65384,42 +65384,42 @@
     },
     {
      "t": 198,
-     "text": "Här är en svårare rotekvation. Roten ur två x plus tre är lika med x, och roten gäller både två x och trean. Den här gången står roten redan ensam. Så vi tar båda sidor i kvadrat direkt. Till vänster försvinner roten, och kvar blir två x plus tre. Till höger blir det x i kvadrat."
+     "text": "Här är en svårare rotekvation. Roten ur två x plus tre är lika med x, och roten gäller både två x och trean. Den här gången står roten redan ensam. Så vi tar båda sidor i kvadrat direkt. Till vänster försvinner roten, och då blir det två x plus tre kvar. Till höger blir det x i kvadrat."
     },
     {
-     "t": 221,
+     "t": 222,
      "text": "Nu är det en andragradsekvation. För att lösa den vill vi ha noll på ena sidan, så vi drar bort två x och tre från båda sidor. Då blir det x i kvadrat minus två x minus tre lika med noll."
     },
     {
-     "t": 236,
+     "t": 237,
      "text": "En sådan ekvation löser vi med pq-formeln, som står på formelbladet. Där står att x är lika med minus p genom två, plus eller minus roten ur p genom två i kvadrat minus q. P är talet framför x, och q är talet som står ensamt."
     },
     {
-     "t": 255,
+     "t": 256,
      "text": "I vår ekvation är p minus två, och q är minus tre. P genom två är då minus ett. Minus p genom två blir plus ett, för två minus blir plus. P genom två i kvadrat är minus ett gånger minus ett, och det blir ett. Minus q är minus minus tre, så det blir plus tre. Ett plus tre är fyra. Så x är ett plus eller minus roten ur fyra."
     },
     {
-     "t": 285,
+     "t": 286,
      "text": "Roten ur fyra är två. Så x är ett plus två, och det är tre. Men x kan också vara ett minus två, och det är minus ett. En lösning som stämmer kallas en äkta rot, och vi måste pröva båda för att veta vilka som är äkta."
     },
     {
-     "t": 302,
+     "t": 303,
      "text": "Vi tar först x lika med tre och börjar till vänster. Två gånger tre är sex, och sex plus tre är nio. Roten ur nio är tre. Till höger står bara x, och det är också tre. Så tre är en äkta rot."
     },
     {
-     "t": 320,
+     "t": 321,
      "text": "Sen tar vi x lika med minus ett. Till vänster är två gånger minus ett lika med minus två, och minus två plus tre är ett. Roten ur ett är ett. Men till höger står minus ett. Ett är inte lika med minus ett, för roten ur ett tal är aldrig negativ. Så minus ett är en falsk rot, och ekvationen har bara en rot, x lika med tre."
     },
     {
-     "t": 348,
+     "t": 349,
      "text": "Huygens gör pendeln ungefär en meter lång, och nu slår klockan sekunder. År sextonhundrasjuttiotre ger han ut en bok om pendelur. I boken föreslår han ett mått för längd som hela världen kan dela, och måttet bygger på sekundpendeln."
     },
     {
-     "t": 366,
+     "t": 367,
      "text": "Drygt hundra år senare bestämmer Frankrike hur lång en meter ska vara. De väljer ett annat sätt, men metern blir ändå nästan exakt lika lång som Huygens sekundpendel. En av de allra första pendelklockorna står i dag på museet Boerhaave i Leiden."
     },
     {
-     "t": 385,
+     "t": 386,
      "text": "Nu är det din tur. Du ska svara på två frågor i Din tur-rutan längre ner på sidan. Först: en pendel har svängtiden fyra sekunder, så två gånger roten ur L är fyra. Hur lång är pendeln, i meter? Sen: lös rotekvationen roten ur två x plus femton lika med x. Pröva rötterna. Vilken rot är äkta?"
     }
    ],
@@ -65455,28 +65455,28 @@
      "typ": "matte"
     },
     {
-     "t": 236,
+     "t": 237,
      "rubrik": "pq-formeln: x = 1 ± 2",
      "typ": "matte"
     },
     {
-     "t": 302,
+     "t": 303,
      "rubrik": "Pröva rötterna",
      "typ": "matte"
     },
     {
-     "t": 348,
+     "t": 349,
      "rubrik": "Metern och museet Boerhaave",
      "typ": "historia"
     },
     {
-     "t": 385,
+     "t": 386,
      "rubrik": "2√L = 4 och √(2x + 15) = x",
      "typ": "uppgift"
     }
    ],
    "dinTur": {
-    "notisFran": 385,
+    "notisFran": 386,
     "fraga": "Du ska svara på två frågor.",
     "slut": [
      "Först: en pendel har svängtiden fyra sekunder, så 2√L = 4. Hur lång är pendeln, i meter?",
@@ -65828,233 +65828,233 @@
      "text": "Så vi tar båda sidor i kvadrat direkt."
     },
     {
-     "s": 214.28,
-     "e": 217.88,
-     "text": "Till vänster försvinner roten, och kvar blir två x plus tre."
+     "s": 214.23,
+     "e": 219.11,
+     "text": "Till vänster försvinner roten, och då blir det två x plus tre kvar."
     },
     {
-     "s": 218.68,
-     "e": 220.52,
+     "s": 219.79,
+     "e": 221.63,
      "text": "Till höger blir det x i kvadrat."
     },
     {
-     "s": 221.57,
-     "e": 223.89,
+     "s": 222.68,
+     "e": 225,
      "text": "Nu är det en andragradsekvation."
     },
     {
-     "s": 224.57,
-     "e": 229.99,
+     "s": 225.68,
+     "e": 231.1,
      "text": "För att lösa den vill vi ha noll på ena sidan, så vi drar bort två x och tre från båda sidor."
     },
     {
-     "s": 230.87,
-     "e": 235.39,
+     "s": 231.98,
+     "e": 236.5,
      "text": "Då blir det x i kvadrat minus två x minus tre lika med noll."
     },
     {
-     "s": 236.49,
-     "e": 240.29,
+     "s": 237.6,
+     "e": 241.4,
      "text": "En sådan ekvation löser vi med pq-formeln, som står på formelbladet."
     },
     {
-     "s": 241.27,
-     "e": 247.95,
+     "s": 242.38,
+     "e": 249.06,
      "text": "Där står att x är lika med minus p genom två, plus eller minus roten ur p genom två i"
     },
     {
-     "s": 248.01,
-     "e": 249.57,
+     "s": 249.12,
+     "e": 250.68,
      "text": "kvadrat minus q."
     },
     {
-     "s": 250.63,
-     "e": 254.45,
+     "s": 251.74,
+     "e": 255.56,
      "text": "P är talet framför x, och q är talet som står ensamt."
     },
     {
-     "s": 255.55,
-     "e": 259.49,
+     "s": 256.66,
+     "e": 260.6,
      "text": "I vår ekvation är p minus två, och q är minus tre."
     },
     {
-     "s": 260.31,
-     "e": 262.21,
+     "s": 261.42,
+     "e": 263.32,
      "text": "P genom två är då minus ett."
     },
     {
-     "s": 263.09,
-     "e": 267.11,
+     "s": 264.2,
+     "e": 268.22,
      "text": "Minus p genom två blir plus ett, för två minus blir plus."
     },
     {
-     "s": 268.13,
-     "e": 272.67,
+     "s": 269.24,
+     "e": 273.78,
      "text": "P genom två i kvadrat är minus ett gånger minus ett, och det blir ett."
     },
     {
-     "s": 273.63,
-     "e": 277.35,
+     "s": 274.74,
+     "e": 278.46,
      "text": "Minus q är minus minus tre, så det blir plus tre."
     },
     {
-     "s": 278.15,
-     "e": 279.83,
+     "s": 279.26,
+     "e": 280.94,
      "text": "Ett plus tre är fyra."
     },
     {
-     "s": 280.63,
-     "e": 284.03,
+     "s": 281.74,
+     "e": 285.14,
      "text": "Så x är ett plus eller minus roten ur fyra."
     },
     {
-     "s": 285.13,
-     "e": 286.53,
+     "s": 286.24,
+     "e": 287.64,
      "text": "Roten ur fyra är två."
     },
     {
-     "s": 287.33,
-     "e": 290.17,
+     "s": 288.44,
+     "e": 291.28,
      "text": "Så x är ett plus två, och det är tre."
     },
     {
-     "s": 291.07,
-     "e": 294.71,
+     "s": 292.18,
+     "e": 295.82,
      "text": "Men x kan också vara ett minus två, och det är minus ett."
     },
     {
-     "s": 295.51,
-     "e": 300.55,
+     "s": 296.62,
+     "e": 301.66,
      "text": "En lösning som stämmer kallas en äkta rot, och vi måste pröva båda för att veta vilka"
     },
     {
-     "s": 300.59,
-     "e": 301.59,
+     "s": 301.7,
+     "e": 302.7,
      "text": "som är äkta."
     },
     {
-     "s": 302.41,
-     "e": 305.29,
+     "s": 303.52,
+     "e": 306.4,
      "text": "Vi tar först x lika med tre och börjar till vänster."
     },
     {
-     "s": 306.17,
-     "e": 309.73,
+     "s": 307.28,
+     "e": 310.84,
      "text": "Två gånger tre är sex, och sex plus tre är nio."
     },
     {
-     "s": 310.53,
-     "e": 312.11,
+     "s": 311.64,
+     "e": 313.22,
      "text": "Roten ur nio är tre."
     },
     {
-     "s": 312.86,
-     "e": 316.38,
+     "s": 313.97,
+     "e": 317.49,
      "text": "Till höger står bara x, och det är också tre."
     },
     {
-     "s": 317.18,
-     "e": 319.22,
+     "s": 318.29,
+     "e": 320.33,
      "text": "Så tre är en äkta rot."
     },
     {
-     "s": 320.2,
-     "e": 322.14,
+     "s": 321.31,
+     "e": 323.25,
      "text": "Sen tar vi x lika med minus ett."
     },
     {
-     "s": 322.94,
-     "e": 329.14,
+     "s": 324.05,
+     "e": 330.25,
      "text": "Till vänster är två gånger minus ett lika med minus två, och minus två plus tre är ett."
     },
     {
-     "s": 329.94,
-     "e": 331.38,
+     "s": 331.05,
+     "e": 332.49,
      "text": "Roten ur ett är ett."
     },
     {
-     "s": 332.18,
-     "e": 334.22,
+     "s": 333.29,
+     "e": 335.33,
      "text": "Men till höger står minus ett."
     },
     {
-     "s": 335.26,
-     "e": 339.8,
+     "s": 336.37,
+     "e": 340.91,
      "text": "Ett är inte lika med minus ett, för roten ur ett tal är aldrig negativ."
     },
     {
-     "s": 340.6,
-     "e": 344.66,
+     "s": 341.71,
+     "e": 345.77,
      "text": "Så minus ett är en falsk rot, och ekvationen har bara en rot,"
     },
     {
-     "s": 345.3,
-     "e": 346.3,
+     "s": 346.41,
+     "e": 347.41,
      "text": "x lika med tre."
     },
     {
-     "s": 348.72,
-     "e": 353.58,
+     "s": 349.83,
+     "e": 354.69,
      "text": "Huygens gör pendeln ungefär en meter lång, och nu slår klockan sekunder."
     },
     {
-     "s": 354.5,
-     "e": 357.88,
+     "s": 355.61,
+     "e": 358.99,
      "text": "År sextonhundrasjuttiotre ger han ut en bok om pendelur."
     },
     {
-     "s": 358.68,
-     "e": 362.58,
+     "s": 359.79,
+     "e": 363.69,
      "text": "I boken föreslår han ett mått för längd som hela världen kan dela,"
     },
     {
-     "s": 363.06,
-     "e": 365.14,
+     "s": 364.17,
+     "e": 366.25,
      "text": "och måttet bygger på sekundpendeln."
     },
     {
-     "s": 366.24,
-     "e": 370.3,
+     "s": 367.35,
+     "e": 371.41,
      "text": "Drygt hundra år senare bestämmer Frankrike hur lång en meter ska vara."
     },
     {
-     "s": 371.1,
-     "e": 377.12,
+     "s": 372.21,
+     "e": 378.23,
      "text": "De väljer ett annat sätt, men metern blir ändå nästan exakt lika lång som Huygens sekundpendel."
     },
     {
-     "s": 378.04,
-     "e": 382.56,
+     "s": 379.15,
+     "e": 383.67,
      "text": "En av de allra första pendelklockorna står i dag på museet Boerhaave i Leiden."
     },
     {
-     "s": 385.06,
-     "e": 386.06,
+     "s": 386.17,
+     "e": 387.17,
      "text": "Nu är det din tur."
     },
     {
-     "s": 386.68,
-     "e": 390.54,
+     "s": 387.79,
+     "e": 391.65,
      "text": "Du ska svara på två frågor i Din tur-rutan längre ner på sidan."
     },
     {
-     "s": 391.34,
-     "e": 397.78,
+     "s": 392.45,
+     "e": 398.89,
      "text": "Först: en pendel har svängtiden fyra sekunder, så två gånger roten ur L är fyra."
     },
     {
-     "s": 398.58,
-     "e": 400.62,
+     "s": 399.69,
+     "e": 401.73,
      "text": "Hur lång är pendeln, i meter?"
     },
     {
-     "s": 401.42,
-     "e": 408.86,
+     "s": 402.53,
+     "e": 409.97,
      "text": "Sen: lös rotekvationen roten ur två x plus femton lika med x. Pröva rötterna."
     },
     {
-     "s": 409.66,
-     "e": 411.06,
+     "s": 410.77,
+     "e": 412.17,
      "text": "Vilken rot är äkta?"
     }
    ]
