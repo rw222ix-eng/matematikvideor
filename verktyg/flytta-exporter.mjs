@@ -20,6 +20,10 @@
  * _stadning/flyttat.tsv med den exakta ändringstiden, så att `tillbaka` kan lägga den på plats igen precis som den var.
  * Delbygget (_bygg/delbygge.py) känner igen förra montaget på storlek och ändringstid i nanosekunder.
  *
+ * Kopior som legat på D: i 30 dagar räknat från flytten tas bort i samma körning (Rickard 2026-12-12: «Radera efter
+ * 30 dagar»), men bara filer som har en flyttrad i manifestet, ligger i D:/Fran-E-<datum>/Matematikvideos/ och har
+ * manifestets storlek. Inget annat på D: rörs. Den borttagna filen får en rad «raderad» i manifestet och i stadning.log.
+ *
  * Push-hooken (stada-publicering.mjs anmal) kör `kor --om-dags` efter varje push från en vt-klon, högst en gång per
  * sex timmar. Den kopierar också sig själv till _stadning/flytta-exporter.mjs, som _bygg/bygg-varvD.sh anropar med
  * `tillbaka` innan delbygget läser förra bygget.
@@ -38,7 +42,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-export const VERSION = 1;
+export const VERSION = 2;
 
 const ROT = "E:/Matematikvideos";
 const MAL = "D:/";
@@ -51,6 +55,7 @@ const STILLA = 15 * MINUT;
 const MELLAN = 6 * TIMME;
 const GIB = 1024 ** 3;
 const MARGINAL_D = 50 * GIB;
+const SPARA_D = 30 * DYGN;
 const TOLERANS_MS = 3000;
 const SORTER = ["varvD", "varvD-filmiskt", "ingang", "ingang-ljud", "klipp"];
 
@@ -234,6 +239,41 @@ function lasManifest(m) {
   } catch { return []; }
 }
 
+// Kopior som flytten lagt på D: och som legat där i 30 dagar tas bort (Rickard 2026-12-12 på kortet om D:: «Radera
+// efter 30 dagar»). Bara filer med en flyttrad i manifestet, i D:/Fran-E-<datum>/Matematikvideos/, med manifestets
+// storlek. Allt annat på D: rörs aldrig. Varje borttagen fil får en rad «raderad» i manifestet, så att `tillbaka` vet
+// att den är borta och delbygget gör hela steget. Svar: [{ dst, byte, src }].
+export function rensaD(m, { torr = false, logg = () => {} } = {}) {
+  const senaste = new Map();
+  for (const r of lasManifest(m)) senaste.set(normal(r.dst), r);
+  const ut = [];
+  const malRot = path.resolve(m.mal);
+  for (const r of senaste.values()) {
+    if (r.ns === "raderad") continue;
+    const flyttad = Date.parse(r.tid);
+    if (!Number.isFinite(flyttad) || m.nu() - flyttad < SPARA_D) continue;
+    const dst = path.resolve(r.dst);
+    const rel = path.relative(malRot, dst);
+    if (!rel || rel.startsWith("..") || path.isAbsolute(rel) || !/^Fran-E-\d{4}-\d{2}-\d{2}[\\/]Matematikvideos[\\/]/.test(rel)) { logg(`står kvar på D:, utanför Fran-E-*/Matematikvideos: ${snedstreck(r.dst)}`); continue; }
+    const st = lst(dst);
+    if (!st) continue;
+    if (!st.isFile() || st.size !== r.byte) { logg(`står kvar på D:, inte samma fil som flyttades: ${snedstreck(r.dst)}`); continue; }
+    if (torr) { ut.push({ dst, byte: r.byte, src: r.src }); continue; }
+    try { fs.rmSync(dst); }
+    catch (e) { logg(`kunde inte ta bort ${snedstreck(r.dst)} på D:: ${e.code ?? e.message}`); continue; }
+    fs.appendFileSync(manifestFil(m), `${new Date(m.nu()).toISOString()}\t${snedstreck(r.src)}\t${snedstreck(r.dst)}\t${r.byte}\traderad\n`);
+    fs.appendFileSync(path.join(m.mapp, "stadning.log"), `${new Date(m.nu()).toLocaleString("sv-SE")}  -  tog bort ${snedstreck(r.dst)} på D: (${gb(r.byte)}), flyttad ${datum(flyttad)}\n`);
+    // Tomma mappar upp till och med Fran-E-<datum> tas bort. En mapp med annat i står kvar.
+    let d = path.dirname(dst);
+    while (path.relative(malRot, d) && !path.relative(malRot, d).startsWith("..")) {
+      try { fs.rmdirSync(d); } catch { break; }
+      d = path.dirname(d);
+    }
+    ut.push({ dst, byte: r.byte, src: r.src });
+  }
+  return ut;
+}
+
 // Var på D: ligger filen? mapp är sökvägen under roten. Svar: { dst, ns } (ns bara när manifestet har den exakta
 // tiden), eller null.
 function hittaPaD(m, mapp, namn) {
@@ -273,7 +313,12 @@ export function tillbaka(m, mapp, namn = []) {
     const ut = path.join(p, "assets", "export", n);
     if (lst(ut)) continue;
     const kalla = hittaPaD(m, rel, n);
-    if (!kalla) continue;
+    if (!kalla) {
+      const mal = normal(path.join(m.rot, rel, "assets", "export", n));
+      const r = lasManifest(m).filter((x) => normal(x.src) === mal).at(-1);
+      if (r?.ns === "raderad") console.log(`${n} togs bort från D: ${datum(Date.parse(r.tid))} efter 30 dagar: delbygget gör hela steget`);
+      continue;
+    }
     const tmp = path.join(p, "assets", "export", `.tillbaka-${n}`);
     try {
       fs.copyFileSync(kalla.dst, tmp);
@@ -344,6 +389,10 @@ export async function kor(m, { torr = false, omDags = false } = {}) {
     const foreD = m.ledigt(m.mal);
     logg(`${torr ? "TORRKÖRNING, inget flyttas. " : ""}Ledigt före: E: ${gb(foreE)}, D: ${gb(foreD)}`);
     if (!torr) aterstall(m, logg);
+    const raderade = rensaD(m, { torr, logg });
+    const raderatByte = raderade.reduce((s, r) => s + r.byte, 0);
+    for (const r of raderade) logg(`${torr ? "tas bort" : "borttagen"} på D: ${gb(r.byte)}  ${snedstreck(r.dst)} (äldre än 30 dagar)`);
+    logg(`${raderade.length} filer ${torr ? "att ta bort" : "borttagna"} på D:, ${gb(raderatByte)}`);
     const plan = await planera(m);
     for (const k of plan.kvar) logg(`står kvar: ${k}`);
     const summa = plan.filer.reduce((s, f) => s + f.byte, 0);
@@ -358,21 +407,22 @@ export async function kor(m, { torr = false, omDags = false } = {}) {
       antal++; byte += f.byte;
       logg(`${i + 1}/${plan.filer.length} flyttad ${gb(f.byte)}, totalt ${gb(byte)}: ${rel}`);
     }
-    if (torr) return { plan, loggFil };
+    if (torr) return { plan, raderade, loggFil };
     const efterE = m.ledigt(m.rot);
-    logg(`KLART flyttade=${antal} hoppade=${hoppade} GB=${gb(byte)}. Ledigt efter: E: ${gb(efterE)}, D: ${gb(m.ledigt(m.mal))}`);
-    fs.writeFileSync(senastFil, JSON.stringify({ tid: m.nu(), klar: true, antal, byte, logg: snedstreck(loggFil) }));
-    if (antal) {
-      fs.appendFileSync(path.join(m.mapp, "stadning.log"), `${new Date(m.nu()).toLocaleString("sv-SE")}  -  flyttade ${antal} exporter, ${gb(byte)}, till ${snedstreck(m.mal)}Fran-E-${datum(m.nu())}, se ${snedstreck(loggFil)}\n`);
+    logg(`KLART flyttade=${antal} hoppade=${hoppade} GB=${gb(byte)} raderade på D:=${raderade.length} (${gb(raderatByte)}). Ledigt efter: E: ${gb(efterE)}, D: ${gb(m.ledigt(m.mal))}`);
+    fs.writeFileSync(senastFil, JSON.stringify({ tid: m.nu(), klar: true, antal, byte, raderade: raderade.length, logg: snedstreck(loggFil) }));
+    if (antal || raderade.length) {
+      if (antal) fs.appendFileSync(path.join(m.mapp, "stadning.log"), `${new Date(m.nu()).toLocaleString("sv-SE")}  -  flyttade ${antal} exporter, ${gb(byte)}, till ${snedstreck(m.mal)}Fran-E-${datum(m.nu())}, se ${snedstreck(loggFil)}\n`);
       const d = new Date(m.nu());
       const mapparna = [...new Set(plan.filer.map((f) => f.mapp))];
-      const text = `\n## Exporterna flyttade till D: ${d.getDate()}/${d.getMonth() + 1}: ${antal} filer, ${gb(byte)} (${datum(m.nu())})\n\n`
-        + `Av sig själv efter utläggning (verktyg/flytta-exporter.mjs, Rickard 12/12 «Flytta efter utläggning»). `
-        + `Ur ${mapparna.length} byggmappar till D:\\Fran-E-${datum(m.nu())}\\Matematikvideos\\. Ledigt på E: ${gb(foreE)} före, ${gb(efterE)} efter. `
+      const text = `\n## Exporterna flyttade till D: ${d.getDate()}/${d.getMonth() + 1}: ${antal} filer, ${gb(byte)}${raderade.length ? `, ${raderade.length} gamla borttagna på D:` : ""} (${datum(m.nu())})\n\n`
+        + `Av sig själv efter utläggning (verktyg/flytta-exporter.mjs, Rickard 12/12 «Flytta efter utläggning» och «Radera efter 30 dagar»). `
+        + `${antal ? `Ur ${mapparna.length} byggmappar till D:\\Fran-E-${datum(m.nu())}\\Matematikvideos\\. ` : ""}`
+        + `${raderade.length ? `${raderade.length} kopior äldre än 30 dagar borttagna på D:, ${gb(raderatByte)}. ` : ""}Ledigt på E: ${gb(foreE)} före, ${gb(efterE)} efter. `
         + `${hoppade ? `${hoppade} filer stod kvar. ` : ""}${stannade ? `Stannade: ${stannade}. ` : ""}Loggen: ${snedstreck(loggFil)}.\n`;
       try { fs.appendFileSync(m.minneFil, text); } catch (e) { logg(`raden i minnet kunde inte skrivas: ${e.message}`); }
     }
-    return { antal, byte, hoppade, stannade, foreE, efterE, loggFil };
+    return { antal, byte, hoppade, stannade, raderade: raderade.length, foreE, efterE, loggFil };
   } finally {
     if (las) try { fs.unlinkSync(las); } catch { /* redan borta */ }
   }
@@ -478,6 +528,21 @@ async function prov() {
   // ff: varvD-filen är öppen i en annan process (Python öppnar utan delning av borttag, så namnbytet nekas).
   const ffOppen = fil("ff-nyrost/assets/export/ff-nyrost-1080p-varvD.mp4", gammal);
   fil("ff-nyrost/assets/export/ff-nyrost-1080p-ingang.mp4", gammal);
+  // D:: en kopia äldre än 30 dagar i manifestet tas bort. En yngre, en som saknas i manifestet, en utanför Fran-E-*
+  // och en med annan storlek än manifestets står kvar.
+  const paDgammal = (rel, byte = 800) => { const p = path.join(mal, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, Buffer.alloc(byte, 3)); return p; };
+  const dGammal = paDgammal("Fran-E-2026-11-15/Matematikvideos/gg-nyrost/assets/export/gg-nyrost-1080p-varvD.mp4");
+  const dUng = paDgammal("Fran-E-2026-11-22/Matematikvideos/hh-nyrost/assets/export/hh-nyrost-1080p-varvD.mp4");
+  const dOkand = paDgammal("Fran-E-2026-11-01/Matematikvideos/ii-nyrost/assets/export/ii-nyrost-1080p-varvD.mp4");
+  const dUtanfor = paDgammal("Topaz/gammal-1080p-varvD.mp4");
+  const dAnnan = paDgammal("Fran-E-2026-11-10/Matematikvideos/jj-nyrost/assets/export/jj-nyrost-1080p-varvD.mp4", 801);
+  fs.mkdirSync(m.mapp, { recursive: true });
+  const rad = (alder, src, dst, byte = 800) => `${new Date(NU - alder).toISOString()}\t${snedstreck(path.join(rot, src))}\t${snedstreck(dst)}\t${byte}\t1\n`;
+  fs.writeFileSync(path.join(m.mapp, "flyttat.tsv"), rad(31 * DYGN, "gg-nyrost/assets/export/gg-nyrost-1080p-varvD.mp4", dGammal)
+    + rad(29 * DYGN, "hh-nyrost/assets/export/hh-nyrost-1080p-varvD.mp4", dUng)
+    + rad(40 * DYGN, "kk/assets/export/gammal-1080p-varvD.mp4", dUtanfor)
+    + rad(40 * DYGN, "jj-nyrost/assets/export/jj-nyrost-1080p-varvD.mp4", dAnnan));
+  fs.mkdirSync(path.join(rot, "gg-nyrost", "assets", "export"), { recursive: true });
   // vt-klonen och _-mappar rörs aldrig.
   fil("vt-x/assets/export/vt-x-1080p-varvD.mp4", gammal);
   // Ändringstider på mapparna: inget ska räknas som ändrat de senaste 15 minuterna.
@@ -510,7 +575,15 @@ async function prov() {
     kolla("andra filen i samma mapp flyttad", paD("ff-nyrost", "ff-nyrost-1080p-ingang.mp4"));
     kolla("vt-klonen rörs inte", finns("vt-x/assets/export/vt-x-1080p-varvD.mp4"));
     kolla("kopian har samma storlek", lst(malVag(m, "aa-nyrost", "aa-nyrost-1080p-varvD.mp4")).size === 1500);
-    kolla("manifestet har fem rader", lasManifest(m).length === 5);
+    kolla("manifestet har fem nya flyttrader", lasManifest(m).filter((x) => x.tid === new Date(NU).toISOString() && x.ns !== "raderad").length === 5);
+    kolla("D:: kopia äldre än 30 dagar borttagen", r.raderade === 1 && !lst(dGammal) && !lst(path.join(mal, "Fran-E-2026-11-15")));
+    kolla("D:: borttagen fil står i manifestet", lasManifest(m).some((x) => x.ns === "raderad" && normal(x.dst) === normal(dGammal)));
+    kolla("D:: borttagen fil står i stadning.log", /tog bort .*gg-nyrost-1080p-varvD\.mp4 på D:/.test(fs.readFileSync(path.join(m.mapp, "stadning.log"), "utf8")));
+    kolla("D:: kopia yngre än 30 dagar står kvar", !!lst(dUng));
+    kolla("D:: fil som saknas i manifestet står kvar", !!lst(dOkand));
+    kolla("D:: fil utanför Fran-E-* står kvar", !!lst(dUtanfor));
+    kolla("D:: fil med annan storlek än manifestets står kvar", !!lst(dAnnan));
+    kolla("tillbaka efter borttagningen lägger inget och faller inte", tillbaka(m, "gg-nyrost").length === 0 && !lst(path.join(rot, "gg-nyrost", "assets", "export", "gg-nyrost-1080p-varvD.mp4")));
     kolla("raden i minnet skrevs", /Exporterna flyttade till D: 20\/12: 5 filer/.test(fs.readFileSync(m.minneFil, "utf8")));
     kolla("en rad i stadning.log", /flyttade 5 exporter/.test(fs.readFileSync(path.join(m.mapp, "stadning.log"), "utf8")));
     kolla("--om-dags hoppar inom sex timmar", (await kor(m, { omDags: true })).hoppade !== undefined);
