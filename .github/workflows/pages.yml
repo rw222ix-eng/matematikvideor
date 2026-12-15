@@ -35,6 +35,8 @@ jobs:
       # --vidarekoppla (säkerhet 3a, 2026-10-27): Pages kan inte skicka säkerhetshuvuden, så startsidan
       # här skickar eleven vidare till samma ställe hos Cloudflare, med det eleven sparat. Ta bort flaggan
       # så blir Pages en full kopia av videoteket igen, till exempel om Cloudflare ligger nere.
+      # Spelens inloggning och webbapp läggs inte ut sedan 15/12 (se Cloudflare-jobbet nedan).
+      - run: rm -rf public/inlogg public/manifest.webmanifest public/ikon/spel-*.png
       - run: node verktyg/publicera.mjs --vidarekoppla
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5.0.0
       # v5 låser sin egen upload-artifact på SHA, vilket repots krav på SHA-låsning kräver (2026-10-27).
@@ -77,9 +79,11 @@ jobs:
         with:
           persist-credentials: false
       - run: node inbaddat/huvuden.mjs --kontroll && node inbaddat/huvuden.mjs --cloudflare
-      # Spelen (2026-11-09, «Inne i videoteket»): filerna i spel-filer.json hämtas från geogebra-guiden.pages.dev till
-      # public/spel/, och varje hash kontrolleras (verktyg/spel.mjs).
-      - run: node verktyg/spel.mjs
+      # Spelen (2026-11-09, «Inne i videoteket») är borta sedan 15/12, tills Unreal-spelet är klart (Rickard: «Det ska bara
+      # vara filmerna där»). Steget som hämtade spelens filer till public/spel/ (node verktyg/spel.mjs) körs inte, och
+      # spelens inloggning och webbapp läggs inte ut. Adresserna under /spel/ och /inlogg/ skickar eleven till startsidan
+      # (functions/spel/_middleware.js). Allt kommer tillbaka med git revert av commiten «Spelen bort från videoteket».
+      - run: rm -rf public/inlogg public/manifest.webmanifest public/ikon/spel-*.png
       - run: node verktyg/publicera.mjs --cloudflare
       # Finns projektet redan svarar kommandot med ett fel, och det gör inget.
       - run: npx --yes wrangler@4.158.0 pages project create matematikvideor-inbaddat --production-branch main || true

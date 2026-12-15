@@ -29,11 +29,10 @@
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="ikon/videotek.svg" type="image/svg+xml">
 <link rel="icon" href="ikon/videotek-192.png" sizes="192x192" type="image/png">
-<!-- Spelens webbapp (Installera-knappen under fliken Spel, Rickard 15/11). -->
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/ikon/spel-apple-180.png">
-<meta name="apple-mobile-web-app-title" content="Spelen">
-<meta name="mobile-web-app-capable" content="yes">
+<!-- Spelens webbapp (manifest.webmanifest, Installera-knappen under fliken Spel, Rickard 15/11) är borta sedan 15/12,
+     när spelen togs bort från videoteket tills Unreal-spelet är klart. Raderna står i commiten «Spelen bort från
+     videoteket» och kommer tillbaka med git revert av den. -->
+<link rel="apple-touch-icon" href="/ikon/videotek-apple-180.png">
 <!-- Typsnitten ligger på sidans egen server (Rickard 2026-10-25: "egen server"), så att Google inte ser elevernas
      IP-adresser. Samma snitt och unicode-range som Google Fonts gav för Jost, Cormorant Garamond och Kalam. Playpen Sans (Din tur-bilderna) är gjord med fonttools.
      Licensen är OFL, se public/fonts/OFL-*.txt. -->
@@ -2445,7 +2444,10 @@
   // videotek sidan så länge…. de är inte färdigbyggda»). Sätt inte true förrän Rickard säger till.
   // 14/11 syns den på grenen spel-flik-synlig-1411 (Rickard: guidens Fly-knapp «skall ta eleverna till dessa tre onlinespel ...
   // i en ny tab på videoteket som heter spel», utlagd «Med första versionen»). Läggs ut av samlaren efter hans ja.
-  const SPEL_SYNS = true;
+  // 15/12 togs spelen bort från videoteket tills Unreal-spelet är klart (Rickard: «Hela taben, hela fliken med spelen på
+  // videoteket ska tas bort ... Det ska bara vara filmerna där»). false gömmer fliken, och #spel visar filmerna. Ingen
+  // service worker registreras, och en som eleven redan har avregistreras (blocket Installera spelen nedan).
+  const SPEL_SYNS = false;
   const HYLLOR = ["berattelser", ...[...KURSSERIER, "formelbladet", "formelbladet-ma2"].filter((namn) => SERIER[namn] && iSerie(namn).length), ...(KLASSER.length ? [PROV] : []), ...(SPEL_SYNS ? [SPEL] : [])];
   // En hylla som adressen kan visa: berättelserna (#filmer), en serie, Inför provet eller Spel.
   const arHylla = (h) => !!SERIER[h] || h === PROV || h === SPEL;
@@ -2462,7 +2464,15 @@
   // och lägger den i window.videotekInstallera. Service workern (sw.js) gör appen installerbar, hämtar varje sida
   // från nätet och sparar i appen spelens filer efter fillistan spel-app.json, så en ny utläggning syns vid nästa start.
   // Vilken flik som är vald läses ur #flikar[data-hylla], som valjHylla sätter vid varje byte.
-  {
+  // Utan spelen (SPEL_SYNS false, 15/12) körs inget av det: ingen knapp, ingen service worker, och en service worker som
+  // eleven fått tidigare tas bort, tillsammans med det den sparat. public/sw.js är då verktyg/sw-bort.js, som gör samma
+  // sak i en installerad app.
+  if (!SPEL_SYNS) {
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      navigator.serviceWorker.getRegistrations().then((r) => r.forEach((x) => x.unregister())).catch(() => {});
+      if (window.caches) caches.keys().then((n) => n.filter((x) => /^spel-/.test(x)).forEach((x) => caches.delete(x))).catch(() => {});
+    }
+  } else {
     const knapp = $("installera"), ios = $("installera-ios"), flikar = $("flikar");
     const fristaende = () => ["standalone", "minimal-ui", "fullscreen", "window-controls-overlay"].some((d) => matchMedia(`(display-mode: ${d})`).matches) || navigator.standalone === true;
     const arIos = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);

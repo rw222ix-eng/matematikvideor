@@ -34,12 +34,15 @@ export function huvudText(huvuden) {
 // Pages-funktionerna (functions/spel/) körs bara för spelserverns adresser och menyns filmer. Utan _routes.json skulle
 // varje fil under /spel/ gå genom en funktion och kosta ett anrop i Workers-kvoten. /spel/figur/meny/* ger Range (206)
 // på menyns filmer, som Safari kräver (functions/spel/figur/meny/[[fil]].js, 14/11).
-export const RUTTER = { version: 1, include: ["/spel/rum", "/spel/inlogg", "/spel/inlogg/*", "/spel/larare", "/spel/topplista", "/spel/halsa", "/spel/rapport", "/spel/utmaning", "/spel/klasser", "/spel/figur/meny/*"], exclude: [] };
+// Utan spelen (15/12, tills Unreal-spelet är klart) går hela /spel/ och /inlogg/ till functions/spel/_middleware.js och
+// functions/inlogg/_middleware.js, som skickar eleven till startsidan. Raden med spelserverns adresser står i commiten
+// «Spelen bort från videoteket» och kommer tillbaka med git revert av den.
+export const RUTTER = { version: 1, include: ["/spel", "/spel/*", "/inlogg", "/inlogg/*"], exclude: [] };
 
 export function skrivCloudflareHuvuden(huvuden, publicDir) {
   writeFileSync(join(publicDir, "_headers"), huvudText(huvuden), "utf8");
   writeFileSync(join(publicDir, "_routes.json"), JSON.stringify(RUTTER, null, 2) + "\n", "utf8");
-  console.log("public/_headers: skrivet ur verktyg/huvuden.json. public/_routes.json: bara spelserverns adresser och menyns filmer går till funktionerna.");
+  console.log("public/_headers: skrivet ur verktyg/huvuden.json. public/_routes.json: /spel/ och /inlogg/ går till funktionerna, som skickar till startsidan.");
 }
 
 // Spelens webbapp (Installera-knappen, 15/11): sw.js, manifestet och appens fillista har egna regler (Cache-Control: no-cache).

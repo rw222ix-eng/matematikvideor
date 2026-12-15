@@ -7,12 +7,14 @@
  *    och med spelserverns provkonton (LOKALT=1) loggas en elev in, laddar om och loggar ut,
  *  - skärmbilder av fliken på dator och telefon (SKARM, standard E:/tmp-three).
  * Med SPEL_SYNS = false i public/index.html (fliken gömd tills alla spel har flerspelarläge) provas i stället att fliken
- * inte syns och att #spel går till #filmer. Klasslänken provas i båda lägena.
+ * inte syns och att #spel går till #filmer. Klasslänken provas i båda lägena. När spelen är borta från videoteket (15/12,
+ * functions/spel/_middleware.js finns) provas i stället för inloggningen att /spel/ och /inlogg/ skickar till startsidan,
+ * att webbappen inte läggs ut och att en gammal service worker tas bort.
  *
  *   BAS=http://127.0.0.1:8797 node verktyg/spelflikprov.mjs
  */
 import { createRequire } from "node:module";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { CSP, INLOGG_CSP, INLOGG_COOP } from "./csp.mjs";
 const require = createRequire(process.env.E2E || "file:///E:/Transkribera/e2e/");
 const { chromium } = require("playwright");
@@ -28,6 +30,8 @@ prov("startsidan har kvar sin strikta policy", csp.split(", ")[0].startsWith(CSP
 const klasser = JSON.parse(readFileSync(new URL("../public/prov.json", import.meta.url), "utf8")).klasser.map((k) => k.namn);
 const [K1] = klasser;
 const SYNS = /const SPEL_SYNS = true;/.test(readFileSync(new URL("../public/index.html", import.meta.url), "utf8"));
+// Spelen borta från videoteket (15/12): /spel/ och /inlogg/ skickar till startsidan (functions/spel/_middleware.js).
+const BORTA = existsSync(new URL("../functions/spel/_middleware.js", import.meta.url));
 console.log(`  (fliken Spel ${SYNS ? "syns" : "är gömd"}: SPEL_SYNS i public/index.html)`);
 
 const webb = await chromium.launch({ channel: "chrome", headless: !process.env.VISA });
@@ -107,43 +111,66 @@ if (SYNS) {
 }
 prov("policyn stoppar inget på startsidan", (await q.evaluate(() => window.__brott)).length === 0, (await q.evaluate(() => window.__brott)).slice(0, 5).join(" | "));
 prov("inga JS-fel på startsidan", q.jsFel.length === 0, q.jsFel.slice(0, 3).join(" | "));
-// Inloggningssidan har en egen policy: den enda som släpper in Googles skript, och Googles fönster får svara.
-const inl = await fetch(`${BAS}/inlogg/`);
-const inlCsp = inl.headers.get("content-security-policy") || "";
-prov("/inlogg/ har inloggningens policy och inte sidans", inlCsp === INLOGG_CSP, inlCsp.slice(0, 200));
-prov("/inlogg/ låter Googles fönster svara", inl.headers.get("cross-origin-opener-policy") === INLOGG_COOP, inl.headers.get("cross-origin-opener-policy"));
-prov("startsidan släpper inte in Google", !/accounts\.google\.com/.test(csp));
-const spelCsp = (await fetch(`${BAS}/spel/tron.html`)).headers.get("content-security-policy") || "";
-prov("spelsidorna släpper inte in Google", !/accounts\.google\.com/.test(spelCsp) && /script-src 'self'/.test(spelCsp), spelCsp.slice(0, 120));
-// /spel/inlogg går genom funktionen till spelservern, och sidan säger vem eleven är. Utan klient-id och utan provkonton
-// finns ingen knapp, och eleven kan spela som gäst. Sidans egen fråga har Sec-Fetch-Site: same-origin, och utan den
-// svarar servern ute {"fel":"adress"} (lokalt släpper LOKALT=1 igenom).
-const lage = await fetch(`${BAS}/spel/inlogg`, { headers: { "Sec-Fetch-Site": "same-origin" } }).then((r) => r.json()).catch(() => null);
-prov("/spel/inlogg svarar genom funktionen", !!lage && lage.inloggad === false && lage.klass === null, JSON.stringify(lage));
-await q.goto(`${BAS}/inlogg/?till=%2F%23spel`, { waitUntil: "load" });
-await q.waitForFunction(() => document.getElementById("lage").textContent !== "Hämtar …", null, { timeout: 15000 }).catch(() => {});
-prov("inloggningssidan säger vad som händer med uppgifterna", /Den sparas inte/.test(await q.locator(".vet").textContent()) && /Din lärare kan alltid se vem som har vilket spelnamn/.test(await q.locator(".vet").textContent()));
-prov("Spela som gäst går till fliken Spel", (await q.locator("#tillbaka").getAttribute("href")) === "/#spel");
-await q.goto(`${BAS}/inlogg/?till=${encodeURIComponent("//elak.example/")}`, { waitUntil: "load" });
-prov("vägen tillbaka tar bara emot sidans egna vägar", (await q.locator("#tillbaka").getAttribute("href")) === "/#spel");
-if (lage && lage.prov) {
-  // Spelservern tar emot provkonton (bara lokalt, verktyg/spel-inlogg-prov.mjs i guidens repo): hela vägen som en elev.
-  await q.goto(`${BAS}/inlogg/?till=%2F%23spel`, { waitUntil: "load" });
-  await q.locator("#prov:not([hidden])").waitFor({ timeout: 15000 });
-  await q.fill("#provkonto", "elev1@elev.skola.example");
-  await q.locator("#prov button").dblclick();
-  await q.waitForFunction(() => location.hash === "#spel" && location.pathname === "/", null, { timeout: 20000 }).catch(() => {});
-  await q.locator("#spelval #spel-ut").waitFor({ timeout: 15000 }).catch(() => {});
-  prov("provkontot loggas in och fliken Spel säger klassen", /TE26A/.test(await q.locator("#spelval").textContent()), await q.locator("#spelval").textContent());
-  prov("kortet säger klassens topplista", /topplista för TE26A/.test(await q.locator('#spar a[data-spel="tron"] .moment').textContent()));
+if (BORTA) {
+  // Spelen borta (15/12, tills Unreal-spelet är klart): varje gammal adress under /spel/ och /inlogg/ skickar eleven till
+  // startsidan, med klassen om den står i adressen, och spelens webbapp finns inte.
+  for (const [vag, mal] of [["/spel", "/"], ["/spel/", "/"], ["/spel/tron", "/"], ["/spel/tron.html", "/"], ["/spel/pacman", "/"], ["/spel/rum", "/"],
+    ["/spel/inlogg", "/"], ["/spel/figur/meny/tron.webm", "/"], [`/spel/skepp?klass=${K1}`, `/?klass=${K1}`], ["/spel/tron?klass=%3Cb%3E", "/"],
+    ["/inlogg/", "/"], ["/inlogg/?till=%2F%23spel", "/"], ["/inlogg/personuppgifter.html", "/"]]) {
+    const r = await fetch(`${BAS}${vag}`, { redirect: "manual" });
+    prov(`borta: ${vag} skickar till ${mal}`, r.status === 302 && r.headers.get("location") === mal, `${r.status} ${r.headers.get("location")}`);
+  }
+  for (const vag of ["/manifest.webmanifest", "/spel-app.json", "/ikon/spel-192.png"]) prov(`borta: ${vag} läggs inte ut`, (await fetch(`${BAS}${vag}`)).status === 404);
+  prov("borta: sw.js tar bort sig själv", /registration\.unregister\(\)/.test(await (await fetch(`${BAS}/sw.js`)).text()));
+  await q.goto(`${BAS}/spel/tron?klass=${K1}`, { waitUntil: "load" });
+  await q.waitForFunction(() => location.search === "", null, { timeout: 15000 }).catch(() => {});
+  prov("borta: en gammal spellänk med klass hamnar på startsidan", new URL(q.url()).pathname === "/" && new URL(q.url()).search === "", q.url());
+  prov("borta: ingen länk till webbappen", (await q.locator('link[rel="manifest"]').count()) === 0);
+  // En service worker som eleven fick av spelen tas bort vid nästa besök.
+  await q.evaluate(() => navigator.serviceWorker.register("/sw.js", { scope: "/" }).then(() => navigator.serviceWorker.ready)).catch(() => {});
   await q.reload({ waitUntil: "load" });
-  await q.locator("#spelval #spel-ut").waitFor({ timeout: 15000 }).catch(() => {});
-  prov("inloggningen står kvar efter omladdning", /TE26A/.test(await q.locator("#spelval").textContent()));
-  await q.locator("#spel-ut").dblclick().catch(() => {});
-  await q.locator("#spelval #spel-in").waitFor({ timeout: 15000 }).catch(() => {});
-  prov("Logga ut ger gäst igen", /gäst/i.test(await q.locator("#spelval").textContent()));
-  prov("inga JS-fel under inloggningen", q.jsFel.length === 0, q.jsFel.slice(0, 3).join(" | "));
-} else console.log("  (spelservern tar inte emot provkonton här: inloggningen som elev provas inte)");
+  await q.waitForFunction(() => navigator.serviceWorker.getRegistrations().then((r) => r.length === 0), null, { timeout: 15000, polling: 500 }).catch(() => {});
+  prov("borta: ingen service worker efter ett besök", (await q.evaluate(() => navigator.serviceWorker.getRegistrations().then((r) => r.length))) === 0);
+  prov("borta: inga JS-fel", q.jsFel.length === 0, q.jsFel.slice(0, 3).join(" | "));
+} else {
+  // Inloggningssidan har en egen policy: den enda som släpper in Googles skript, och Googles fönster får svara.
+  const inl = await fetch(`${BAS}/inlogg/`);
+  const inlCsp = inl.headers.get("content-security-policy") || "";
+  prov("/inlogg/ har inloggningens policy och inte sidans", inlCsp === INLOGG_CSP, inlCsp.slice(0, 200));
+  prov("/inlogg/ låter Googles fönster svara", inl.headers.get("cross-origin-opener-policy") === INLOGG_COOP, inl.headers.get("cross-origin-opener-policy"));
+  prov("startsidan släpper inte in Google", !/accounts\.google\.com/.test(csp));
+  const spelCsp = (await fetch(`${BAS}/spel/tron.html`)).headers.get("content-security-policy") || "";
+  prov("spelsidorna släpper inte in Google", !/accounts\.google\.com/.test(spelCsp) && /script-src 'self'/.test(spelCsp), spelCsp.slice(0, 120));
+  // /spel/inlogg går genom funktionen till spelservern, och sidan säger vem eleven är. Utan klient-id och utan provkonton
+  // finns ingen knapp, och eleven kan spela som gäst. Sidans egen fråga har Sec-Fetch-Site: same-origin, och utan den
+  // svarar servern ute {"fel":"adress"} (lokalt släpper LOKALT=1 igenom).
+  const lage = await fetch(`${BAS}/spel/inlogg`, { headers: { "Sec-Fetch-Site": "same-origin" } }).then((r) => r.json()).catch(() => null);
+  prov("/spel/inlogg svarar genom funktionen", !!lage && lage.inloggad === false && lage.klass === null, JSON.stringify(lage));
+  await q.goto(`${BAS}/inlogg/?till=%2F%23spel`, { waitUntil: "load" });
+  await q.waitForFunction(() => document.getElementById("lage").textContent !== "Hämtar …", null, { timeout: 15000 }).catch(() => {});
+  prov("inloggningssidan säger vad som händer med uppgifterna", /Den sparas inte/.test(await q.locator(".vet").textContent()) && /Din lärare kan alltid se vem som har vilket spelnamn/.test(await q.locator(".vet").textContent()));
+  prov("Spela som gäst går till fliken Spel", (await q.locator("#tillbaka").getAttribute("href")) === "/#spel");
+  await q.goto(`${BAS}/inlogg/?till=${encodeURIComponent("//elak.example/")}`, { waitUntil: "load" });
+  prov("vägen tillbaka tar bara emot sidans egna vägar", (await q.locator("#tillbaka").getAttribute("href")) === "/#spel");
+  if (lage && lage.prov) {
+    // Spelservern tar emot provkonton (bara lokalt, verktyg/spel-inlogg-prov.mjs i guidens repo): hela vägen som en elev.
+    await q.goto(`${BAS}/inlogg/?till=%2F%23spel`, { waitUntil: "load" });
+    await q.locator("#prov:not([hidden])").waitFor({ timeout: 15000 });
+    await q.fill("#provkonto", "elev1@elev.skola.example");
+    await q.locator("#prov button").dblclick();
+    await q.waitForFunction(() => location.hash === "#spel" && location.pathname === "/", null, { timeout: 20000 }).catch(() => {});
+    await q.locator("#spelval #spel-ut").waitFor({ timeout: 15000 }).catch(() => {});
+    prov("provkontot loggas in och fliken Spel säger klassen", /TE26A/.test(await q.locator("#spelval").textContent()), await q.locator("#spelval").textContent());
+    prov("kortet säger klassens topplista", /topplista för TE26A/.test(await q.locator('#spar a[data-spel="tron"] .moment').textContent()));
+    await q.reload({ waitUntil: "load" });
+    await q.locator("#spelval #spel-ut").waitFor({ timeout: 15000 }).catch(() => {});
+    prov("inloggningen står kvar efter omladdning", /TE26A/.test(await q.locator("#spelval").textContent()));
+    await q.locator("#spel-ut").dblclick().catch(() => {});
+    await q.locator("#spelval #spel-in").waitFor({ timeout: 15000 }).catch(() => {});
+    prov("Logga ut ger gäst igen", /gäst/i.test(await q.locator("#spelval").textContent()));
+    prov("inga JS-fel under inloggningen", q.jsFel.length === 0, q.jsFel.slice(0, 3).join(" | "));
+  } else console.log("  (spelservern tar inte emot provkonton här: inloggningen som elev provas inte)");
+}
 await ctx2.close();
 
 // 3. Telefon: fliken ryms och kortet syns.
