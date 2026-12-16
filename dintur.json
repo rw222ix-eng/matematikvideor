@@ -5837,5 +5837,104 @@
         }
       }
     ]
+  },
+  "ba1a-10-materialatgang-spill-kostnad": {
+    "notisFran": "Nu får du tre frågor",
+    "fraga": "Mosaik till Gyllene salen. Du får tre frågor.",
+    "passFraga": "Materialåtgång, spill och kostnad. Du får tre frågor.",
+    "slut": [
+      "Först: Ett fält på väggen är fem meter brett och två meter högt. Hur många kvadratmeter är fältet?",
+      "Sen: Arbetarna räknar med tio procent spill. Hur många kvadratmeter mosaik ska de beställa till fältet?",
+      "Sist: En kvadratmeter mosaik kostar hundra kronor. Hur många kronor kostar mosaiken som de beställer?"
+    ],
+    "figur": {
+      "vy": [
+        1920,
+        1080
+      ],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Ett fält på väggen, 5 m brett och 2 m högt, med 10 % spill och 100 kr för varje kvadratmeter.",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: Ett fält på väggen är fem meter brett och två meter högt. Hur många kvadratmeter är fältet?",
+        "typ": "tal",
+        "svar": 10,
+        "tolerans": 0.01,
+        "enhet": "m²",
+        "exempel": "t.ex. 12",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "7",
+            "text": "Du har lagt ihop bredden och höjden. Ytan är bredden gånger höjden: 5 · 2."
+          },
+          {
+            "svar": "14",
+            "text": "14 m är runt om fältet, inte ytan. Ytan är bredden gånger höjden: 5 · 2."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Ytan får vi när vi tar bredden gånger höjden",
+          "text": "5 m · 2 m = ? kvadratmeter"
+        }
+      },
+      {
+        "fraga": "Sen: Arbetarna räknar med tio procent spill. Hur många kvadratmeter mosaik ska de beställa till fältet?",
+        "typ": "tal",
+        "svar": 11,
+        "tolerans": 0.01,
+        "enhet": "m²",
+        "exempel": "t.ex. 15",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "1",
+            "text": "1 m² är bara spillet. Lägg ihop fältet och spillet: 10 + 1."
+          },
+          {
+            "svar": "20",
+            "text": "Tio procent är en tiondel, inte tio kvadratmeter. 10 / 10 = 1, och 10 + 1."
+          },
+          {
+            "svar": "9",
+            "text": "Spillet läggs till, inte dras bort. 10 + 1."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Så tio procent av något får vi när vi delar med tio",
+          "text": "Tio procent av 10 m² är 10 / 10 = 1 m². Lägg ihop: 10 m² + 1 m² = ?"
+        }
+      },
+      {
+        "fraga": "Sist: En kvadratmeter mosaik kostar hundra kronor. Hur många kronor kostar mosaiken som de beställer?",
+        "typ": "tal",
+        "svar": 1100,
+        "tolerans": 0.01,
+        "enhet": "kr",
+        "exempel": "t.ex. 900",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "1000",
+            "text": "Det är priset utan spill. De beställer 11 m², så 11 · 100."
+          },
+          {
+            "svar": "111",
+            "text": "Du har lagt ihop. Varje kvadratmeter kostar 100 kr: 11 · 100."
+          },
+          {
+            "svar": "100",
+            "text": "100 kr är för en kvadratmeter. De beställer 11 m²: 11 · 100."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Vi tar tjugotre gånger tvåhundra kronor",
+          "text": "Antalet kvadratmeter gånger priset: 11 · 100 kr = ?"
+        }
+      }
+    ]
   }
 }
