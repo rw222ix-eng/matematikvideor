@@ -32,7 +32,7 @@ const { provFilmer } = medVideor(videor);
   }
   const { provFilmer: pf } = medVideor(nya);
   const hitta = (k, datum) => pf(prov.klasser.find((x) => x.namn === k).prov.find((p) => p.datum === datum)).map((v) => v.id);
-  const na = hitta("NA26F", "2026-11-19"), te = hitta("TE26A", "2026-12-09"), np = hitta("IndA", "2027-05-19"), ind3 = hitta("IndA", "2027-02-16"), m2c = hitta("NA26F", "2027-03-08");
+  const na = hitta("NA26F", "2026-11-19"), te = hitta("TE26A", "2026-12-09"), np = hitta("IndA", "2027-05-19"), ind3 = hitta("IndA", "2027-02-16"), m2c = hitta("NA26F", "2027-02-18");
   // Malthus (k4-06) står på Ma 2c-hyllan sedan 2026-10-26 och är "utom" i Ma 1c-proven, så en ny k4-film hamnar efter k4-05.
   if (na.indexOf("ma1c-k4-07-prov") !== na.indexOf("ma1c-k4-05-exponentialfunktioner") + 1) fel.push("prov: ny k4-film hamnar inte efter k4-05 i NA26F prov 2");
   const malthus = "ma1c-k4-06-grafisk-ekvationslosning";
@@ -49,6 +49,9 @@ const { provFilmer } = medVideor(videor);
   if (i13b !== ind3.indexOf("ma2a-13-potensekvationer") + 1 || i13b !== ind3.findIndex((x) => x.startsWith("formelbladet-")) - 1 || ma2a3.join() !== ma2a3.slice().sort().join())
     fel.push(`prov: Ma 2a 13b hamnar fel i IndA prov 3: ${ind3.join(", ")}`);
   if (!m2c.includes("ma2c-k1-01-prov") || m2c.indexOf("ma2c-k1-01-prov") > m2c.findIndex((x) => x.startsWith("formelbladet-"))) fel.push("prov: ny Ma 2c-film saknas eller står efter formelbladet i NA26F prov 4");
+  // Ma 2c-filmerna 01 till 04 (ma2c-01-…) kom inte med i något prov, eftersom reglerna bara sa ma2c-k1 (rättat 2026-12-21).
+  const na26f = prov.klasser.find((x) => x.namn === "NA26F").prov.filter((p) => p.kurs === "Matematik 2c" && /^Prov /.test(p.namn));
+  for (const { id } of videor.filter((v) => v.id.startsWith("ma2c-"))) if (!na26f.some((p) => pf(p).some((v) => v.id === id))) fel.push(`prov: ${id} står inte i något av NA26F:s kapitelprov i Ma 2c`);
 }
 const dag = process.argv[2] || new Date().toISOString().slice(0, 10);
 
