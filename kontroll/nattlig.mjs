@@ -4,7 +4,7 @@
  *
  * 1. Filerna: HEAD byggs som hos Cloudflare och GitHub Pages (verktyg/publicera.mjs), och varje fil jämförs med den
  *    som serveras. Skiljer en fil har någon ändrat sidan utanför repot, eller så har en publicering inte
- *    gått igenom. Inbäddningssidorna (inbaddat/public) jämförs på samma sätt.
+ *    gått igenom. Det som pages.yml tar bort före utläggningen jämförs inte, men får inte ligga ute. Inbäddningssidorna (inbaddat/public) jämförs på samma sätt.
  * 2. Huvudena: varje huvud i verktyg/huvuden.json och inbaddat/huvuden.json ska finnas live med samma värde.
  * 3. Sidan i Chrome: startsidan, sökningen, en film som spelas, Din tur med GeoGebra, formelbladet, Newton
  *    och YouTube-reserven, utan CSP-brott i någon ram. Trusted Types nekar rå HTML, srcdoc och nya
@@ -19,7 +19,7 @@
  */
 import { chromium } from "playwright-core";
 import { execFileSync } from "node:child_process";
-import { appendFileSync, cpSync, mkdtempSync, readFileSync, readdirSync } from "node:fs";
+import { appendFileSync, cpSync, existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -43,11 +43,25 @@ const skriv = (s) => { console.log(s); rapport.push(s); };
 const git = (...a) => execFileSync("git", a, { cwd: ROT, encoding: "utf8" }).trim();
 const HEAD = git("rev-parse", "HEAD");
 const mainNu = () => git("ls-remote", "https://github.com/rw222ix-eng/matematikvideor", "refs/heads/main").split(/\s/)[0];
-const VIDARE = /publicera\.mjs --vidarekoppla/.test(readFileSync(join(ROT, ".github/workflows/pages.yml"), "utf8"));
+const PAGES_YML = readFileSync(join(ROT, ".github/workflows/pages.yml"), "utf8");
+const VIDARE = /publicera\.mjs --vidarekoppla/.test(PAGES_YML);
+// Det som pages.yml tar bort före utläggningen («rm -rf public/inlogg …», spelens filer sedan 15/12) tas bort här
+// också, och ska inte ligga ute. Raderna läses ur pages.yml, så att kontrollen följer med när spelen kommer tillbaka.
+const BORTTAGET = [...new Set([...PAGES_YML.matchAll(/^\s*- run: rm -rf (public\/.+)$/gm)].flatMap((m) => m[1].trim().split(/\s+/)))];
+function borttagna(rot) {
+  const ut = [];
+  for (const b of BORTTAGET) {
+    const delar = b.split("/").slice(1), sist = delar.pop(), mapp = join(rot, ...delar);
+    const re = new RegExp("^" + sist.split("*").map((x) => x.replace(/[.+?^${}()|[\]\\]/g, "\\$&")).join("[^/]*") + "$");
+    if (existsSync(mapp)) for (const n of readdirSync(mapp)) if (re.test(n)) ut.push([...delar, n].join("/"));
+  }
+  return ut;
+}
 
 function bygg(vidare) {
   const mapp = mkdtempSync(join(tmpdir(), "videotek-"));
   for (const d of ["public", "verktyg"]) cpSync(join(ROT, d), join(mapp, d), { recursive: true });
+  for (const b of borttagna(join(mapp, "public"))) rmSync(join(mapp, "public", b), { recursive: true });
   execFileSync(process.execPath, [join(mapp, "verktyg", "publicera.mjs"), "--public", join(mapp, "public"), ...(vidare ? ["--vidarekoppla"] : [])], { stdio: ["ignore", "ignore", "inherit"] });
   return join(mapp, "public");
 }
@@ -80,6 +94,16 @@ async function jamfor(bas, rot, lista) {
     }
   }));
   return skiljer;
+}
+
+// Det borttagna får svara 404 eller skicka vidare (/inlogg/ går till startsidan), men aldrig med filen själv.
+async function liggerKvar(bas) {
+  const rot = join(ROT, "public"), kvar = [];
+  for (const rel of filer(rot).filter((f) => borttagna(rot).some((b) => f === b || f.startsWith(b + "/")))) {
+    const r = await hamta(adress(bas, rel));
+    if (r.status === 200 && sha(r.kropp) === sha(readFileSync(join(rot, rel)))) kvar.push(`${rel}: ligger ute, fast pages.yml tar bort den`);
+  }
+  return kvar;
 }
 
 // ---- Huvudena ur huvuden.json ----
@@ -266,8 +290,8 @@ const app = filer(vercelBygge).find((f) => /^app\.[0-9a-f]{16}\.js$/.test(f));
 const omslag = filer(vercelBygge).find((f) => f.startsWith("omslag/"));
 const delar = {
   // 404.html serveras bara som svar på en adress som saknas, aldrig som sig själv.
-  "filer hos Cloudflare": () => jamfor(V, vercelBygge, filer(vercelBygge).filter((f) => f !== "404.html")),
-  "filer hos Pages": () => jamfor(P, pagesBygge, filer(pagesBygge)),
+  "filer hos Cloudflare": () => jamfor(V, vercelBygge, filer(vercelBygge).filter((f) => f !== "404.html")).then(async (f) => [...f, ...await liggerKvar(V)]),
+  "filer hos Pages": () => jamfor(P, pagesBygge, filer(pagesBygge)).then(async (f) => [...f, ...await liggerKvar(P)]),
   "filer på inbäddningsadressen": () => jamfor(I, inbaddatRot, filer(inbaddatRot)),
   "huvuden hos Cloudflare": () => huvuden(V, join(ROT, "verktyg", "huvuden.json"), ["/", "/videor.json", `/${app}`, `/${omslag}`, "/film/arkimedes-och-cirkeln/"]),
   "huvuden på inbäddningsadressen": () => huvuden(I, join(ROT, "inbaddat", "huvuden.json"), ["/", "/ggb.html", "/yt.html"]),
