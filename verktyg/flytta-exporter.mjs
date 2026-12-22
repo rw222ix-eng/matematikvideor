@@ -1,13 +1,14 @@
 /**
- * Flyttar utlagda filmers utbytta versioner och mellanexporter från E: till D: (Rickard 2026-12-12 på kortet om
- * E-disken: «Flytta efter utläggning»). Filmbyggena lägger cirka 100 GB per dygn i <mapp>/assets/export, och E: blev
- * full igen två dagar efter varje rensning. Urvalet och kontrollen är desamma som när det gjordes för hand 12/12.
+ * Städar <mapp>/assets/export för utlagda filmer. Filmbyggena lägger cirka 100 GB per dygn där, och E: blev full igen
+ * två dagar efter varje rensning.
  *
- * Det som flyttas, i en byggmapp till en film som ligger i public/videor.json på main:
- *   - utgar-*.mp4 (slutfilmer som en nyare export bytt ut)
- *   - <mapp>-1080p-varvD.mp4, -varvD-filmiskt, -ingang, -ingang-ljud och -klipp (mellanexporter)
- * och bara när filen är äldre än ett dygn och äldre än releasen som ligger ute, så att det som byggs för nästa version
- * står kvar. Aldrig slutfilmen <mapp>-1080p.mp4, aldrig något utanför assets/export (release-mappar, röst- och
+ * I en byggmapp till en film som ligger i public/videor.json på main:
+ *   - utgar-*.mp4 (slutfilmer som en nyare export bytt ut) FLYTTAS till D: (Rickard 2026-12-12 på kortet om E-disken:
+ *     «Flytta efter utläggning»)
+ *   - mellanstegen <mapp>-1080p.mp4 (råexporten), -varvD, -varvD-filmiskt, -ingang, -ingang-ljud och -klipp TAS BORT
+ *     (Rickard 2026-12-22 på kortet om E-disken: «Ja, bygg den»). De går att bygga om: nästa bygge gör då hela steget.
+ * Bara när filen är äldre än ett dygn och äldre än releasen som ligger ute, så att det som byggs för nästa version
+ * står kvar. Aldrig något utanför assets/export (release-mappar, röst- och
  * Topaz-cache ligger i cache/), aldrig en mapp som ett jobb i Big Brain Clubs kö, en process, .las/appen eller en
  * ändring de senaste 15 minuterna rör, och aldrig en fil som en process har öppen: filen byter först namn till
  * .flyttas-<namn> i samma mapp, och det nekar Windows då.
@@ -28,8 +29,8 @@
  * sex timmar. Den kopierar också sig själv till _stadning/flytta-exporter.mjs, som _bygg/bygg-varvD.sh anropar med
  * `tillbaka` innan delbygget läser förra bygget.
  *
- *   node verktyg/flytta-exporter.mjs torr                                   visar vad som skulle flyttas, ändrar inget
- *   node verktyg/flytta-exporter.mjs kor [--om-dags]                         flyttar
+ *   node verktyg/flytta-exporter.mjs torr                                   visar vad som skulle ske, ändrar inget
+ *   node verktyg/flytta-exporter.mjs kor [--om-dags]                         flyttar och tar bort
  *   node verktyg/flytta-exporter.mjs tillbaka <mapp> [<filnamn> ...]         lägger tillbaka (förval: varvD och varvD-filmiskt)
  *   node verktyg/flytta-exporter.mjs --prov                                 ska sluta med «alla fall rätt»
  *
@@ -42,7 +43,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-export const VERSION = 2;
+export const VERSION = 3;
 
 const ROT = "E:/Matematikvideos";
 const MAL = "D:/";
@@ -66,9 +67,9 @@ const gb = (b) => `${(b / GIB).toFixed(1).replace(".", ",")} GB`;
 const snedstreck = (p) => String(p).replace(/\\/g, "/");
 const datum = (ms) => new Date(ms).toLocaleDateString("sv-SE");
 
-// Vad filen är, eller null när den aldrig flyttas. N är byggmappens namn.
+// Vad filen är, eller null när den aldrig rörs. N är byggmappens namn. utgar flyttas, resten tas bort.
 export function sort(namn, N) {
-  if (namn === `${N}-1080p.mp4`) return null;
+  if (namn === `${N}-1080p.mp4`) return "raexport";
   if (/^utgar-.+\.mp4$/i.test(namn)) return "utgar";
   for (const s of SORTER) if (namn === `${N}-1080p-${s}.mp4`) return s;
   return null;
@@ -185,7 +186,7 @@ export async function planera(m) {
     if (skyddad(d.p, skydd)) { plan.kvar.push(`${d.namn}: står i rors-inte.txt`); continue; }
     const a = aktiv(d, m, processer);
     if (a) { plan.kvar.push(`${d.namn} (${filer.length} filer, ${gb(filer.reduce((s, f) => s + f.byte, 0))}) står kvar: ${a}`); continue; }
-    for (const f of filer) plan.filer.push({ ...f, mapp: d.namn, film: d.film.id, dst: malVag(m, d.namn, f.namn) });
+    for (const f of filer) plan.filer.push({ ...f, mapp: d.namn, film: d.film.id, dst: f.sort === "utgar" ? malVag(m, d.namn, f.namn) : null });
   }
   return plan;
 }
@@ -227,6 +228,23 @@ export function flytta(f, m) {
     return null;
   } catch (e) {
     try { fs.rmSync(kopia, { force: true }); } catch { /* finns inte */ }
+    if (lst(tmp) && !lst(f.src)) { try { fs.renameSync(tmp, f.src); } catch { /* aterstall tar den nästa gång */ } }
+    return `fel: ${e.message}`;
+  }
+}
+
+// Tar bort ett mellansteg. Svar: null när det är borta, annars skälet. Raden «raderad» utan mål i manifestet gör att
+// `tillbaka` inte hämtar en äldre kopia från D: i dess ställe.
+export function radera(f, m) {
+  const tmp = path.join(path.dirname(f.src), `.flyttas-${f.namn}`);
+  try { fs.renameSync(f.src, tmp); }
+  catch (e) { return `används (${e.code ?? e.message})`; }
+  try {
+    fs.mkdirSync(m.mapp, { recursive: true });
+    fs.appendFileSync(manifestFil(m), `${new Date(m.nu()).toISOString()}\t${snedstreck(f.src)}\t\t${f.byte}\traderad\n`);
+    fs.rmSync(tmp);
+    return null;
+  } catch (e) {
     if (lst(tmp) && !lst(f.src)) { try { fs.renameSync(tmp, f.src); } catch { /* aterstall tar den nästa gång */ } }
     return `fel: ${e.message}`;
   }
@@ -278,7 +296,9 @@ export function rensaD(m, { torr = false, logg = () => {} } = {}) {
 // tiden), eller null.
 function hittaPaD(m, mapp, namn) {
   const mal = normal(path.join(m.rot, mapp, "assets", "export", namn));
-  const rader = lasManifest(m).filter((r) => normal(r.src) === mal && lst(r.dst)?.isFile());
+  const alla = lasManifest(m).filter((r) => normal(r.src) === mal);
+  if (alla.length && !alla.at(-1).dst) return null;
+  const rader = alla.filter((r) => lst(r.dst)?.isFile());
   if (rader.length) { const r = rader.at(-1); return { dst: r.dst, ns: r.ns, byte: r.byte }; }
   // Flyttat innan manifestet fanns (12/12 för hand): den nyaste mappen Fran-E-*.
   let bast = null;
@@ -316,7 +336,7 @@ export function tillbaka(m, mapp, namn = []) {
     if (!kalla) {
       const mal = normal(path.join(m.rot, rel, "assets", "export", n));
       const r = lasManifest(m).filter((x) => normal(x.src) === mal).at(-1);
-      if (r?.ns === "raderad") console.log(`${n} togs bort från D: ${datum(Date.parse(r.tid))} efter 30 dagar: delbygget gör hela steget`);
+      if (r?.ns === "raderad") console.log(`${n} togs bort ${datum(Date.parse(r.tid))} ${r.dst ? "från D: efter 30 dagar" : "efter utläggningen"}: delbygget gör hela steget`);
       continue;
     }
     const tmp = path.join(p, "assets", "export", `.tillbaka-${n}`);
@@ -396,12 +416,20 @@ export async function kor(m, { torr = false, omDags = false } = {}) {
     const plan = await planera(m);
     for (const k of plan.kvar) logg(`står kvar: ${k}`);
     const summa = plan.filer.reduce((s, f) => s + f.byte, 0);
-    logg(`${plan.filer.length} filer att flytta, ${gb(summa)}`);
-    let antal = 0, byte = 0, hoppade = 0, stannade = null;
+    logg(`${plan.filer.length} filer att flytta eller ta bort, ${gb(summa)}`);
+    let antal = 0, byte = 0, borta = 0, bortaByte = 0, hoppade = 0, stannade = null;
     for (const [i, f] of plan.filer.entries()) {
       const rel = `${f.mapp}/assets/export/${f.namn}`;
-      if (torr) { logg(`flyttas  ${gb(f.byte).padStart(9)}  ${rel}  ->  ${snedstreck(f.dst)}`); continue; }
-      if (m.ledigt(m.mal) - f.byte < MARGINAL_D) { stannade = `D: skulle få mindre än ${gb(MARGINAL_D)} ledigt`; logg(`STANNADE: ${stannade}`); break; }
+      if (torr) { logg(`${f.dst ? "flyttas " : "tas bort"} ${gb(f.byte).padStart(9)}  ${rel}${f.dst ? `  ->  ${snedstreck(f.dst)}` : ""}`); continue; }
+      if (!f.dst) {
+        const fel = radera(f, m);
+        if (fel) { hoppade++; logg(`${i + 1}/${plan.filer.length} står kvar, ${fel}: ${rel}`); continue; }
+        borta++; bortaByte += f.byte;
+        logg(`${i + 1}/${plan.filer.length} borttagen ${gb(f.byte)}: ${rel}`);
+        continue;
+      }
+      // Full disk på D: stoppar bara flytten: mellanstegen tas bort ändå.
+      if (stannade || m.ledigt(m.mal) - f.byte < MARGINAL_D) { if (!stannade) logg(`STANNADE: ${(stannade = `D: skulle få mindre än ${gb(MARGINAL_D)} ledigt`)}`); continue; }
       const fel = flytta(f, m);
       if (fel) { hoppade++; logg(`${i + 1}/${plan.filer.length} står kvar, ${fel}: ${rel}`); continue; }
       antal++; byte += f.byte;
@@ -409,20 +437,21 @@ export async function kor(m, { torr = false, omDags = false } = {}) {
     }
     if (torr) return { plan, raderade, loggFil };
     const efterE = m.ledigt(m.rot);
-    logg(`KLART flyttade=${antal} hoppade=${hoppade} GB=${gb(byte)} raderade på D:=${raderade.length} (${gb(raderatByte)}). Ledigt efter: E: ${gb(efterE)}, D: ${gb(m.ledigt(m.mal))}`);
-    fs.writeFileSync(senastFil, JSON.stringify({ tid: m.nu(), klar: true, antal, byte, raderade: raderade.length, logg: snedstreck(loggFil) }));
-    if (antal || raderade.length) {
+    logg(`KLART flyttade=${antal} hoppade=${hoppade} GB=${gb(byte)} borttagna på E:=${borta} (${gb(bortaByte)}) raderade på D:=${raderade.length} (${gb(raderatByte)}). Ledigt efter: E: ${gb(efterE)}, D: ${gb(m.ledigt(m.mal))}`);
+    fs.writeFileSync(senastFil, JSON.stringify({ tid: m.nu(), klar: true, antal, byte, borta, bortaByte, raderade: raderade.length, logg: snedstreck(loggFil) }));
+    if (antal || borta || raderade.length) {
+      if (borta) fs.appendFileSync(path.join(m.mapp, "stadning.log"), `${new Date(m.nu()).toLocaleString("sv-SE")}  -  tog bort ${borta} mellansteg, ${gb(bortaByte)}, se ${snedstreck(loggFil)}\n`);
       if (antal) fs.appendFileSync(path.join(m.mapp, "stadning.log"), `${new Date(m.nu()).toLocaleString("sv-SE")}  -  flyttade ${antal} exporter, ${gb(byte)}, till ${snedstreck(m.mal)}Fran-E-${datum(m.nu())}, se ${snedstreck(loggFil)}\n`);
       const d = new Date(m.nu());
-      const mapparna = [...new Set(plan.filer.map((f) => f.mapp))];
-      const text = `\n## Exporterna flyttade till D: ${d.getDate()}/${d.getMonth() + 1}: ${antal} filer, ${gb(byte)}${raderade.length ? `, ${raderade.length} gamla borttagna på D:` : ""} (${datum(m.nu())})\n\n`
-        + `Av sig själv efter utläggning (verktyg/flytta-exporter.mjs, Rickard 12/12 «Flytta efter utläggning» och «Radera efter 30 dagar»). `
-        + `${antal ? `Ur ${mapparna.length} byggmappar till D:\\Fran-E-${datum(m.nu())}\\Matematikvideos\\. ` : ""}`
+      const mapparna = [...new Set(plan.filer.filter((f) => f.dst).map((f) => f.mapp))];
+      const text = `\n## Exporterna städade ${d.getDate()}/${d.getMonth() + 1}: ${borta} mellansteg borta (${gb(bortaByte)}), ${antal} utbytta till D: (${gb(byte)})${raderade.length ? `, ${raderade.length} gamla borttagna på D:` : ""} (${datum(m.nu())})\n\n`
+        + `Av sig själv efter utläggning (verktyg/flytta-exporter.mjs, Rickard 22/12 «Ja, bygg den», 12/12 «Flytta efter utläggning» och «Radera efter 30 dagar»). `
+        + `${antal ? `Utbytta versioner ur ${mapparna.length} byggmappar till D:\\Fran-E-${datum(m.nu())}\\Matematikvideos\\. ` : ""}`
         + `${raderade.length ? `${raderade.length} kopior äldre än 30 dagar borttagna på D:, ${gb(raderatByte)}. ` : ""}Ledigt på E: ${gb(foreE)} före, ${gb(efterE)} efter. `
         + `${hoppade ? `${hoppade} filer stod kvar. ` : ""}${stannade ? `Stannade: ${stannade}. ` : ""}Loggen: ${snedstreck(loggFil)}.\n`;
       try { fs.appendFileSync(m.minneFil, text); } catch (e) { logg(`raden i minnet kunde inte skrivas: ${e.message}`); }
     }
-    return { antal, byte, hoppade, stannade, raderade: raderade.length, foreE, efterE, loggFil };
+    return { antal, byte, borta, hoppade, stannade, raderade: raderade.length, foreE, efterE, loggFil };
   } finally {
     if (las) try { fs.unlinkSync(las); } catch { /* redan borta */ }
   }
@@ -509,7 +538,7 @@ async function prov() {
     return p;
   };
   const gammal = 4 * DYGN;
-  // aa: utlagd. Slutfilmen, ett ungt ingångsklipp, ett varvD-filmiskt byggt efter releasen och en okänd fil står kvar.
+  // aa: utlagd. Ett ungt ingångsklipp, ett varvD-filmiskt byggt efter releasen och en okänd fil står kvar.
   fil("aa-nyrost/assets/export/aa-nyrost-1080p.mp4", gammal);
   const aaVarvD = fil("aa-nyrost/assets/export/aa-nyrost-1080p-varvD.mp4", gammal, 1500);
   fil("aa-nyrost/assets/export/utgar-1797014135059-aa-nyrost-1080p.mp4", gammal);
@@ -557,25 +586,25 @@ async function prov() {
     const paD = (mapp, n) => !!lst(malVag(m, mapp, n));
     const torr = await kor(m, { torr: true });
     kolla("torrkörningen flyttar inget", finns("aa-nyrost/assets/export/aa-nyrost-1080p-varvD.mp4") && !lst(path.join(mal, `Fran-E-${datum(NU)}`)));
-    kolla("torrkörningen hittar sex filer", torr.plan.filer.length === 6);
+    kolla("torrkörningen hittar sju filer", torr.plan.filer.length === 7);
     const r = await kor(m);
-    kolla("fem filer flyttade (den öppna står kvar)", r.antal === 5 && r.hoppade === 1);
-    kolla("varvD äldre än ett dygn flyttad", !finns("aa-nyrost/assets/export/aa-nyrost-1080p-varvD.mp4") && paD("aa-nyrost", "aa-nyrost-1080p-varvD.mp4"));
+    kolla("en utbytt flyttad, fem mellansteg borttagna (den öppna står kvar)", r.antal === 1 && r.borta === 5 && r.hoppade === 1);
+    const bort = (mapp, n) => !finns(`${mapp}/assets/export/${n}`) && !paD(mapp, n);
+    kolla("varvD äldre än ett dygn borttagen", bort("aa-nyrost", "aa-nyrost-1080p-varvD.mp4"));
     kolla("utgar flyttad", paD("aa-nyrost", "utgar-1797014135059-aa-nyrost-1080p.mp4"));
-    kolla("ingang-ljud flyttad", paD("aa-nyrost", "aa-nyrost-1080p-ingang-ljud.mp4"));
-    kolla("slutfilmen står kvar", finns("aa-nyrost/assets/export/aa-nyrost-1080p.mp4") && !paD("aa-nyrost", "aa-nyrost-1080p.mp4"));
+    kolla("ingang-ljud borttagen", bort("aa-nyrost", "aa-nyrost-1080p-ingang-ljud.mp4"));
+    kolla("råexporten borttagen", bort("aa-nyrost", "aa-nyrost-1080p.mp4"));
     kolla("fil yngre än ett dygn står kvar", finns("aa-nyrost/assets/export/aa-nyrost-1080p-ingang.mp4"));
     kolla("fil byggd efter releasen står kvar", finns("aa-nyrost/assets/export/aa-nyrost-1080p-varvD-filmiskt.mp4"));
     kolla("okänt namn står kvar", finns("aa-nyrost/assets/export/aa-nyrost-1080p-filmiskt.mp4"));
     kolla("film som inte är utlagd står kvar", finns("bb-nyrost/assets/export/bb-nyrost-1080p-varvD.mp4"));
     kolla("mapp som en process rör står kvar", finns("cc-nyrost/assets/export/cc-nyrost-1080p-varvD.mp4"));
     kolla("mapp som ett jobb i kön rör står kvar", finns("dd-nyrost/assets/export/dd-nyrost-1080p-varvD.mp4"));
-    kolla("arbetskopia med releasens storlek flyttad", paD("ee2-arbete", "ee2-arbete-1080p-klipp.mp4"));
+    kolla("arbetskopia med releasens storlek städad", bort("ee2-arbete", "ee2-arbete-1080p-klipp.mp4"));
     kolla("öppen fil står kvar, med sitt namn", finns("ff-nyrost/assets/export/ff-nyrost-1080p-varvD.mp4") && !finns("ff-nyrost/assets/export/.flyttas-ff-nyrost-1080p-varvD.mp4"));
-    kolla("andra filen i samma mapp flyttad", paD("ff-nyrost", "ff-nyrost-1080p-ingang.mp4"));
+    kolla("andra filen i samma mapp borttagen", bort("ff-nyrost", "ff-nyrost-1080p-ingang.mp4"));
     kolla("vt-klonen rörs inte", finns("vt-x/assets/export/vt-x-1080p-varvD.mp4"));
-    kolla("kopian har samma storlek", lst(malVag(m, "aa-nyrost", "aa-nyrost-1080p-varvD.mp4")).size === 1500);
-    kolla("manifestet har fem nya flyttrader", lasManifest(m).filter((x) => x.tid === new Date(NU).toISOString() && x.ns !== "raderad").length === 5);
+    kolla("manifestet har en ny flyttrad och fem borttagna", lasManifest(m).filter((x) => x.tid === new Date(NU).toISOString() && x.ns !== "raderad").length === 1 && lasManifest(m).filter((x) => x.tid === new Date(NU).toISOString() && x.ns === "raderad" && !x.dst).length === 5);
     kolla("D:: kopia äldre än 30 dagar borttagen", r.raderade === 1 && !lst(dGammal) && !lst(path.join(mal, "Fran-E-2026-11-15")));
     kolla("D:: borttagen fil står i manifestet", lasManifest(m).some((x) => x.ns === "raderad" && normal(x.dst) === normal(dGammal)));
     kolla("D:: borttagen fil står i stadning.log", /tog bort .*gg-nyrost-1080p-varvD\.mp4 på D:/.test(fs.readFileSync(path.join(m.mapp, "stadning.log"), "utf8")));
@@ -584,14 +613,21 @@ async function prov() {
     kolla("D:: fil utanför Fran-E-* står kvar", !!lst(dUtanfor));
     kolla("D:: fil med annan storlek än manifestets står kvar", !!lst(dAnnan));
     kolla("tillbaka efter borttagningen lägger inget och faller inte", tillbaka(m, "gg-nyrost").length === 0 && !lst(path.join(rot, "gg-nyrost", "assets", "export", "gg-nyrost-1080p-varvD.mp4")));
-    kolla("raden i minnet skrevs", /Exporterna flyttade till D: 20\/12: 5 filer/.test(fs.readFileSync(m.minneFil, "utf8")));
-    kolla("en rad i stadning.log", /flyttade 5 exporter/.test(fs.readFileSync(path.join(m.mapp, "stadning.log"), "utf8")));
+    kolla("raden i minnet skrevs", /Exporterna städade 20\/12: 5 mellansteg borta .*, 1 utbytta till D:/.test(fs.readFileSync(m.minneFil, "utf8")));
+    kolla("rader i stadning.log", /tog bort 5 mellansteg/.test(fs.readFileSync(path.join(m.mapp, "stadning.log"), "utf8")) && /flyttade 1 exporter/.test(fs.readFileSync(path.join(m.mapp, "stadning.log"), "utf8")));
     kolla("--om-dags hoppar inom sex timmar", (await kor(m, { omDags: true })).hoppade !== undefined);
-    // Bygget får tillbaka sina filer, med exakt samma ändringstid, och kopian på D: tas bort.
-    const t = tillbaka(m, path.join(rot, "aa-nyrost"));
-    kolla("tillbaka lägger varvD på plats", t.length === 1 && finns("aa-nyrost/assets/export/aa-nyrost-1080p-varvD.mp4"));
-    kolla("tillbaka ger exakt samma ändringstid", fs.statSync(aaVarvD, { bigint: true }).mtimeNs === exakt);
-    kolla("kopian på D: är borta", !paD("aa-nyrost", "aa-nyrost-1080p-varvD.mp4"));
+    // Ett borttaget mellansteg hämtas inte ur en äldre kopia på D:.
+    const aldre = path.join(mal, "Fran-E-2026-12-12", "Matematikvideos", "aa-nyrost", "assets", "export", "aa-nyrost-1080p-varvD.mp4");
+    fs.mkdirSync(path.dirname(aldre), { recursive: true });
+    fs.writeFileSync(aldre, "gammal");
+    kolla("tillbaka hämtar ingen gammal kopia av ett borttaget mellansteg", tillbaka(m, "aa-nyrost").length === 0 && !finns("aa-nyrost/assets/export/aa-nyrost-1080p-varvD.mp4") && !!lst(aldre));
+    // Bygget får tillbaka en flyttad fil, med exakt samma ändringstid, och kopian på D: tas bort.
+    const flyttad = paDgammal("Fran-E-2026-11-22/Matematikvideos/gg-nyrost/assets/export/gg-nyrost-1080p-varvD-filmiskt.mp4");
+    fs.appendFileSync(path.join(m.mapp, "flyttat.tsv"), `${new Date(NU).toISOString()}\t${snedstreck(path.join(rot, "gg-nyrost/assets/export/gg-nyrost-1080p-varvD-filmiskt.mp4"))}\t${snedstreck(flyttad)}\t800\t${exakt}\n`);
+    const tb = tillbaka(m, "gg-nyrost");
+    const tillbakaFil = path.join(rot, "gg-nyrost", "assets", "export", "gg-nyrost-1080p-varvD-filmiskt.mp4");
+    kolla("tillbaka lägger en flyttad fil på plats", tb.length === 1 && !!lst(tillbakaFil) && !lst(flyttad));
+    kolla("tillbaka ger exakt samma ändringstid", !!lst(tillbakaFil) && fs.statSync(tillbakaFil, { bigint: true }).mtimeNs === exakt);
     kolla("tillbaka rör inte en fil som redan finns", tillbaka(m, "aa-nyrost", ["aa-nyrost-1080p-varvD-filmiskt.mp4"]).length === 0);
     // En fil flyttad för hand 12/12 (utan manifest) hittas i den nyaste Fran-E-mappen.
     const hand = path.join(mal, "Fran-E-2026-12-12", "Matematikvideos", "bb-nyrost", "assets", "export", "bb-nyrost-1080p-varvD-filmiskt.mp4");
