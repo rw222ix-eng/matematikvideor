@@ -5929,5 +5929,108 @@
         }
       }
     ]
+  },
+  "ba1a-09-tangens-och-takstol": {
+    "notisFran": "Nu får du tre frågor",
+    "fraga": "Takstolar som Notre-Dames. Du får tre frågor.",
+    "passFraga": "Tangens och takstol. Du får tre frågor.",
+    "slut": [
+      "Först: En takstol är sex meter hög, och halva bredden är tre meter. Vad är tangens för vinkeln nere i hörnet?",
+      "Sen: Hur många grader är vinkeln? Avrunda till hela grader.",
+      "Sist: En annan takstol har vinkeln fyrtiofem grader, och halva bredden är fem meter. Hur många meter hög är takstolen?"
+    ],
+    "figur": {
+      "vy": [
+        1920,
+        1080
+      ],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Två takstolar i en verkstad. 1) Höjden är 6 m och halva bredden 3 m, vad är tan v? 2) Ungefär hur många grader är v? 3) Vinkeln är 45° och halva bredden 5 m, hur många meter hög är takstolen?",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: En takstol är sex meter hög, och halva bredden är tre meter. Vad är tangens för vinkeln nere i hörnet?",
+        "typ": "tal",
+        "svar": 2,
+        "tolerans": 0.01,
+        "enhet": "",
+        "exempel": "t.ex. 4",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "0.5",
+            "text": "Du har delat halva bredden med höjden. Tangens är motstående katet delat med närliggande katet: höjden delat med halva bredden, 6 / 3."
+          },
+          {
+            "svar": "1",
+            "text": "Höjden och halva bredden är inte lika. Dela höjden med halva bredden: 6 / 3."
+          },
+          {
+            "svar": "18",
+            "text": "Du har multiplicerat. Tangens är en division: 6 / 3."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Tangens för v är motstående katet delat med närliggande katet",
+          "text": "Höjden står mitt emot vinkeln, och halva bredden ligger intill. 6 m / 3 m = ?"
+        }
+      },
+      {
+        "fraga": "Sen: Hur många grader är vinkeln? Avrunda till hela grader.",
+        "typ": "tal",
+        "svar": 63,
+        "tolerans": 0.01,
+        "enhet": "°",
+        "exempel": "t.ex. 30",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "63.4",
+            "text": "Rätt vinkel, men avrunda till hela grader. Siffran efter kommat är 4, så du avrundar nedåt."
+          },
+          {
+            "svar": "27",
+            "text": "Du har räknat tangens för 3 / 6. Höjden är motstående katet: tan⁻¹(6 / 3)."
+          },
+          {
+            "svar": "1",
+            "text": "Räknaren står inte i grader. Kolla att det står DEG högst upp på skärmen."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Tryck två gånger på tangensknappen",
+          "text": "Två tryck på tan, sen 6 / 3 eller 2, stäng parentesen och tryck enter."
+        }
+      },
+      {
+        "fraga": "Sist: En annan takstol har vinkeln fyrtiofem grader, och halva bredden är fem meter. Hur många meter hög är takstolen?",
+        "typ": "tal",
+        "svar": 5,
+        "tolerans": 0.01,
+        "enhet": "m",
+        "exempel": "t.ex. 7",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "45",
+            "text": "45 är vinkeln i grader. Ta först tangens för 45° på räknaren, sen gånger halva bredden."
+          },
+          {
+            "svar": "10",
+            "text": "10 m är hela bredden. Räkna med halva bredden, 5 m."
+          },
+          {
+            "svar": "225",
+            "text": "Du har räknat 45 · 5. Ta tangens för 45° först. Det är 1, så höjden är 1 · 5 m."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Så höjden är tre gånger ett komma fyrtiotre meter",
+          "text": "Tryck en gång på tan, skriv 45 och tryck enter. Höjden är halva bredden gånger det talet."
+        }
+      }
+    ]
   }
 }
