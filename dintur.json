@@ -5837,5 +5837,104 @@
         }
       }
     ]
+  },
+  "ba1a-08-matning-och-tolerans": {
+    "notisFran": "Nu får du tre frågor",
+    "fraga": "Betongplattor i Gotthardtunneln. Du får tre frågor.",
+    "passFraga": "Mätning och tolerans. Du får tre frågor.",
+    "slut": [
+      "Först: En betongplatta i tunneln ska vara tjugo centimeter tjock, plus minus en centimeter. Hur många centimeter tjock får plattan vara som mest?",
+      "Sen: Byggarna mäter en annan platta och får arton komma sex centimeter. Avrunda till hela centimeter.",
+      "Sist: En tredje platta ska också vara tjugo centimeter tjock, plus minus en centimeter. Men den är bara sjutton centimeter tjock. Hur många centimeter för tunn är den?"
+    ],
+    "figur": {
+      "vy": [
+        1920,
+        1080
+      ],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Tre betongplattor i tunneln. 1) 20 cm ± 1 cm, hur många cm som mest? 2) 18,6 cm är ungefär hur många hela cm? 3) 20 cm ± 1 cm, men plattan är 17 cm. Hur många cm för tunn?",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: En betongplatta i tunneln ska vara tjugo centimeter tjock, plus minus en centimeter. Hur många centimeter tjock får plattan vara som mest?",
+        "typ": "tal",
+        "svar": 21,
+        "tolerans": 0.01,
+        "enhet": "cm",
+        "exempel": "t.ex. 25",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "19",
+            "text": "19 cm är det tunnaste plattan får vara. Som mest lägger du till: 20 + 1."
+          },
+          {
+            "svar": "20",
+            "text": "20 cm är det plattan ska vara. Toleransen säger att den får vara 1 cm mer: 20 + 1."
+          },
+          {
+            "svar": "22",
+            "text": "Plus minus 1 cm betyder 1 cm åt varje håll, inte 2. Som mest: 20 + 1."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Som mest lägger vi till två centimeter",
+          "text": "Plus minus en centimeter: som mest lägger du till 1 cm. 20 cm + 1 cm = ?"
+        }
+      },
+      {
+        "fraga": "Sen: Byggarna mäter en annan platta och får arton komma sex centimeter. Avrunda till hela centimeter.",
+        "typ": "tal",
+        "svar": 19,
+        "tolerans": 0.01,
+        "enhet": "cm",
+        "exempel": "t.ex. 25",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "18",
+            "text": "Siffran efter kommat är 6. Sex är fem eller mer, så du avrundar uppåt."
+          },
+          {
+            "svar": "18.6",
+            "text": "Det är måttet som det mättes. Avrunda till hela centimeter: titta på siffran efter kommat."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Vi tittar på siffran efter kommat",
+          "text": "Siffran efter kommat är 6. Fem eller mer: avrunda uppåt."
+        }
+      },
+      {
+        "fraga": "Sist: En tredje platta ska också vara tjugo centimeter tjock, plus minus en centimeter. Men den är bara sjutton centimeter tjock. Hur många centimeter för tunn är den?",
+        "typ": "tal",
+        "svar": 2,
+        "tolerans": 0.01,
+        "enhet": "cm",
+        "exempel": "t.ex. 5",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "3",
+            "text": "Du har räknat från 20 cm. Plattan får vara 1 cm tunnare än så, alltså som minst 19 cm. 19 − 17."
+          },
+          {
+            "svar": "4",
+            "text": "Du har räknat från 21 cm, som är det mesta. För tunn räknas från det minsta: 20 − 1 = 19 cm."
+          },
+          {
+            "svar": "1",
+            "text": "Plus minus en centimeter är toleransen. Ta först det minsta, 20 − 1 = 19 cm, och sen 19 − 17."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Hur mycket för tunn är den",
+          "text": "Som minst får plattan vara 20 cm − 1 cm = 19 cm. Hur mycket fattas från 17 cm upp till 19 cm?"
+        }
+      }
+    ]
   }
 }
