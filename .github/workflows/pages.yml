@@ -29,6 +29,11 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
+          # assets/ (källbilder, det mesta av repot) läses inte av publiceringen och hämtas inte.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/
       # Filmsidorna (förhandsbilden i Classroom) skrivs om ur videor.json vid varje publicering, så att
       # de aldrig pekar på ett gammalt omslag när en publicering återställt dem. Sidans skript flyttas
       # till app.<hash>.js och policyn blir strikt (verktyg/publicera.mjs, samma steg som hos Cloudflare och Vercel).
@@ -72,12 +77,16 @@ jobs:
       cancel-in-progress: true
     env:
       CLOUDFLARE_ACCOUNT_ID: 394c95aa3566744a83a21167defe139d
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       WRANGLER_SEND_METRICS: "false"
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
+          # assets/ (källbilder, det mesta av repot) läses inte av publiceringen och hämtas inte.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/
       - run: node inbaddat/huvuden.mjs --kontroll && node inbaddat/huvuden.mjs --cloudflare
       # Spelen (2026-11-09, «Inne i videoteket») är borta sedan 15/12, tills Unreal-spelet är klart (Rickard: «Det ska bara
       # vara filmerna där»). Steget som hämtade spelens filer till public/spel/ (node verktyg/spel.mjs) körs inte, och
@@ -85,11 +94,30 @@ jobs:
       # (functions/spel/_middleware.js). Allt kommer tillbaka med git revert av commiten «Spelen bort från videoteket».
       - run: rm -rf public/inlogg public/manifest.webmanifest public/ikon/spel-*.png
       - run: node verktyg/publicera.mjs --cloudflare
-      # Finns projektet redan svarar kommandot med ett fel, och det gör inget.
-      - run: npx --yes wrangler@4.158.0 pages project create matematikvideor-inbaddat --production-branch main || true
+      # Wrangler med alla beroenden låsta med kontrollsumma i utlaggning/package-lock.json. npm ci kontrollerar paketen,
+      # också de ur cachen. --ignore-scripts: inget paket får köra kod vid installationen.
+      - uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ~/.npm
+          key: npm-utlaggning-${{ runner.os }}-${{ hashFiles('utlaggning/package-lock.json') }}
+      - run: npm ci --ignore-scripts --prefer-offline --no-audit --no-fund
+        working-directory: utlaggning
+      # Projektet skapas bara om utläggningen faller, till exempel första gången på ett nytt konto. Finns det redan
+      # faller create, och då faller steget. Token finns bara i de två stegen som lägger ut.
       # Inbäddningen publiceras från sin egen mapp, så att videotekets functions/ och wrangler.toml i roten inte följer med.
-      - run: npx --yes wrangler@4.158.0 pages deploy public --project-name matematikvideor-inbaddat --branch main --commit-dirty=true
+      - name: Inbäddningen
         working-directory: inbaddat
-      - run: npx --yes wrangler@4.158.0 pages project create winterhalls-matte --production-branch main || true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          w="$GITHUB_WORKSPACE/utlaggning/node_modules/.bin/wrangler"
+          ut() { "$w" pages deploy public --project-name matematikvideor-inbaddat --branch main --commit-dirty=true; }
+          ut || { "$w" pages project create matematikvideor-inbaddat --production-branch main && ut; }
       # Från roten: functions/spel/ (spelservern) och wrangler.toml (service bindingen SPEL) följer med.
-      - run: npx --yes wrangler@4.158.0 pages deploy public --project-name winterhalls-matte --branch main --commit-dirty=true
+      - name: Videoteket
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          w="$GITHUB_WORKSPACE/utlaggning/node_modules/.bin/wrangler"
+          ut() { "$w" pages deploy public --project-name winterhalls-matte --branch main --commit-dirty=true; }
+          ut || { "$w" pages project create winterhalls-matte --production-branch main && ut; }

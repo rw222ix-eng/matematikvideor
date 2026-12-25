@@ -5,3 +5,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+  # Wrangler för utläggningen, låst i utlaggning/package-lock.json.
+  - package-ecosystem: npm
+    directory: /utlaggning
+    schedule:
+      interval: monthly
