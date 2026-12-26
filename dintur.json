@@ -1964,26 +1964,10 @@
     ],
     "figur": {
       "vy": [1920, 1080],
-      "bild": "b01-uppslag-koordinater",
+      "bild": "filmens-slutbild",
       "tema": "papper",
-      "utsnitt": [470, 70, 1440, 810],
       "text": "Ett koordinatsystem med Carpathia i origo, x-axeln mot öster (Ö) och y-axeln mot norr (N). Titanic är en punkt 40 km västerut och 30 km norrut. En streckad linje från Carpathia till Titanic är märkt ? km, och vinkeln v mäts från norr till den linjen.",
-      "delar": [
-        { "typ": "pil", "svag": true, "fran": [734, 710], "till": [1497, 710] },
-        { "typ": "text", "vid": [1549, 710], "text": "Ö" },
-        { "typ": "pil", "svag": true, "fran": [1350, 759], "till": [1350, 213] },
-        { "typ": "text", "vid": [1350, 157], "text": "N" },
-        { "typ": "linje", "svag": true, "p": [[1350, 750], [990, 750]] },
-        { "typ": "text", "vid": [1170, 806], "text": "40 km" },
-        { "typ": "linje", "streckad": true, "p": [[990, 710], [990, 440]] },
-        { "typ": "text", "vid": [960, 575], "text": "30 km", "ankare": "end" },
-        { "typ": "prick", "vid": [990, 440], "r": 8 },
-        { "typ": "text", "vid": [960, 432], "text": "Titanic", "ankare": "end" },
-        { "typ": "linje", "streckad": true, "accent": true, "p": [[1350, 710], [990, 440]] },
-        {"typ": "pil", "accent": true, "fran": [1150, 430], "till": [1100, 505]},
-        { "typ": "text", "vid": [1200, 360], "text": "? km", "accent": true },
-        { "typ": "vinkel", "vid": [1350, 710], "mot": [[1350, 510], [990, 440]], "r": 150, "text": "v", "avstand": 65 }
-      ]
+      "delar": []
     },
     "delar": [
       { "fraga": "Först: Hur långt är det till Titanic? Svara i kilometer.", "typ": "tal", "svar": 50, "exempel": "t.ex. 80",
