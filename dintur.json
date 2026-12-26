@@ -3643,18 +3643,10 @@
     ],
     "figur": {
       "vy": [1920, 1080],
-      "bild": "p06-din-tur",
+      "bild": "filmens-slutbild",
       "tema": "scen",
-      "text": "Två kretsar på ett bord. Den vänstra har 200 komponenter och den högra 3 200. En pil från den vänstra till den högra visar att det har gått 4 år. Uppe till vänster står x = ? och ? %.",
-      "delar": [
-        {"typ": "text", "vid": [1050, 480], "text": "200"},
-        {"typ": "text", "vid": [1540, 480], "text": "3 200"},
-        {"typ": "bana", "d": "M1140 428 Q1295 360 1450 428"},
-        {"typ": "pil", "fran": [1420, 412], "till": [1450, 428]},
-        {"typ": "text", "vid": [1295, 310], "text": "4 år"},
-        {"typ": "text", "vid": [200, 240], "text": "x = ?", "ankare": "start"},
-        {"typ": "text", "vid": [200, 380], "text": "? %", "ankare": "start"}
-      ]
+      "text": "Två kretsar på ett bord. Den vänstra har 200 komponenter och den högra 3 200. En pil från den vänstra till den högra visar att det har gått 4 år. Till vänster står 1: x = ? och 2: varje år + ? %. Under står en kedja från 200 till 3 200 med fyra steg, och vid varje steg står · ?.",
+      "delar": []
     },
     "delar": [
       {
