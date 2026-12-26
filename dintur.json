@@ -5761,5 +5761,112 @@
         }
       }
     ]
+  },
+  "ba1a-07-pythagoras": {
+    "notisFran": "Nu får du tre frågor",
+    "fraga": "Ett hörn, en trappa och en dörr i Vitruvius sal. Du får tre frågor.",
+    "passFraga": "Pythagoras sats. Du får tre frågor.",
+    "slut": [
+      "Först: Byggarna sätter ut ett hörn. De mäter tolv meter längs den ena väggen och fem meter längs den andra. Hur många meter ska det vara snett över, mellan märkena, om hörnet är en rät vinkel?",
+      "Sen: En trappa är fem meter lång och går upp tre meter. Hur många meter från väggen börjar trappan?",
+      "Sist: En dörr är en meter bred och två meter hög. Hur lång är diagonalen? Svara med en decimal."
+    ],
+    "figur": {
+      "vy": [
+        1920,
+        1080
+      ],
+      "bild": "filmens-slutbild",
+      "tema": "scen",
+      "text": "Salen i Fano. 1) Ett hörn där väggarna mäts 12 m och 5 m, hur långt är det snett över? 2) En trappa är 5 m lång och går upp 3 m, hur långt från väggen börjar den? 3) En dörr är 1 m bred och 2 m hög, hur lång är diagonalen?",
+      "delar": []
+    },
+    "delar": [
+      {
+        "fraga": "Först: Byggarna sätter ut ett hörn. De mäter tolv meter längs den ena väggen och fem meter längs den andra. Hur många meter ska det vara snett över, mellan märkena, om hörnet är en rät vinkel?",
+        "typ": "tal",
+        "svar": 13,
+        "tolerans": 0.01,
+        "enhet": "m",
+        "exempel": "t.ex. 10",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "17",
+            "text": "Du har lagt ihop sidorna, 12 + 5. Ta kvadraterna först: 12 · 12 och 5 · 5."
+          },
+          {
+            "svar": "169",
+            "text": "169 m² är ytan av kvadraten på den sneda sidan. Sidan är talet som gånger sig själv blir 169."
+          },
+          {
+            "svar": "10.9",
+            "text": "Du har dragit bort. Den sneda sidan är längst, så här lägger du ihop: 144 + 25."
+          }
+        ],
+        "ledtrad": {
+          "fras": "a i kvadrat plus b i kvadrat är lika med c i kvadrat",
+          "text": "12 · 12 = 144 och 5 · 5 = 25. 144 + 25 = 169. Vilket tal gånger sig själv blir 169?"
+        }
+      },
+      {
+        "fraga": "Sen: En trappa är fem meter lång och går upp tre meter. Hur många meter från väggen börjar trappan?",
+        "typ": "tal",
+        "svar": 4,
+        "tolerans": 0.01,
+        "enhet": "m",
+        "exempel": "t.ex. 6",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "5.8",
+            "text": "Du har lagt ihop. Trappan är den sneda sidan, den längsta. Dra bort: 25 − 9."
+          },
+          {
+            "svar": "16",
+            "text": "16 m² är ytan av kvadraten. Sidan är talet som gånger sig själv blir 16."
+          },
+          {
+            "svar": "2",
+            "text": "Du har tagit 5 − 3. Ta kvadraterna först: 5 · 5 = 25 och 3 · 3 = 9."
+          },
+          {
+            "svar": "8",
+            "text": "Du har lagt ihop sidorna, 5 + 3. Trappan är den sneda sidan, så dra bort kvadraterna: 25 − 9."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Vi tar hundra kvadratmeter minus trettiosex kvadratmeter",
+          "text": "5 · 5 = 25 och 3 · 3 = 9. 25 − 9 = 16. Vilket tal gånger sig själv blir 16?"
+        }
+      },
+      {
+        "fraga": "Sist: En dörr är en meter bred och två meter hög. Hur lång är diagonalen? Svara med en decimal.",
+        "typ": "tal",
+        "svar": 2.2,
+        "tolerans": 0.05,
+        "enhet": "m",
+        "exempel": "t.ex. 3,6",
+        "tangenter": [],
+        "fel": [
+          {
+            "svar": "3",
+            "text": "Du har lagt ihop sidorna, 1 + 2. Ta kvadraterna först: 1 · 1 och 2 · 2."
+          },
+          {
+            "svar": "5",
+            "text": "5 m² är ytan av kvadraten. Ta roten ur 5 på räknaren: 2nd och x²."
+          },
+          {
+            "svar": "1.7",
+            "text": "Du har dragit bort. Diagonalen är den sneda sidan, den längsta, så lägg ihop: 1 + 4."
+          }
+        ],
+        "ledtrad": {
+          "fras": "Roten ur står ovanför en av knapparna",
+          "text": "1 · 1 = 1 och 2 · 2 = 4. 1 + 4 = 5. Roten ur 5 på räknaren: 2nd, x², 5, enter."
+        }
+      }
+    ]
   }
 }
